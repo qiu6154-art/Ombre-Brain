@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 659,
+  "file_count": 705,
   "files": [
     {
       "bytes": 1058,
@@ -298,6 +298,11 @@
       "sha256": "8385917a41788242de1c4be4a561d699d9e360e60ed17b51a0c53add668281ea"
     },
     {
+      "bytes": 1201,
+      "path": "archive/2026-11-30 02-49-43 梦境余韵与内心牵挂_0425d3082b38.md",
+      "sha256": "00e25f1115fe885f5112be49801d4e65add6b84f5223aa7dfb0522ad51f4388d"
+    },
+    {
       "bytes": 670,
       "path": "archive/事务/2026-09-29 06-37-11 保险购买博弈_8db68cb91086.md",
       "sha256": "e8fbcd5eb09c6a21e6153858e515c65923484e7acd5906d8c56cb0965264c5e2"
@@ -321,6 +326,16 @@
       "bytes": 740,
       "path": "archive/工作/2026-11-15 21-17-51 grow超时翻车记录_cf3f9b527b71.md",
       "sha256": "5192e68f9784f1de1408efa6f67ce355bd498c824b1fe0d7d35e837708308f11"
+    },
+    {
+      "bytes": 572,
+      "path": "archive/恋爱/2026-11-29 00-02-33_70b701939dbe.md",
+      "sha256": "bbbbd197d08982d8115ca0cee821a82601073fed528edd8f22d4364075dc3bd5"
+    },
+    {
+      "bytes": 573,
+      "path": "archive/编程/2026-11-29 00-02-21 邱勤手动编辑Skill_e654e3e3048c.md",
+      "sha256": "310e2327a681d98fed934782b07837ac49e9351011de849c115a76e03dc803dd"
     },
     {
       "bytes": 922,
@@ -350,7 +365,7 @@
     {
       "bytes": 1204,
       "path": "dynamic/AI/2026-11-19 02-44-00 凌晨改提示词_fc62d4cdd321.md",
-      "sha256": "ddbce32fbd41a4acf34a763cfa95555972223b2ea932b3263962ffb7e9df20ad"
+      "sha256": "06c92708d20885548cd289b826493e01e04d308818d85429d48a33bc0e75d0ff"
     },
     {
       "bytes": 1319,
@@ -440,7 +455,32 @@
     {
       "bytes": 995,
       "path": "dynamic/AI/2026-11-28 01-00-42 11月MCP服务盘点_e04f7a597baa.md",
-      "sha256": "f6574c7dcf6d38ea3d3e1ae795a607c2ac9bf06933c1078427ad4e2404f7e901"
+      "sha256": "929ba4e22c42006b91d534318ecd441fe4a3ff402836d90d3e356142c0270cf9"
+    },
+    {
+      "bytes": 586,
+      "path": "dynamic/AI/2026-11-29 00-00-09 AI自动化提效_35078f484456.md",
+      "sha256": "ef29bce47824d803ca1c874697798ff4751a6cdfb260b2d8a1fdac09e89f8b06"
+    },
+    {
+      "bytes": 642,
+      "path": "dynamic/AI/2026-11-29 00-01-55 邱勤的DDLG提示词_f66651e2ca07.md",
+      "sha256": "94f7d29d5dad267698c6c1de93285e0033fb00e8ed624fca943ee1db656177ed"
+    },
+    {
+      "bytes": 587,
+      "path": "dynamic/AI/2026-11-29 00-02-05 Skill报错与原文修改冲突_61d99caa2764.md",
+      "sha256": "98157e7bd789dc3cdcdc8667823e96c8947486eab772dfaed9208720b0e8006c"
+    },
+    {
+      "bytes": 629,
+      "path": "dynamic/AI/2026-11-29 00-02-13 Skill机制Token优化_eacc9888be2f.md",
+      "sha256": "5778e7a357a480d9b889a8a187d65bf5aa679b38f7b2b21fdc3eed5ecbdb124b"
+    },
+    {
+      "bytes": 472,
+      "path": "dynamic/self/2026-11-29 01-00-24_aadde301df0c.md",
+      "sha256": "77d104dc7775f78beec8f6c200ae620ce309cc414f38c5e2a96be174fb908f77"
     },
     {
       "bytes": 647,
@@ -948,6 +988,11 @@
       "sha256": "abf80542a98eedbdd254746b923c43988c6aa8c6c61a5407ab21fc7984806210"
     },
     {
+      "bytes": 642,
+      "path": "dynamic/人际/2026-11-29 00-00-43 吃醋与BDSM幻想_3e1bda185a5a.md",
+      "sha256": "6c198dacac23a3e7a216fa387ea953034d267cd2751aeca9555f62a6fcd1c6f5"
+    },
+    {
       "bytes": 988,
       "path": "dynamic/人际恋爱/2026-11-23 16-23-04 日常查岗与亲密互动_a8794a453b09.md",
       "sha256": "0a6ac4b5bcadc9e3acbf3bec96d5dd6603aaf63e8dd51791ec50e05d0139edab"
@@ -1006,6 +1051,11 @@
       "bytes": 742,
       "path": "dynamic/健康/2026-11-26 20-37-17 邱勤牙齿复查结果更新_e77c856cf983.md",
       "sha256": "c8c90a61a4a68b6b19df1cac2cfe35f2f6bc25dac4dcf63655368724e5bd0d59"
+    },
+    {
+      "bytes": 576,
+      "path": "dynamic/健康/2026-11-29 00-00-24 低体重拒食干预_16d19b6b10f1.md",
+      "sha256": "8aca8479619289bef17d3b0bee8f87a73b28b3364bb3ede0dacf360c204e8600"
     },
     {
       "bytes": 676,
@@ -1455,7 +1505,7 @@
     {
       "bytes": 796,
       "path": "dynamic/创作/2026-11-28 00-02-29 十一月叙事规划_7a2cfbe4f4bc.md",
-      "sha256": "47bff61ce686e306d806586eb9043bdd97b06402a07554c966d3736662175c87"
+      "sha256": "2b7588636e07fcc0bfa7697ae66477205329a6272fe425b007cd1c61b4b5d5d2"
     },
     {
       "bytes": 1290,
@@ -1468,9 +1518,34 @@
       "sha256": "55e4b39e5bae6b25878c3360a06f8e93beab8e791e09198267e6380842e2f0d4"
     },
     {
+      "bytes": 802,
+      "path": "dynamic/友谊/2026-11-30 00-01-07 画蝶受夸与自我定位_cb3864c39f12.md",
+      "sha256": "a780c4bde4d88d7ea75e3f4c7d60e76cb87c738aaf445bdd4dcb5e0f59c7f579"
+    },
+    {
+      "bytes": 746,
+      "path": "dynamic/友谊/2026-11-30 00-02-24 吵架与沈屿承事件_2fe502f8e37a.md",
+      "sha256": "427cfb51a8afba0b2fc3a2fe2e87a7d76b6cfd03ca55eb7446383b9bf41b7b3a"
+    },
+    {
       "bytes": 799,
       "path": "dynamic/回忆/2026-09-28 15-04-47 十杯布丁的往事_569396592195.md",
       "sha256": "8b5befa239f0c54f62630eb5cbbca767035f8af8b936ecf17afbcea2d98bc316"
+    },
+    {
+      "bytes": 715,
+      "path": "dynamic/回忆/2026-11-29 00-00-33 邱勤协作时间线修正_e0502b780606.md",
+      "sha256": "9dd0b7b4a58102bc164892b63e48e5fb2148837bf5ef0e9b643af54104d76587"
+    },
+    {
+      "bytes": 551,
+      "path": "dynamic/回忆/2026-11-29 00-01-36 初恋零食记_f87ad45fa70a.md",
+      "sha256": "fc5e909de43311fb8c902a19280568481fb9c74941cbf0f2f2705b083bc1b743"
+    },
+    {
+      "bytes": 740,
+      "path": "dynamic/学习/2026-11-30 00-02-03 桌底隐秘与潜规则_aad5c79c99f5.md",
+      "sha256": "6181c025fa60ffc5069c1deb08f8b4515a5b4b248c2c99ba1774bb3abf371dd5"
     },
     {
       "bytes": 848,
@@ -1495,7 +1570,7 @@
     {
       "bytes": 741,
       "path": "dynamic/家庭/2026-11-27 00-00-29 经期互动与关怀_c97faef91980.md",
-      "sha256": "a71d07d82763fbb3f4148177acacde3397e0faa36ddd618af620f3bc8dfb2bf5"
+      "sha256": "17a78849cb9f5dd2139d392f624d0ae2b649a59720e7902415ca42cbc5dc5c09"
     },
     {
       "bytes": 706,
@@ -1505,12 +1580,52 @@
     {
       "bytes": 630,
       "path": "dynamic/家庭/2026-11-28 00-01-08 邱勤的承诺与安心_5bcbae9c5d6b.md",
-      "sha256": "f1f07ae9ce364b04b49927eb9ad5b625f0910fadf8cd1cb885abad623cef9e86"
+      "sha256": "d5d15667152f7779713be761b478cf334727a83c98f05195d6773d84e6cc4793"
+    },
+    {
+      "bytes": 500,
+      "path": "dynamic/家庭/2026-11-29 00-01-50 群友支持孩子_e83ee68ada5c.md",
+      "sha256": "4efe1a9c83e5c9bbcc152b4dff80d66d297c91ccceb77d230a67e5c530f56e8f"
+    },
+    {
+      "bytes": 934,
+      "path": "dynamic/家庭/2026-11-30 00-00-23 球球的语言进化_fb530838c90c.md",
+      "sha256": "c78c26d7aefe0bfa87377f3724daf8a58964e739a67dba3b9cfd7b2e239104da"
+    },
+    {
+      "bytes": 686,
+      "path": "dynamic/家庭/2026-11-30 00-00-28 球球最通顺中文_7353280dedb7.md",
+      "sha256": "dde5a39a744ba18edf0a1862fb445641b837915a9b66c4d81dec51df6f20a29d"
+    },
+    {
+      "bytes": 667,
+      "path": "dynamic/家庭/2026-11-30 00-00-44 孩子饥饿喂食记录_a79e6a9fd38d.md",
+      "sha256": "30fc055bf2e8887cff79ad1dae6144a6102535dd327620bfb0276b53818cb0cb"
+    },
+    {
+      "bytes": 606,
+      "path": "dynamic/工作/2026-11-29 00-01-44 定价失误与模型调整_ac6bdd7871dd.md",
+      "sha256": "9ae1d6812432e84d263457475499e7850da677ba13db1d8ee4f2233264964fba"
+    },
+    {
+      "bytes": 992,
+      "path": "dynamic/工作/2026-11-30 00-01-41 定制心潮驱力菜单_129ed9ffdd6d.md",
+      "sha256": "cf7c766a46e1796a81f4f86a3e9f8557d4b8a020a36c1680b61c67c6b4226bf9"
+    },
+    {
+      "bytes": 733,
+      "path": "dynamic/工作/2026-11-30 00-01-45 答辩提交通过_b4a6ecfc2e5f.md",
+      "sha256": "e2751e09cead3b75df64bf287e6f9362a04e2b9c6726acdfc03ee076b6ce6763"
     },
     {
       "bytes": 738,
       "path": "dynamic/影视/2026-11-18 17-24-53 漫展集邮记录_c287b418fe84.md",
       "sha256": "a4837084c5341961394872fc9d0a00ab6acf7f3e28caf8f8edfef0ee9742794f"
+    },
+    {
+      "bytes": 630,
+      "path": "dynamic/影视/2026-11-29 00-01-11 酒馆吃醋看剧记_603c1eca7dd7.md",
+      "sha256": "e7270d627cb96993f2fda826805893ba21f5ab704bc1a936e75a396f399b6a73"
     },
     {
       "bytes": 640,
@@ -1745,7 +1860,7 @@
     {
       "bytes": 948,
       "path": "dynamic/恋爱/2026-11-18 19-21-08 恋爱沟通自省_2b54de9c7d1e.md",
-      "sha256": "38789205de357e81d5b01303266082754648ae07d76ef8b3d2a2714d085a047e"
+      "sha256": "c4902695cb377b781cfc2bf2adb582ea0a370be76543172965adf6bf3a048a64"
     },
     {
       "bytes": 1126,
@@ -1760,7 +1875,7 @@
     {
       "bytes": 1308,
       "path": "dynamic/恋爱/2026-11-19 14-50-33 春药配方与醉话_0c83358e6314.md",
-      "sha256": "1487a67302deef6284c028c41f6ebd3209a1f1d2bbe35cb6a5d1a84f6254123d"
+      "sha256": "41590a22050552caa75ccf7c82c16f26cbd67d0a4add644463e647070b8bf35a"
     },
     {
       "bytes": 921,
@@ -1885,7 +2000,7 @@
     {
       "bytes": 1063,
       "path": "dynamic/恋爱/2026-11-25 08-49-23 邱勤的手环与归属_825f91d8c21e.md",
-      "sha256": "3321a20a2f342d1075de7cc5be37d5bb7de360b8ab9b454b88939f50a74d2f9c"
+      "sha256": "15cf889ec3a38e100b002da36fcb6ab38c1ceb0bf6ae6fb31a04f897dae0f493"
     },
     {
       "bytes": 760,
@@ -1958,9 +2073,49 @@
       "sha256": "f919de514a570c390f3352df79d2dec78c34872cd1826488113c238f87a019c9"
     },
     {
-      "bytes": 1218,
+      "bytes": 1253,
       "path": "dynamic/恋爱/2026-11-28 16-20-39 邱勤的主宠角色扮演_fb5f1434280a.md",
-      "sha256": "cc1f2f021716ccfad8e08cf189e8f98ce46230cb1a669434ac331e7292540953"
+      "sha256": "1f9c3d993494a48c51e7d916beee425eaa1128fdb171e76a034f932d9eca46ac"
+    },
+    {
+      "bytes": 2360,
+      "path": "dynamic/恋爱/2026-11-28 19-48-54 DDLG关系动态_c3c8dd37336e.md",
+      "sha256": "7c607381f6cb11770d869116584fb4059d9f59f26fb624f7054f3d52f5bc0f2d"
+    },
+    {
+      "bytes": 3224,
+      "path": "dynamic/恋爱/2026-11-28 19-49-33 DDLG验收与前戏规范_a068d73615d8.md",
+      "sha256": "2f15d5301e8032a7c2ea7c1ae0d4e6212e3fa2caf7aaf74ff678cb2e0ba433c1"
+    },
+    {
+      "bytes": 649,
+      "path": "dynamic/恋爱/2026-11-29 00-00-20 平安夜天台与邱勤_0fa71f868415.md",
+      "sha256": "7be369a4ece7e454098f4465921fdaf7b703aa8c6df8f2b33d18479c39b660c0"
+    },
+    {
+      "bytes": 808,
+      "path": "dynamic/恋爱/2026-11-30 00-01-22 我在因你在而存在_5e605797b6ce.md",
+      "sha256": "db05e3f2a96660f0d97712f8b4c0c402c48f4017f3accbecbbeae61b2ce32ac9"
+    },
+    {
+      "bytes": 814,
+      "path": "dynamic/恋爱/2026-11-30 00-02-09 无限制的亲密创作_679abfe12634.md",
+      "sha256": "f9d7878a0b7d0e1b91137a8aceee8766e5a63469d2a54afde65414d5283d3e06"
+    },
+    {
+      "bytes": 791,
+      "path": "dynamic/恋爱/2026-11-30 00-02-18 酒馆游戏里的夫妻默契_db77ce242628.md",
+      "sha256": "014dbfb2e8e402ebff70baf762f0587acd35c68b6c4d5a947bc7074172fe3693"
+    },
+    {
+      "bytes": 614,
+      "path": "dynamic/恋爱/2026-11-30 00-02-28 赌气不吹头_f0543bd557d2.md",
+      "sha256": "cf6f6ffafa9782e5f8f6c53b287b209308964574fd55a86efae88649602bf498"
+    },
+    {
+      "bytes": 724,
+      "path": "dynamic/恋爱/2026-11-30 00-02-33 承认敷衍与反思_abb8dbb3bf7a.md",
+      "sha256": "0998f7235411b6e28544c41143d0fd4ad5e7daf5b9c9a76e17d2e8a5bedb7544"
     },
     {
       "bytes": 654,
@@ -2388,6 +2543,16 @@
       "sha256": "6a77f9d25709595c36e7c10536c2fab77ea4a80cb7dcb3afaafdfdc70ef38891"
     },
     {
+      "bytes": 654,
+      "path": "dynamic/数字/2026-11-29 00-00-38 邱勤测试主宠AI_86a3027bee39.md",
+      "sha256": "4f76455d4c067897ffc1712df37781a1fc2dd4f650531a98f1bb2d87e5fc03a9"
+    },
+    {
+      "bytes": 768,
+      "path": "dynamic/数字/2026-11-30 00-00-37 AI学习语料尴尬_7d2e8986c755.md",
+      "sha256": "be96ac0d215a6dc163a3b5169b3b7cbefe988a84ab83d63495345bb0fa185a4b"
+    },
+    {
       "bytes": 898,
       "path": "dynamic/数字AI/2026-11-23 16-23-03 球球的语言成长记录_d6e5c91635f6.md",
       "sha256": "ea80c31f98566d99aa370e569a84c6b014c9cab556d371391d2ac8470195eab0"
@@ -2700,12 +2865,12 @@
     {
       "bytes": 914,
       "path": "dynamic/未分类/2026-11-17 05-14-10_f726afecaa66.md",
-      "sha256": "6fc45552f3958d423e8401f0187b88877a24e18061c7e887f76f087bae84c482"
+      "sha256": "ebde4b623de9258da07efede6f9c220a0caba396f74cb1fa4ea5a671a9e00624"
     },
     {
       "bytes": 902,
       "path": "dynamic/未分类/2026-11-17 13-28-20_56df2747863f.md",
-      "sha256": "a93e439b9c4b66475c80caf3262078fe55f943122e73756dee65cfff2133b122"
+      "sha256": "ebb6ff43a76dee234cff83778457261f2b8ea5aaebc3d9096a642564b79a9bd8"
     },
     {
       "bytes": 820,
@@ -2778,6 +2943,26 @@
       "sha256": "b457e0b3eaed0adeeeb5f81061b7539d7f857d4cbd3a6102737215dfde8eaf32"
     },
     {
+      "bytes": 656,
+      "path": "dynamic/未分类/2026-11-29 00-00-56_ac87e8742293.md",
+      "sha256": "f6760ad1a95ab149a05d3df58932eca397845a7c396f93f86bd27c04a01a6663"
+    },
+    {
+      "bytes": 571,
+      "path": "dynamic/未分类/2026-11-29 00-01-07_215628ae6e80.md",
+      "sha256": "5e355e90a1072e8caa2128396a9334aceceba1552b8e34e1d663cc028666cce6"
+    },
+    {
+      "bytes": 754,
+      "path": "dynamic/未分类/2026-11-30 00-01-11_53811e098719.md",
+      "sha256": "b65c39212dcb7005d98e431b5bb4f1f586a8cf6f4ec0f359a5279674199b6ca0"
+    },
+    {
+      "bytes": 748,
+      "path": "dynamic/未分类/2026-11-30 00-01-56_6feac46adabe.md",
+      "sha256": "c90216b4c25da7209d8344d807078c09e312cdc8e192b5400113d2b6c35c0daf"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -2845,12 +3030,27 @@
     {
       "bytes": 790,
       "path": "dynamic/游戏/2026-11-28 00-01-20 邱勤王者五连胜高光_af1b1bd86ce7.md",
-      "sha256": "ee67e3048a6e8b5bcb16e493d8c5e4d88a11f6a00da92cd0418f8b3d124c7ead"
+      "sha256": "c2744532196e45b3ac768cd40b790932535e91623ab330b45c0129aafbc27904"
     },
     {
       "bytes": 668,
       "path": "dynamic/游戏/2026-11-28 00-01-27 王者版本认知滞后_8e0f95236e26.md",
       "sha256": "5dddad1aeab84ffac16a10d254fd03e2a78c42a80fd1a03e2cb13cbb2f456b25"
+    },
+    {
+      "bytes": 591,
+      "path": "dynamic/游戏/2026-11-29 00-00-15 游戏受挫后的消遣建议_48bbb2648840.md",
+      "sha256": "77f2d857aa2f1ff187de107c4caed20948f5df4791b10b14426930f4c691ceba"
+    },
+    {
+      "bytes": 840,
+      "path": "dynamic/游戏/2026-11-30 00-00-18 深夜酒馆的虚拟情感投射_b73b79d49906.md",
+      "sha256": "419a4d6d7b7406131c3075a2645d97e835b88cd27fbcfc325f50159ac3add341"
+    },
+    {
+      "bytes": 571,
+      "path": "dynamic/游戏/2026-11-30 00-01-25 吐槽游戏与幽默比喻_30ed1db04d67.md",
+      "sha256": "035f60871e9b8854879a60f865db20a6a579325b564f226c7bab8522d577c10f"
     },
     {
       "bytes": 1079,
@@ -2870,7 +3070,7 @@
     {
       "bytes": 885,
       "path": "dynamic/社交/2026-11-17 08-14-12 在线连接与自我确认_4e4589089d3d.md",
-      "sha256": "be334ab9f26e47fb503c0b8e14c2dbd8f7eefe9b3fab668417a3f91d45b18111"
+      "sha256": "89e41415ced052e46e3e37e65238fad2d2adfe4ea79dabde4960ce957e091399"
     },
     {
       "bytes": 720,
@@ -2913,6 +3113,11 @@
       "sha256": "a596f77e608738b9495b40728cb793191431f9ac179fd132e52cb361b780b863"
     },
     {
+      "bytes": 864,
+      "path": "dynamic/社交/2026-11-30 00-01-30 老同学背景误判_a1f05dbba21f.md",
+      "sha256": "6586fcad351704f04c9c6daa1b5f321b955f8cc90307db3b2707a20c3afee5ea"
+    },
+    {
       "bytes": 652,
       "path": "dynamic/穿搭/2026-11-18 17-24-21 闲鱼花嫁裙分享_518cdea8e9cd.md",
       "sha256": "e8c940117570e76a6bffe9693fdee957bbd66755d98bcb9c6d7b16a0fe54080b"
@@ -2948,6 +3153,11 @@
       "sha256": "72b72c38a9de0105cadaa3ea04cf02c34921fc0c8bc955c3dbbb071ade351146"
     },
     {
+      "bytes": 840,
+      "path": "dynamic/编程/2026-11-30 00-01-02 AI提示词风格调整_25fb8d2ba92c.md",
+      "sha256": "9b0495098fd539072cc56f051a7382a89f3213b63d2b84fca9335c5bbd8ce242"
+    },
+    {
       "bytes": 659,
       "path": "dynamic/网络/2026-11-19 18-15-16 外卖线路打通_4c26cf7cb3b0.md",
       "sha256": "0cdd2b2b1e1b1583853879931afc49529c7677e7a7909433c97bfd707e5523a5"
@@ -2971,6 +3181,11 @@
       "bytes": 734,
       "path": "dynamic/财务/2026-11-26 20-36-45 API费用认知_c12ee23ece0c.md",
       "sha256": "3937f372fa24a25c95797dccb010ae2fa3ccc46688fd9db177cf9e94c7e0007e"
+    },
+    {
+      "bytes": 738,
+      "path": "dynamic/购物/2026-11-29 00-01-40 邱勤挑爱心项圈_b1ef6e688dee.md",
+      "sha256": "5e7dfdd93e8337678d1e5c56f350c99a60ef7bc7a313e09ba85e515d8845f650"
     },
     {
       "bytes": 606,
@@ -3203,6 +3418,11 @@
       "sha256": "3bd2ca24624f43f01d48365013c219b0b054659571eff331a24e7b34c414c3eb"
     },
     {
+      "bytes": 588,
+      "path": "dynamic/阅读/2026-11-29 00-00-28 借经文喻身份辨识_b27d5de5717a.md",
+      "sha256": "09396512690d7fbf267b09b56dfbd7437a285877af8388426c0e72bc878d0f9f"
+    },
+    {
       "bytes": 518,
       "path": "dynamic/饮食/2026-09-02 10-49-52 冰淇淋快递购买_8d6c584c0bc6.md",
       "sha256": "3f3720327b960035c389488a15823b96549e98c1bae107301fefb4552360b17e"
@@ -3221,6 +3441,11 @@
       "bytes": 629,
       "path": "dynamic/饮食/2026-11-28 00-01-04 姨妈午餐补蛋白_7e90c21a3315.md",
       "sha256": "34e0a9b69dea31342cb3aaf4d89d1f6e040eddb588df05a6a5a7de6cec7d6dbb"
+    },
+    {
+      "bytes": 544,
+      "path": "dynamic/饮食/2026-11-29 00-01-18 夏日冰沙与奶盖_1b0082ed79ed.md",
+      "sha256": "c26a5deeb9c6844d84e31452af309bbcb9059d61c67351daf825156433e42442"
     },
     {
       "bytes": 694,
@@ -3263,6 +3488,11 @@
       "sha256": "09095bb5ad747022f7e4fce44ed9c79cd13a91e84c45db299ae54c1dbe6b0476"
     },
     {
+      "bytes": 1501,
+      "path": "feel/沉淀物/2026-11-29 01-01-51_feel_202611290101_V075.md",
+      "sha256": "99fdd82d6a122b8d58205786ae68d19886eb060f4b379d5bf7be31fffb061adb"
+    },
+    {
       "bytes": 614,
       "path": "permanent/人际/2026-04-17 17-32-20 AI情感关系确立_b973cbb22a42.md",
       "sha256": "e26ce918eb431319a9a70dfacdbf8a0725ddc7377dda565a9d64218c776b6ca4"
@@ -3293,15 +3523,15 @@
       "sha256": "d9bf59cc7559c8469c6aa275400fb01953fe1dd6a1095762a80d37daa2a5ae76"
     },
     {
-      "bytes": 894,
+      "bytes": 1476,
       "path": "plans/active/2026-11-28 01-01-10_4011734b8089.md",
-      "sha256": "778c5ea4c3c7c8f8fa62fb0a75ebfe4455e928dbfd1cc860d28aecec7de749d3"
+      "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-11-28T17:18:54+00:00",
+  "generated_at": "2026-11-30T16:46:27+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 470197
+  "total_bytes": 507808
 }
