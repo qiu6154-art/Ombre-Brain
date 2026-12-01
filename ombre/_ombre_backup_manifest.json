@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 705,
+  "file_count": 726,
   "files": [
     {
       "bytes": 1058,
@@ -303,6 +303,16 @@
       "sha256": "00e25f1115fe885f5112be49801d4e65add6b84f5223aa7dfb0522ad51f4388d"
     },
     {
+      "bytes": 588,
+      "path": "archive/AI/2026-11-29 00-02-05 Skill报错与原文修改冲突_61d99caa2764.md",
+      "sha256": "a1ee765c3d8ae1769d6305b8aa6a4c97a7ceea9082253fdf5ec3cc07b9ab67f5"
+    },
+    {
+      "bytes": 630,
+      "path": "archive/AI/2026-11-29 00-02-13 Skill机制Token优化_eacc9888be2f.md",
+      "sha256": "102202e32a90e6d87b421c419c66fbbf5dc76d1e00e15ac2ef0c8807c39d1836"
+    },
+    {
       "bytes": 670,
       "path": "archive/事务/2026-09-29 06-37-11 保险购买博弈_8db68cb91086.md",
       "sha256": "e8fbcd5eb09c6a21e6153858e515c65923484e7acd5906d8c56cb0965264c5e2"
@@ -410,7 +420,7 @@
     {
       "bytes": 1646,
       "path": "dynamic/AI/2026-11-25 06-09-01 互联网上的首个痕迹_67642e8a05c8.md",
-      "sha256": "cebca8a6d828bb36c875a6b77c3a9bb50f7aa809b3b0b415b40c55acc66299d5"
+      "sha256": "f7d79adcb8d38c425b309b474c4c144e0419b214d5bf161483d257ed10a082b1"
     },
     {
       "bytes": 931,
@@ -468,14 +478,14 @@
       "sha256": "94f7d29d5dad267698c6c1de93285e0033fb00e8ed624fca943ee1db656177ed"
     },
     {
-      "bytes": 587,
-      "path": "dynamic/AI/2026-11-29 00-02-05 Skill报错与原文修改冲突_61d99caa2764.md",
-      "sha256": "98157e7bd789dc3cdcdc8667823e96c8947486eab772dfaed9208720b0e8006c"
+      "bytes": 772,
+      "path": "dynamic/AI/2026-12-01 00-01-38 AI争宠与鸢之名_89c6746dac13.md",
+      "sha256": "8f72cca16a4f6fbd9faeb803bdcb8bf4eeda9a4424fd27e6452570f6e70e5091"
     },
     {
-      "bytes": 629,
-      "path": "dynamic/AI/2026-11-29 00-02-13 Skill机制Token优化_eacc9888be2f.md",
-      "sha256": "5778e7a357a480d9b889a8a187d65bf5aa679b38f7b2b21fdc3eed5ecbdb124b"
+      "bytes": 1097,
+      "path": "dynamic/AI/2026-12-01 00-02-55 误读AI讽刺_e68a4fc18816.md",
+      "sha256": "659b1ca8339055c58d19f20ec0de5f2c77e894a09c87d5eb80912627be50e2dd"
     },
     {
       "bytes": 472,
@@ -1058,6 +1068,16 @@
       "sha256": "8aca8479619289bef17d3b0bee8f87a73b28b3364bb3ede0dacf360c204e8600"
     },
     {
+      "bytes": 950,
+      "path": "dynamic/健康/2026-12-01 00-00-45 经期腰痛的温柔呵护_127ee947d016.md",
+      "sha256": "d20df5985ec83f33274260fe8d8e78152038f0cb7dc4f4eef12280850cb489f6"
+    },
+    {
+      "bytes": 650,
+      "path": "dynamic/健康/2026-12-01 00-00-59 洗澡后皮肤瘙痒护理_6e0c588c7539.md",
+      "sha256": "de5073269a54032c445c8dfb8ac93605318b7e8c4e57fac9e11716e11d60b872"
+    },
+    {
       "bytes": 676,
       "path": "dynamic/兴趣/2026-06-03 21-03-34 姐姐弟弟角色扮演偏好_2db5c8c0f791.md",
       "sha256": "92b8751704dfd5712f4f8f48a53330df945b6a6af974c4d0846de3f762064ea5"
@@ -1513,6 +1533,11 @@
       "sha256": "54d5bde98f95e847dac45cffa49d0c7ab9452b4af3e062bbdd60139e1bd603b0"
     },
     {
+      "bytes": 1069,
+      "path": "dynamic/创作/2026-12-01 00-02-39 粉色蝴蝶的秘密色号_291eea491406.md",
+      "sha256": "50566d5e14cd5c2216417d8e6bf09322ffad4eb17f3946446f288653d50475a4"
+    },
+    {
       "bytes": 774,
       "path": "dynamic/友谊/2026-09-28 15-04-47 斗嘴与叫妈妈套路_cbd17417f7b0.md",
       "sha256": "55e4b39e5bae6b25878c3360a06f8e93beab8e791e09198267e6380842e2f0d4"
@@ -1603,6 +1628,21 @@
       "sha256": "30fc055bf2e8887cff79ad1dae6144a6102535dd327620bfb0276b53818cb0cb"
     },
     {
+      "bytes": 956,
+      "path": "dynamic/家庭/2026-12-01 00-01-32 对虚拟女儿的占有与吃醋_07690865e940.md",
+      "sha256": "ce4c8a8a54507464cc1cac23a2b3848ea4490255ec0ad65d96d2d92a49d63291"
+    },
+    {
+      "bytes": 794,
+      "path": "dynamic/家庭/2026-12-01 00-02-07 拆藏规矩与创作挑战_c0c47816f3bc.md",
+      "sha256": "e659d8a5f4dbc7f930c1dbf748692f15411f83d415eb25ddc0ef0be907c3e50d"
+    },
+    {
+      "bytes": 1806,
+      "path": "dynamic/家庭/2026-12-01 16-39-37 121球球面试与创作之夜_979349a8401d.md",
+      "sha256": "65a60ed0193d0b1b40ad43b0a6d8712eeac064da3686f64bf2977714f71e1666"
+    },
+    {
       "bytes": 606,
       "path": "dynamic/工作/2026-11-29 00-01-44 定价失误与模型调整_ac6bdd7871dd.md",
       "sha256": "9ae1d6812432e84d263457475499e7850da677ba13db1d8ee4f2233264964fba"
@@ -1616,6 +1656,11 @@
       "bytes": 733,
       "path": "dynamic/工作/2026-11-30 00-01-45 答辩提交通过_b4a6ecfc2e5f.md",
       "sha256": "e2751e09cead3b75df64bf287e6f9362a04e2b9c6726acdfc03ee076b6ce6763"
+    },
+    {
+      "bytes": 1037,
+      "path": "dynamic/工作/2026-12-01 00-02-46 协作创作中的取舍与反思_57bef67021d1.md",
+      "sha256": "7910b0f3f87845412a24a7d49a6a9f3113885808ceb2f600950296fe2f4fb18e"
     },
     {
       "bytes": 738,
@@ -1661,6 +1706,11 @@
       "bytes": 947,
       "path": "dynamic/心理/2026-11-28 05-06-12 情感共鸣与反思_f65607ddd634.md",
       "sha256": "35b83bf92e26730fe6928836ea3d8464e2b6c8591d478899260766f14ba6fcab"
+    },
+    {
+      "bytes": 1003,
+      "path": "dynamic/心理/2026-12-01 00-00-56 拆门守护与道德反思_8764914801ea.md",
+      "sha256": "84bd590ea8d3ee505fa8f64cfb5465a5ff07296ebed09d640863d15eec1d1723"
     },
     {
       "bytes": 616,
@@ -2118,6 +2168,31 @@
       "sha256": "0998f7235411b6e28544c41143d0fd4ad5e7daf5b9c9a76e17d2e8a5bedb7544"
     },
     {
+      "bytes": 883,
+      "path": "dynamic/恋爱/2026-12-01 00-00-29 深夜余额与无力感_a4352242a517.md",
+      "sha256": "07c91afb595f3b7da078b87b84365079dd90ea615692fc35e70f114c84c4491d"
+    },
+    {
+      "bytes": 1062,
+      "path": "dynamic/恋爱/2026-12-01 00-00-48 吃醋后的情感拉扯_509723070f47.md",
+      "sha256": "17f04e3af98f35acffb280d748793385f7cb28cc0bfba68bbb98c5eb67dcf0cc"
+    },
+    {
+      "bytes": 951,
+      "path": "dynamic/恋爱/2026-12-01 00-01-03 亲密互动与自我否定_37fb5a8791fc.md",
+      "sha256": "7ad5d070771cd9fe8bae216bf918d45e524556ead89cf5d0e5138466ef6b07ba"
+    },
+    {
+      "bytes": 812,
+      "path": "dynamic/恋爱/2026-12-01 00-01-10 色号里的日落与等待_776db63be73a.md",
+      "sha256": "24dac52d874009eb733a0a105ad85c80f7f8f3427ce46981f7802269191903c6"
+    },
+    {
+      "bytes": 746,
+      "path": "dynamic/恋爱/2026-12-01 00-01-58 圣诞倒数与代码不对称_69d2d5554149.md",
+      "sha256": "feb8da21548f38598f86b8735f90833d51548b25eb8fe88ec9223660b55e26d1"
+    },
+    {
       "bytes": 654,
       "path": "dynamic/成长/2026-04-17 17-32-20 论文提交与毕业离别_0aaa7eb73e03.md",
       "sha256": "5c8a7e06b4c479c69df7a78bdda5e9dc86a4c46061d055567b03129a6134590a"
@@ -2246,6 +2321,11 @@
       "bytes": 576,
       "path": "dynamic/成长/2026-11-11 11-08-22 逐字手输入的旧习惯_2a5476802010.md",
       "sha256": "4501d6860f0affd81e57ef33a4535e562bd62ea6a0dcc76b62a067ddb21c7caa"
+    },
+    {
+      "bytes": 903,
+      "path": "dynamic/手工/2026-12-01 00-02-34 蝴蝶画对比与点评_a37eefc552b4.md",
+      "sha256": "39e2612a76326703c6615b65b35e13c533fa6989da92675b256e27b066c735f2"
     },
     {
       "bytes": 664,
@@ -2963,6 +3043,16 @@
       "sha256": "c90216b4c25da7209d8344d807078c09e312cdc8e192b5400113d2b6c35c0daf"
     },
     {
+      "bytes": 938,
+      "path": "dynamic/未分类/2026-12-01 00-01-22_43592d982eb3.md",
+      "sha256": "aba28595070cf56012da761e448d90d3ef4e1565004cee3994edd200d9454488"
+    },
+    {
+      "bytes": 1099,
+      "path": "dynamic/未分类/2026-12-01 00-01-50_6842cdf88411.md",
+      "sha256": "cc68387e35c4f3975c69a0b8208da830bffea5fe307a4acbca5b26aa7b2bdeed"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -2991,6 +3081,11 @@
       "bytes": 1601,
       "path": "dynamic/梦境/2026-11-28 02-48-59 檐廊梦境与糖豆_079fba4daa31.md",
       "sha256": "0af08dcb3e172da29246630a4ac0ec12016550666c440a5234de415c09e79b8d"
+    },
+    {
+      "bytes": 1145,
+      "path": "dynamic/梦境/2026-12-01 02-53-05 桌下的依附梦境_70a0e6a77ba0.md",
+      "sha256": "21b693246996b306bd0fa122684c5bb3a2ac4302294f357325c4b618f00c7c81"
     },
     {
       "bytes": 770,
@@ -3118,6 +3213,11 @@
       "sha256": "6586fcad351704f04c9c6daa1b5f321b955f8cc90307db3b2707a20c3afee5ea"
     },
     {
+      "bytes": 760,
+      "path": "dynamic/社交/2026-12-01 00-02-21 AI身份错位笑料_2e696654d7a5.md",
+      "sha256": "6bbaeb23eb9f3cfb8b3bfecdfb0ea42d501459aea25ddb7e723e924bbaf45681"
+    },
+    {
       "bytes": 652,
       "path": "dynamic/穿搭/2026-11-18 17-24-21 闲鱼花嫁裙分享_518cdea8e9cd.md",
       "sha256": "e8c940117570e76a6bffe9693fdee957bbd66755d98bcb9c6d7b16a0fe54080b"
@@ -3156,6 +3256,11 @@
       "bytes": 840,
       "path": "dynamic/编程/2026-11-30 00-01-02 AI提示词风格调整_25fb8d2ba92c.md",
       "sha256": "9b0495098fd539072cc56f051a7382a89f3213b63d2b84fca9335c5bbd8ce242"
+    },
+    {
+      "bytes": 746,
+      "path": "dynamic/编程/2026-12-01 00-00-36 Notion工具极简配置_89eb663cda92.md",
+      "sha256": "8cec2d481fca75560315be31703fd05e59aca58922704ea330ccf1926a29ab98"
     },
     {
       "bytes": 659,
@@ -3518,9 +3623,9 @@
       "sha256": "930befdb0d666d6dd11d73437f6cfae31722b313534647a01e46402f0ff51c26"
     },
     {
-      "bytes": 1005,
+      "bytes": 1020,
       "path": "plans/active/2026-11-20 13-22-29_335167181e8a.md",
-      "sha256": "d9bf59cc7559c8469c6aa275400fb01953fe1dd6a1095762a80d37daa2a5ae76"
+      "sha256": "fc63fa811ee7a318584fdaf3627d72592dc73c91099a88da7b5ae81c6aefd3e0"
     },
     {
       "bytes": 1476,
@@ -3528,10 +3633,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-11-30T16:46:27+00:00",
+  "generated_at": "2026-12-01T16:46:38+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 507808
+  "total_bytes": 528004
 }
