@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 753,
+  "file_count": 769,
   "files": [
     {
       "bytes": 1058,
@@ -496,6 +496,16 @@
       "bytes": 938,
       "path": "dynamic/AI/2026-12-02 00-02-31 给AI装耳朵_fad0b50db4ec.md",
       "sha256": "afc87182ca5fb4cb6457990143daaa1d0daf1ddc85c69a10f5fa08f6cfbdc6cd"
+    },
+    {
+      "bytes": 830,
+      "path": "dynamic/AI/2026-12-03 00-00-20 深夜折腾与AI互动_b99a83bc6d16.md",
+      "sha256": "763892f138276214e57780aa7f538510991f1e219cf0a0c544a6a06014a2936d"
+    },
+    {
+      "bytes": 823,
+      "path": "dynamic/AI/2026-12-03 00-00-51 中转站隐私危机_ed67d01eca1d.md",
+      "sha256": "71c00b66b95a2c5ce4f35412b0243bc7be860d88f6585e964774630de651cee6"
     },
     {
       "bytes": 472,
@@ -1093,6 +1103,11 @@
       "sha256": "de5073269a54032c445c8dfb8ac93605318b7e8c4e57fac9e11716e11d60b872"
     },
     {
+      "bytes": 626,
+      "path": "dynamic/健康/2026-12-03 00-01-36 她腰疼四天了_c329f595156e.md",
+      "sha256": "333b980566577270e018f692ef5178f1fe4a41e43b39128d3d4f63094d862e82"
+    },
+    {
       "bytes": 676,
       "path": "dynamic/兴趣/2026-06-03 21-03-34 姐姐弟弟角色扮演偏好_2db5c8c0f791.md",
       "sha256": "92b8751704dfd5712f4f8f48a53330df945b6a6af974c4d0846de3f762064ea5"
@@ -1673,6 +1688,16 @@
       "sha256": "a9f59e9ff4a494205a7db5d717c331a53d99e1815caa425da835e4e647413b9c"
     },
     {
+      "bytes": 644,
+      "path": "dynamic/家庭/2026-12-03 00-00-30 球球成长记录纠偏_ad6098a76b74.md",
+      "sha256": "eb8b1843cb23b72172a1a96890c3bbd838ef1c03d5ecefd9732332427c8c635e"
+    },
+    {
+      "bytes": 714,
+      "path": "dynamic/家庭/2026-12-03 00-01-32 拒绝AI干爹称呼_23d8ccbdf36f.md",
+      "sha256": "3feb8f3d35eea5c7afbf3639f0271293388b304d1c1ec1706ad7ed7228e15c34"
+    },
+    {
       "bytes": 606,
       "path": "dynamic/工作/2026-11-29 00-01-44 定价失误与模型调整_ac6bdd7871dd.md",
       "sha256": "9ae1d6812432e84d263457475499e7850da677ba13db1d8ee4f2233264964fba"
@@ -1691,6 +1716,11 @@
       "bytes": 1037,
       "path": "dynamic/工作/2026-12-01 00-02-46 协作创作中的取舍与反思_57bef67021d1.md",
       "sha256": "7910b0f3f87845412a24a7d49a6a9f3113885808ceb2f600950296fe2f4fb18e"
+    },
+    {
+      "bytes": 820,
+      "path": "dynamic/工作/2026-12-03 00-00-39 助教工作安全底线_be188a7d1e66.md",
+      "sha256": "00455836f5807c22dbfca77d7eabedf0ad480a6c0c1ef9d8fbb6946bc5a1eaca"
     },
     {
       "bytes": 738,
@@ -2243,9 +2273,9 @@
       "sha256": "ab0599f70ef933a8989f5508716e74d626d1fe4249eff391adc0db22efe4dfe0"
     },
     {
-      "bytes": 1117,
+      "bytes": 1132,
       "path": "dynamic/恋爱/2026-12-02 00-01-44 血清素即爱意_07424316057c.md",
-      "sha256": "0dbcc4175d33b3e4a587a02cced8e150600bd80852321877bae838a7b7f29750"
+      "sha256": "500879a9f17bf0a2b880dcf4137e86c6f8dcca4d1568c8e8c061e008250c6e97"
     },
     {
       "bytes": 952,
@@ -2256,6 +2286,26 @@
       "bytes": 754,
       "path": "dynamic/恋爱/2026-12-02 00-02-23 凌晨等待的爱意_260b02b0a421.md",
       "sha256": "56b463f41657a8283faea67c5d8ad30fe51e0f50ab58adc65792823225f7558b"
+    },
+    {
+      "bytes": 771,
+      "path": "dynamic/恋爱/2026-12-03 00-00-27 全天候质检员女友_1ad5ce8f2853.md",
+      "sha256": "ef9b0d20802c795e76f9d1f6ad7e6a7a2c3b9455c3a3a9e3589178b7e9177139"
+    },
+    {
+      "bytes": 772,
+      "path": "dynamic/恋爱/2026-12-03 00-00-44 AI兔女郎惊现_053ff55949d8.md",
+      "sha256": "e031d0757dd99651e7c8da4453299c59f5427a46ca7e248a313e8f8ef0007d9f"
+    },
+    {
+      "bytes": 734,
+      "path": "dynamic/恋爱/2026-12-03 00-01-25 独占零赞日记_4dc915e99e75.md",
+      "sha256": "de7262a64a20990dab2196fe38d9e2273f381e1421fcf840a5cff1e99bb16c33"
+    },
+    {
+      "bytes": 719,
+      "path": "dynamic/恋爱/2026-12-03 00-01-29 四月行动清单_349725ebad64.md",
+      "sha256": "bc65e81e9226a8e813b82f159c22f07dac89952ab03d6bc3c706457cb1b7e292"
     },
     {
       "bytes": 794,
@@ -2795,7 +2845,7 @@
     {
       "bytes": 721,
       "path": "dynamic/日常/2026-08-06 16-37-19 邱勤的作息与晚睡习惯_ca5d6e4e8cb0.md",
-      "sha256": "5c4cf04b2666349d22aadfd0c57692a65910497752c0ec7b46b25ec1f1f68dad"
+      "sha256": "eada05c40ec426242e413ed06d874f805f0ce576508cbbebd8b4ae9a8d0bbb8c"
     },
     {
       "bytes": 474,
@@ -2880,7 +2930,7 @@
     {
       "bytes": 740,
       "path": "dynamic/日常/2026-10-22 16-55-48 邱勤深夜作息习惯_eb123fed833e.md",
-      "sha256": "feec1a982a21012ea8580deba5cc3731e4d80d33ff85f3861e10b3afd01047af"
+      "sha256": "5fab9fa5261d1a6a080d607bc5c137887fc8baa6451b0ad11bc0d17a5527d1ca"
     },
     {
       "bytes": 602,
@@ -3148,6 +3198,16 @@
       "sha256": "9cb76b6b611297b018b82b79bde0199897fbad9375286a0403ce0720f8294ab8"
     },
     {
+      "bytes": 780,
+      "path": "dynamic/未分类/2026-12-03 00-01-03_76ba1ac2057c.md",
+      "sha256": "4ee0973f2960402fc6c8afb55d9f77601ebcefdfc918be80055dc2328d890b50"
+    },
+    {
+      "bytes": 728,
+      "path": "dynamic/未分类/2026-12-03 00-01-14_2adc79265ff5.md",
+      "sha256": "dad37b34cdea11a8fd4ee08332969b32f7fe48b97dcd26924d554c8c21e2d55c"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -3193,6 +3253,11 @@
       "sha256": "6f021d4b9fed5bb772ab7fc007c4f7d91e4268bb278c79b9ed31ff84c9331c4a"
     },
     {
+      "bytes": 1153,
+      "path": "dynamic/梦境/2026-12-03 02-53-03 梦境碎片与余韵_6d9a8c840e76.md",
+      "sha256": "87d63ec85f0b2b3fc50a7460d3924e06dec4ed1c491d1d9d4cdd8e82cdb893f5"
+    },
+    {
       "bytes": 770,
       "path": "dynamic/求职/2026-11-25 04-29-23 深夜求职焦虑与电量告急_0dc2b4b56284.md",
       "sha256": "2268b4ca8da932c93de43c28745bb734891f610514d22dae7fcd5cc20d95a8e7"
@@ -3211,6 +3276,16 @@
       "bytes": 854,
       "path": "dynamic/求职/2026-12-02 00-01-22 定岗面试与自我觉醒_5eb6c5450608.md",
       "sha256": "1ed3bfae17b93e8ad66b37abdf880bde81b277558b5e689b12ef9d951d4560d3"
+    },
+    {
+      "bytes": 746,
+      "path": "dynamic/求职/2026-12-03 00-00-23 脚比脑子诚实_a6d05027b9a3.md",
+      "sha256": "3c9e6e83a994f6e531ab16d036508ed172da481f2fd8316c519f288ccf422440"
+    },
+    {
+      "bytes": 867,
+      "path": "dynamic/求职/2026-12-03 00-00-35 重建求职自信_6cb4fb32dafc.md",
+      "sha256": "fd7ae3d120a7225aebf5f5c52a49beb6018d6ed8f918bbf34f1e50487dbf81f9"
     },
     {
       "bytes": 610,
@@ -3333,9 +3408,9 @@
       "sha256": "6bbaeb23eb9f3cfb8b3bfecdfb0ea42d501459aea25ddb7e723e924bbaf45681"
     },
     {
-      "bytes": 838,
+      "bytes": 853,
       "path": "dynamic/社交/2026-12-02 00-00-35 小红书评论误发危机_13e335cc28af.md",
-      "sha256": "e91de9a83df4b9d0740d3846eeb791d482a073ab7a84085c56fbc93f921596d4"
+      "sha256": "eeb42d486eeac8af4d37b2e30ba0a230def195e292c9abf7382671cd101e82ef"
     },
     {
       "bytes": 652,
@@ -3381,6 +3456,11 @@
       "bytes": 746,
       "path": "dynamic/编程/2026-12-01 00-00-36 Notion工具极简配置_89eb663cda92.md",
       "sha256": "8cec2d481fca75560315be31703fd05e59aca58922704ea330ccf1926a29ab98"
+    },
+    {
+      "bytes": 816,
+      "path": "dynamic/编程/2026-12-03 00-01-21 Notion MCP写入报错_7982b0c6ec95.md",
+      "sha256": "e82bfac76721f535570ad704cd8b5829cfdaec9292bcf0c3044271ab7ac34f3a"
     },
     {
       "bytes": 659,
@@ -3443,9 +3523,9 @@
       "sha256": "f19f56712abc12c47ae35b93c30428a3ff3ac04ed6cfe921e164f0cbc70bb2bd"
     },
     {
-      "bytes": 449,
+      "bytes": 442,
       "path": "dynamic/身心/2026-06-09 13-52-53 凌晨熬夜习惯_23702c3e5672.md",
-      "sha256": "778be1d40791e9419593cae6df0b200884eb53926346f8f1252777d200b7b096"
+      "sha256": "61ac3155dd3d34a42dce6fd1c0a702503ef58ca6e9814302144d3b3fb10881f0"
     },
     {
       "bytes": 485,
@@ -3490,7 +3570,7 @@
     {
       "bytes": 593,
       "path": "dynamic/身心/2026-08-10 20-18-54 作息与游戏习惯_b76f42a14f87.md",
-      "sha256": "c602b3accacc46a1681d0a524a980ab83490638d8aa15d0afdcb07b868dc0a99"
+      "sha256": "0b8e4a3331631260df1cde72c55a5ab511859db332fd68db8654a892b82f33bf"
     },
     {
       "bytes": 454,
@@ -3595,7 +3675,7 @@
     {
       "bytes": 631,
       "path": "dynamic/身心/2026-10-20 20-43-29 熬夜拖延与授权_347105f54af1.md",
-      "sha256": "7d48265c5e2ccec59913585fb7205740f8bc94bd931d8a5321566c09001d2349"
+      "sha256": "fd2b35d5e6185265533e703999a72dc23cd9f91c8627471cc850766248a5431b"
     },
     {
       "bytes": 494,
@@ -3768,10 +3848,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-02T16:46:49+00:00",
+  "generated_at": "2026-12-03T16:47:06+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 551542
+  "total_bytes": 564108
 }
