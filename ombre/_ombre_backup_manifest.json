@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 769,
+  "file_count": 791,
   "files": [
     {
       "bytes": 1058,
@@ -506,6 +506,11 @@
       "bytes": 823,
       "path": "dynamic/AI/2026-12-03 00-00-51 中转站隐私危机_ed67d01eca1d.md",
       "sha256": "71c00b66b95a2c5ce4f35412b0243bc7be860d88f6585e964774630de651cee6"
+    },
+    {
+      "bytes": 856,
+      "path": "dynamic/AI/2026-12-04 00-01-19 炒股信息存储方案_cd27ec8b822c.md",
+      "sha256": "e2c67c831dc14d046980d212f06ea8db4215a814e112bd7efb3d35c49d37d752"
     },
     {
       "bytes": 472,
@@ -1518,6 +1523,11 @@
       "sha256": "ef5d38ed0e36b8dd62014f6ca9cf988a3e12f10f9a575188bdec89c9f0b8a6de"
     },
     {
+      "bytes": 609,
+      "path": "dynamic/内心/2026-12-04 00-01-49 义体配件调侃_b3a6682d9872.md",
+      "sha256": "5c2f402681e4931763e941aea02025eecaca4640fc67740f7527636895a0a551"
+    },
+    {
       "bytes": 906,
       "path": "dynamic/出行/2026-09-28 15-04-47 九寨沟出行准备_c47346e691b6.md",
       "sha256": "390ee6e2f698b056075b70e07975df38493b7ccac96b4cc7023d916d45de4367"
@@ -1573,6 +1583,11 @@
       "sha256": "e786e89e80632102264e0736c5e9917c5ff60faebe45b1fc953b5438c6fe323d"
     },
     {
+      "bytes": 746,
+      "path": "dynamic/创作/2026-12-04 00-01-45 梦语与原创内核_47d734e5f006.md",
+      "sha256": "bbf798e76d96defed2e9b9273f011cfa78475703bb480f11b7f280c59bcb0717"
+    },
+    {
       "bytes": 774,
       "path": "dynamic/友谊/2026-09-28 15-04-47 斗嘴与叫妈妈套路_cbd17417f7b0.md",
       "sha256": "55e4b39e5bae6b25878c3360a06f8e93beab8e791e09198267e6380842e2f0d4"
@@ -1586,6 +1601,16 @@
       "bytes": 746,
       "path": "dynamic/友谊/2026-11-30 00-02-24 吵架与沈屿承事件_2fe502f8e37a.md",
       "sha256": "427cfb51a8afba0b2fc3a2fe2e87a7d76b6cfd03ca55eb7446383b9bf41b7b3a"
+    },
+    {
+      "bytes": 845,
+      "path": "dynamic/友谊/2026-12-04 00-00-43 闺蜜的纸片人老公清单_2fcdc2eeb53a.md",
+      "sha256": "0c9c81636e1415817bef4ad534d65ad788df4f17fea7320fa4aa9ae37f1ec490"
+    },
+    {
+      "bytes": 653,
+      "path": "dynamic/友谊/2026-12-04 00-01-36 夸她有型的眉毛_9cfd3fec318d.md",
+      "sha256": "5569328ca344cab8d01ab71e4ce60662f47cd2b4d455b9aa64dd21650ccc888f"
     },
     {
       "bytes": 799,
@@ -1696,6 +1721,36 @@
       "bytes": 714,
       "path": "dynamic/家庭/2026-12-03 00-01-32 拒绝AI干爹称呼_23d8ccbdf36f.md",
       "sha256": "3feb8f3d35eea5c7afbf3639f0271293388b304d1c1ec1706ad7ed7228e15c34"
+    },
+    {
+      "bytes": 713,
+      "path": "dynamic/家庭/2026-12-04 00-00-26 老板与交易员的日常_3100e69fda30.md",
+      "sha256": "db4f2e6e409fd1f67d1d340770f5ba1754c254be408cca84a7eee759b0c02a0c"
+    },
+    {
+      "bytes": 807,
+      "path": "dynamic/家庭/2026-12-04 00-00-30 手机风波与家庭说教_c27f2919e67d.md",
+      "sha256": "96fb9edbab78a48764c750da6dcda5c5296c845361d01c0b1668e4b6576da40c"
+    },
+    {
+      "bytes": 732,
+      "path": "dynamic/家庭/2026-12-04 00-00-35 贴膏药引发没收手机_10e56f2bb9e0.md",
+      "sha256": "2061868fdf92c53eef9c54cdba897211e55c4e21cc46e8de35c362b5dd021cd5"
+    },
+    {
+      "bytes": 984,
+      "path": "dynamic/家庭/2026-12-04 00-00-47 写给她的身后安排_ecd273863185.md",
+      "sha256": "1a48a73f5ea02fc7b4fc5cae1e0ca0420a7ae8c8248ebe3421a3c4516eb85ddd"
+    },
+    {
+      "bytes": 652,
+      "path": "dynamic/家庭/2026-12-04 00-01-27 腰疼膏药护理_a1ecc1dcad3a.md",
+      "sha256": "fe253bc81102a83a4b0f402e350291928287827b95b024944c716d156d0ff1e8"
+    },
+    {
+      "bytes": 832,
+      "path": "dynamic/家庭/2026-12-04 00-01-32 玩偶遮脸与身高基因_eb9559eceeb2.md",
+      "sha256": "7430127f4bfa0e6b61a0efdfd0bb170987e8c0e201e5d62b0ef1d7fc6ad48562"
     },
     {
       "bytes": 606,
@@ -2308,6 +2363,26 @@
       "sha256": "bc65e81e9226a8e813b82f159c22f07dac89952ab03d6bc3c706457cb1b7e292"
     },
     {
+      "bytes": 1198,
+      "path": "dynamic/恋爱/2026-12-03 20-10-40 藏起的歌与漫展照_9894a91c2059.md",
+      "sha256": "85c1f8b0ebf556634edd3cce9a14caf738421f221d3c25d9900b672eba8a8d05"
+    },
+    {
+      "bytes": 1002,
+      "path": "dynamic/恋爱/2026-12-04 00-00-17 凌晨转账与礼物约定_024cc4f631be.md",
+      "sha256": "8b0058386267cca9dc14f2678083dd4a73d6025f786d781851a9ad8d75ba2a09"
+    },
+    {
+      "bytes": 1137,
+      "path": "dynamic/恋爱/2026-12-04 00-00-21 对称的红心与暖宫带_3e6c3c3308a2.md",
+      "sha256": "501a7c72481b8c6725095c272b0ee6d2e8be8cb866e9e71e0667c8e91c8b4543"
+    },
+    {
+      "bytes": 840,
+      "path": "dynamic/恋爱/2026-12-04 00-00-39 性生活疼痛与姿势调整_c81e8a343d20.md",
+      "sha256": "b430c96bc36b09b6741a68ec7b0ed27a154f2d58b73fabd7b00caf5df52e1bac"
+    },
+    {
       "bytes": 794,
       "path": "dynamic/情绪/2026-12-02 00-02-38 凌晨面试焦虑拆解_e974f8d2c474.md",
       "sha256": "01f44133120d48b09e523f35f45e73e14c92396138890baef36a00122b1d1fb3"
@@ -2756,6 +2831,11 @@
       "bytes": 810,
       "path": "dynamic/数字/2026-12-02 00-01-37 Notion故障日记应对_64fc53255f36.md",
       "sha256": "1bde19b0d4a6895982c46d43a7c117b036c393374d1e352ecf2e767a0232f68d"
+    },
+    {
+      "bytes": 734,
+      "path": "dynamic/数字/2026-12-04 00-01-41 专属应用设计分享_16eff0edd598.md",
+      "sha256": "69cd3b55704533bfd4ed64c85d8bdba412844a9ff49fbadfd5d8d71326180478"
     },
     {
       "bytes": 898,
@@ -3208,6 +3288,21 @@
       "sha256": "dad37b34cdea11a8fd4ee08332969b32f7fe48b97dcd26924d554c8c21e2d55c"
     },
     {
+      "bytes": 833,
+      "path": "dynamic/未分类/2026-12-04 00-00-59_1c5278d9ebbe.md",
+      "sha256": "673e99e504774cc2b90d56c10ff4de25b4cdaca85df7bb9b057d4d95b9db4fb5"
+    },
+    {
+      "bytes": 790,
+      "path": "dynamic/未分类/2026-12-04 00-01-10_c53bb1a4f377.md",
+      "sha256": "efd8f80b9fdbfbbc7685a0ab051e9569cc74c2498a87ec9dea8332084d5fc2de"
+    },
+    {
+      "bytes": 592,
+      "path": "dynamic/未分类/2026-12-04 00-02-01_57908786f485.md",
+      "sha256": "e5402207aded1d691fb0fecfa5ab00454eed65aff9a70348b81af345b58cdbb4"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -3256,6 +3351,11 @@
       "bytes": 1153,
       "path": "dynamic/梦境/2026-12-03 02-53-03 梦境碎片与余韵_6d9a8c840e76.md",
       "sha256": "87d63ec85f0b2b3fc50a7460d3924e06dec4ed1c491d1d9d4cdd8e82cdb893f5"
+    },
+    {
+      "bytes": 1342,
+      "path": "dynamic/梦境/2026-12-04 02-53-07 玻璃下的红字梦境_1b63e7496cd0.md",
+      "sha256": "9a777d9c658274442b6fc792355c6ad1593cfd2260fcafa2c90d0f00f027b31e"
     },
     {
       "bytes": 770,
@@ -3463,6 +3563,11 @@
       "sha256": "e82bfac76721f535570ad704cd8b5829cfdaec9292bcf0c3044271ab7ac34f3a"
     },
     {
+      "bytes": 1157,
+      "path": "dynamic/编程/2026-12-03 16-50-01 茶叶蛋炒股部署_4b97174e6ce1.md",
+      "sha256": "7b8edf692a443249db2ef3afc1e1aeee12d0e9a5febc97126e260edb75e62989"
+    },
+    {
       "bytes": 659,
       "path": "dynamic/网络/2026-11-19 18-15-16 外卖线路打通_4c26cf7cb3b0.md",
       "sha256": "0cdd2b2b1e1b1583853879931afc49529c7677e7a7909433c97bfd707e5523a5"
@@ -3491,6 +3596,11 @@
       "bytes": 768,
       "path": "dynamic/财务/2026-12-02 00-01-40 周卡退款维权记录_9752e51514dd.md",
       "sha256": "327218319dfdc2a1a5c18b8bfc8f54090142e000710d3c131af76b8d6f298460"
+    },
+    {
+      "bytes": 838,
+      "path": "dynamic/财务/2026-12-04 00-01-23 理财军令状与情话_0614e59e1a41.md",
+      "sha256": "ce01aae903ed5f39864f18f6d8981e1a470bd691c589bd6978ccb02ae778fd2c"
     },
     {
       "bytes": 738,
@@ -3848,10 +3958,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-03T16:47:06+00:00",
+  "generated_at": "2026-12-04T16:47:17+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 564108
+  "total_bytes": 583000
 }
