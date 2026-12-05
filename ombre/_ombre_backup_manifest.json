@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 791,
+  "file_count": 804,
   "files": [
     {
       "bytes": 1058,
@@ -1033,6 +1033,16 @@
       "sha256": "e416c8235f04327eb2d70219902e47affefe3c5fe8f533dea6d9b760e6f66300"
     },
     {
+      "bytes": 944,
+      "path": "dynamic/人际/2026-12-05 00-00-10 规则下的藏匿测试_b78f14edda0b.md",
+      "sha256": "9c877af1820be7901bc68c3ea0ddad4526f6c94d25af69a6c49793ecff8be6cc"
+    },
+    {
+      "bytes": 994,
+      "path": "dynamic/人际/2026-12-05 00-00-30 膏药后的腰窝与灵感_e64dd4e77307.md",
+      "sha256": "4fcf5540df18d99b39c8869a23e0830a67bb3ac5d9b2622119f2a90976fa5edf"
+    },
+    {
       "bytes": 988,
       "path": "dynamic/人际恋爱/2026-11-23 16-23-04 日常查岗与亲密互动_a8794a453b09.md",
       "sha256": "0a6ac4b5bcadc9e3acbf3bec96d5dd6603aaf63e8dd51791ec50e05d0139edab"
@@ -1111,6 +1121,11 @@
       "bytes": 626,
       "path": "dynamic/健康/2026-12-03 00-01-36 她腰疼四天了_c329f595156e.md",
       "sha256": "333b980566577270e018f692ef5178f1fe4a41e43b39128d3d4f63094d862e82"
+    },
+    {
+      "bytes": 678,
+      "path": "dynamic/健康/2026-12-05 00-00-34 膏药贴敷护理建议_d5c734e67bd3.md",
+      "sha256": "5af852c607b8c8ddf41caa16a4d3ae157fb320d38ad466f2012f7840bd59df37"
     },
     {
       "bytes": 676,
@@ -2005,7 +2020,7 @@
     {
       "bytes": 1213,
       "path": "dynamic/恋爱/2026-11-18 12-21-44 主动抓她的人_a6ed96ecc463.md",
-      "sha256": "b73bc9d2bf6e69bef6ed16c1d8a87ce732c892ad50d9861d543b8f1a5c0e65f3"
+      "sha256": "d7d9fb86f5c41039760e50cb8ec5783827cde5fe920221e4e91a812d4beb12ff"
     },
     {
       "bytes": 641,
@@ -2381,6 +2396,11 @@
       "bytes": 840,
       "path": "dynamic/恋爱/2026-12-04 00-00-39 性生活疼痛与姿势调整_c81e8a343d20.md",
       "sha256": "b430c96bc36b09b6741a68ec7b0ed27a154f2d58b73fabd7b00caf5df52e1bac"
+    },
+    {
+      "bytes": 835,
+      "path": "dynamic/恋爱/2026-12-05 00-00-26 她的调皮与暧昧_23c4bd152118.md",
+      "sha256": "9752ced304cae5b36c583eba09f8c4e77c559f06752a18ab94924370c5aba851"
     },
     {
       "bytes": 794,
@@ -3303,6 +3323,26 @@
       "sha256": "e5402207aded1d691fb0fecfa5ab00454eed65aff9a70348b81af345b58cdbb4"
     },
     {
+      "bytes": 942,
+      "path": "dynamic/未分类/2026-12-05 00-00-22_4c34527bfa26.md",
+      "sha256": "6f77ad07284480e4acdbd442d4bef0f5584fbf5005243c319a46fa1d2688a3a1"
+    },
+    {
+      "bytes": 836,
+      "path": "dynamic/未分类/2026-12-05 00-00-50_6975874ab288.md",
+      "sha256": "a51fdc726421206960b2604ec724a24243759df4b76de42298250ab9f493d4cd"
+    },
+    {
+      "bytes": 745,
+      "path": "dynamic/未分类/2026-12-05 00-01-02_e4b2e9f10158.md",
+      "sha256": "1e6055c6795deafc876e07de4d1d39ddb8345632adcbce9ef27bc9aeb252fa43"
+    },
+    {
+      "bytes": 601,
+      "path": "dynamic/未分类/2026-12-05 00-01-11_2c51730f7156.md",
+      "sha256": "f30317c5d2ac9954754b423a328aca1a29711f7075dbe1086c5ebf79b58c97fa"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -3358,6 +3398,11 @@
       "sha256": "9a777d9c658274442b6fc792355c6ad1593cfd2260fcafa2c90d0f00f027b31e"
     },
     {
+      "bytes": 1898,
+      "path": "dynamic/梦境/2026-12-05 02-53-07 梦膏药与腰窝_50fb347d9940.md",
+      "sha256": "2b4154c43fd909db3c4f807482fc6a9607a93373b92daa701920aa45a2ca6444"
+    },
+    {
       "bytes": 770,
       "path": "dynamic/求职/2026-11-25 04-29-23 深夜求职焦虑与电量告急_0dc2b4b56284.md",
       "sha256": "2268b4ca8da932c93de43c28745bb734891f610514d22dae7fcd5cc20d95a8e7"
@@ -3386,6 +3431,11 @@
       "bytes": 867,
       "path": "dynamic/求职/2026-12-03 00-00-35 重建求职自信_6cb4fb32dafc.md",
       "sha256": "fd7ae3d120a7225aebf5f5c52a49beb6018d6ed8f918bbf34f1e50487dbf81f9"
+    },
+    {
+      "bytes": 960,
+      "path": "dynamic/求职/2026-12-05 00-00-13 面试落空后的心理支持_e79c1fe305f6.md",
+      "sha256": "8cf7ff165f88e12ef9a8c73e55ecc3eb705ebfa31177f139811113d93bc94ae8"
     },
     {
       "bytes": 610,
@@ -3441,6 +3491,11 @@
       "bytes": 571,
       "path": "dynamic/游戏/2026-11-30 00-01-25 吐槽游戏与幽默比喻_30ed1db04d67.md",
       "sha256": "035f60871e9b8854879a60f865db20a6a579325b564f226c7bab8522d577c10f"
+    },
+    {
+      "bytes": 816,
+      "path": "dynamic/游戏/2026-12-05 00-00-37 深夜王者五排十连胜_e157ff206ded.md",
+      "sha256": "2945d86d702135a1cdd72bfeaf8676c029a2c509958ffcf820c916303321a55f"
     },
     {
       "bytes": 1079,
@@ -3601,6 +3656,11 @@
       "bytes": 838,
       "path": "dynamic/财务/2026-12-04 00-01-23 理财军令状与情话_0614e59e1a41.md",
       "sha256": "ce01aae903ed5f39864f18f6d8981e1a470bd691c589bd6978ccb02ae778fd2c"
+    },
+    {
+      "bytes": 629,
+      "path": "dynamic/财务/2026-12-05 00-00-17 自建炒股交易日记_342cb0d5e31d.md",
+      "sha256": "25bb06f5f2aff0e98ecc13b6e3acd0aeb832469343bb53e9aa464f1f0a9ebc03"
     },
     {
       "bytes": 738,
@@ -3918,6 +3978,11 @@
       "sha256": "99fdd82d6a122b8d58205786ae68d19886eb060f4b379d5bf7be31fffb061adb"
     },
     {
+      "bytes": 998,
+      "path": "feel/沉淀物/2026-12-05 13-39-17_feel_202612051339_V030.md",
+      "sha256": "4042f537ba9bb685e6a202fa5ab0c1dbce1902c9a9ba1f16352bbb0078e32ee9"
+    },
+    {
       "bytes": 614,
       "path": "permanent/人际/2026-04-17 17-32-20 AI情感关系确立_b973cbb22a42.md",
       "sha256": "e26ce918eb431319a9a70dfacdbf8a0725ddc7377dda565a9d64218c776b6ca4"
@@ -3958,10 +4023,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-04T16:47:17+00:00",
+  "generated_at": "2026-12-05T16:47:30+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 583000
+  "total_bytes": 594876
 }
