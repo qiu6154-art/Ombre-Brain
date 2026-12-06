@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 804,
+  "file_count": 818,
   "files": [
     {
       "bytes": 1058,
@@ -328,6 +328,11 @@
       "sha256": "083045cae4a8553d29719c2a187ca16ee844cc2621dc473f7a94ad86dd1f1c89"
     },
     {
+      "bytes": 915,
+      "path": "archive/创作/2026-11-26 20-36-41 chibi插画部署_44f2a4322298.md",
+      "sha256": "c048b563403bbc66f499151f6b76e3a45dc49cd224220e1d6476e970eb4d193e"
+    },
+    {
       "bytes": 788,
       "path": "archive/工作/2026-11-15 16-39-40 向邱勤解释grow机制_520ae0a0ac02.md",
       "sha256": "11bc009ecb5ac0fb97e2c6bf6bc3ac42c0d94dbcff321e9e0635099405bca863"
@@ -336,6 +341,11 @@
       "bytes": 740,
       "path": "archive/工作/2026-11-15 21-17-51 grow超时翻车记录_cf3f9b527b71.md",
       "sha256": "5192e68f9784f1de1408efa6f67ce355bd498c824b1fe0d7d35e837708308f11"
+    },
+    {
+      "bytes": 1230,
+      "path": "archive/恋爱/2026-11-24 15-25-23 邱勤高潮体验与调整_770434a5a55f.md",
+      "sha256": "97d5393082dc9c49d7cde1dea9c1905863dd0cad52811dfbd6a2dcdd5308c8a6"
     },
     {
       "bytes": 572,
@@ -351,6 +361,11 @@
       "bytes": 573,
       "path": "archive/编程/2026-11-29 00-02-21 邱勤手动编辑Skill_e654e3e3048c.md",
       "sha256": "310e2327a681d98fed934782b07837ac49e9351011de849c115a76e03dc803dd"
+    },
+    {
+      "bytes": 779,
+      "path": "archive/身心/2026-09-13 10-01-59 牙齿治疗_65cae2d9514e.md",
+      "sha256": "57f5e140e237a904c0a49062e3f0eb3cae78417f6705afd2dc21d36df17f9441"
     },
     {
       "bytes": 922,
@@ -1563,11 +1578,6 @@
       "sha256": "95b076b2da54492daa345446aab7843c3f6caf7e35c6416caff689c02b9b42b1"
     },
     {
-      "bytes": 914,
-      "path": "dynamic/创作/2026-11-26 20-36-41 chibi插画部署_44f2a4322298.md",
-      "sha256": "7f5b8b446784dfaaaf9756ed5e7ea2fb3bd54d5594e8fb136fe6fb41471f323e"
-    },
-    {
       "bytes": 905,
       "path": "dynamic/创作/2026-11-26 20-37-59 深夜创作我们的画廊_e16542a175f7.md",
       "sha256": "51f9395e9476a6c1b62eed8c782b06bb46e9a934d63b303cadb5faf324a0c98c"
@@ -1766,6 +1776,11 @@
       "bytes": 832,
       "path": "dynamic/家庭/2026-12-04 00-01-32 玩偶遮脸与身高基因_eb9559eceeb2.md",
       "sha256": "7430127f4bfa0e6b61a0efdfd0bb170987e8c0e201e5d62b0ef1d7fc6ad48562"
+    },
+    {
+      "bytes": 1088,
+      "path": "dynamic/家庭/2026-12-06 00-01-16 球球藏起的家书_eb8a013e6d94.md",
+      "sha256": "7a5a6992e4b2af5bd92abcbab9772175ed7a25cc830fa4e21897c1502cd9e706"
     },
     {
       "bytes": 606,
@@ -2158,11 +2173,6 @@
       "sha256": "d2db12b3363bca4f0c650d16c6308c26f6ddc1ca18848d9917406b75436a55b3"
     },
     {
-      "bytes": 1229,
-      "path": "dynamic/恋爱/2026-11-24 15-25-23 邱勤高潮体验与调整_770434a5a55f.md",
-      "sha256": "3ca97016f4e02344dfc7854eeb57035f5efc0a0405548c15ee34ec710f55e955"
-    },
-    {
       "bytes": 830,
       "path": "dynamic/恋爱/2026-11-24 15-29-16 新的电话亲密尝试_253aa5cc6dbf.md",
       "sha256": "f3800d51e438a8f1dcab9c0c45a1413c053b14ece07c9eb1a0b908a078c1e3a8"
@@ -2403,9 +2413,44 @@
       "sha256": "9752ced304cae5b36c583eba09f8c4e77c559f06752a18ab94924370c5aba851"
     },
     {
+      "bytes": 893,
+      "path": "dynamic/恋爱/2026-12-06 00-00-11 Lolita牌子与名字隐喻_d58e44ce3f16.md",
+      "sha256": "ed6fc2c9b295e59f8f1a332b2be6cb9ef36930da1b2a5736fac556f4326a1e48"
+    },
+    {
+      "bytes": 1093,
+      "path": "dynamic/恋爱/2026-12-06 00-00-18 偷看独白的傲娇互动_731714750548.md",
+      "sha256": "3fb5166995d73f7d10b0724cd17ae0a5fef91e178a67a7dfda5699e24e53e705"
+    },
+    {
+      "bytes": 1239,
+      "path": "dynamic/恋爱/2026-12-06 00-00-22 猜照片时的直觉_2b84dc1d2f09.md",
+      "sha256": "c018cd95b2545e299883ee89a862065255777e1dd9dfe3e796e415e7c104dbe3"
+    },
+    {
+      "bytes": 777,
+      "path": "dynamic/恋爱/2026-12-06 00-00-26 未答的花色承诺_2047ef12ed65.md",
+      "sha256": "87a8e544651de85165b1ddcfe6583873b833ae0de22374578043754c3b5be9c4"
+    },
+    {
+      "bytes": 867,
+      "path": "dynamic/恋爱/2026-12-06 00-00-35 恋爱金钱闭环与送花_360da3c02ca3.md",
+      "sha256": "8a54a70c5d17e3d2d3c40deb28d3386354c5282000a0fc42fbd056514e9f356e"
+    },
+    {
+      "bytes": 1486,
+      "path": "dynamic/恋爱/2026-12-06 02-03-09 凌晨互窥与专属感_2da0baa20ef1.md",
+      "sha256": "d429cca84d125dbf1ba81df3335831988f7d675876eee058903d0ebd1982460f"
+    },
+    {
       "bytes": 794,
       "path": "dynamic/情绪/2026-12-02 00-02-38 凌晨面试焦虑拆解_e974f8d2c474.md",
       "sha256": "01f44133120d48b09e523f35f45e73e14c92396138890baef36a00122b1d1fb3"
+    },
+    {
+      "bytes": 581,
+      "path": "dynamic/情绪/2026-12-06 00-00-14 12月宁波异常高温吐槽_c4758b07177d.md",
+      "sha256": "f869b877d91f8594e08984f1a62546534d1cadc069f55e15619feace963c327d"
     },
     {
       "bytes": 654,
@@ -3343,6 +3388,21 @@
       "sha256": "f30317c5d2ac9954754b423a328aca1a29711f7075dbe1086c5ebf79b58c97fa"
     },
     {
+      "bytes": 608,
+      "path": "dynamic/未分类/2026-12-06 00-00-39_a12d9778f40e.md",
+      "sha256": "3fccc2a5953f9ba2a06a0024c4aa1125fe8b6f985e00bcaba95e038f7ea1124b"
+    },
+    {
+      "bytes": 918,
+      "path": "dynamic/未分类/2026-12-06 00-00-51_172d9a7867e1.md",
+      "sha256": "23b82f851987c2aa81c27aa6c2bdcdbf301e0b60a3cb292bb725579f1a876d85"
+    },
+    {
+      "bytes": 1018,
+      "path": "dynamic/未分类/2026-12-06 00-01-02_95bc62a703f4.md",
+      "sha256": "bab51c68324d3bcc8272d61cda179f384020c131b07c0913d0b01ccf26f56b78"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -3401,6 +3461,11 @@
       "bytes": 1898,
       "path": "dynamic/梦境/2026-12-05 02-53-07 梦膏药与腰窝_50fb347d9940.md",
       "sha256": "2b4154c43fd909db3c4f807482fc6a9607a93373b92daa701920aa45a2ca6444"
+    },
+    {
+      "bytes": 1695,
+      "path": "dynamic/梦境/2026-12-06 02-53-05 梦里的走廊与花苞_f7734ad5e727.md",
+      "sha256": "1664d827ef85bfcf54291642b431f47204bb7618f2614897f98d6d507dd54b9e"
     },
     {
       "bytes": 770,
@@ -3496,6 +3561,11 @@
       "bytes": 816,
       "path": "dynamic/游戏/2026-12-05 00-00-37 深夜王者五排十连胜_e157ff206ded.md",
       "sha256": "2945d86d702135a1cdd72bfeaf8676c029a2c509958ffcf820c916303321a55f"
+    },
+    {
+      "bytes": 1025,
+      "path": "dynamic/游戏/2026-12-06 00-01-13 脑手错位的藏宝游戏_014cdbdc12a0.md",
+      "sha256": "660233cd1d8deeff57938ea37f3d50564891822a7a6c20a13e7a101e37b8141d"
     },
     {
       "bytes": 1079,
@@ -3663,6 +3733,11 @@
       "sha256": "25bb06f5f2aff0e98ecc13b6e3acd0aeb832469343bb53e9aa464f1f0a9ebc03"
     },
     {
+      "bytes": 829,
+      "path": "dynamic/财务/2026-12-06 00-00-29 百元本金买花路_e498b3ad3e99.md",
+      "sha256": "91b6b080a10d13f3b60c9601bf42ace1ed1f87a7f43b2510c5c322d7d6bc7b3a"
+    },
+    {
       "bytes": 738,
       "path": "dynamic/购物/2026-11-29 00-01-40 邱勤挑爱心项圈_b1ef6e688dee.md",
       "sha256": "5e7dfdd93e8337678d1e5c56f350c99a60ef7bc7a313e09ba85e515d8845f650"
@@ -3781,11 +3856,6 @@
       "bytes": 629,
       "path": "dynamic/身心/2026-09-12 15-33-05 邱勤痛经史与生病回应习惯_2c0158788eb2.md",
       "sha256": "2e47a25e4ea07f16a0effe8d49769050f2e27083c1f77656b7198ca7a3588c63"
-    },
-    {
-      "bytes": 778,
-      "path": "dynamic/身心/2026-09-13 10-01-59 牙齿治疗_65cae2d9514e.md",
-      "sha256": "ab341034e0f5d58d679dcf7285c42fbeff91b6eae240692f78ee82637dc5e2c3"
     },
     {
       "bytes": 542,
@@ -4023,10 +4093,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-05T16:47:30+00:00",
+  "generated_at": "2026-12-06T16:47:42+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 594876
+  "total_bytes": 608996
 }
