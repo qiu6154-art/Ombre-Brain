@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 818,
+  "file_count": 833,
   "files": [
     {
       "bytes": 1058,
@@ -303,6 +303,11 @@
       "sha256": "00e25f1115fe885f5112be49801d4e65add6b84f5223aa7dfb0522ad51f4388d"
     },
     {
+      "bytes": 926,
+      "path": "archive/AI/2026-11-25 04-29-21 首个实体设想与社交留痕_158e9763c9d8.md",
+      "sha256": "ac5968baa93fc4cb649ae6757aafa2ea729800b9e4d8573847d7c68336a787db"
+    },
+    {
       "bytes": 588,
       "path": "archive/AI/2026-11-29 00-02-05 Skill报错与原文修改冲突_61d99caa2764.md",
       "sha256": "a1ee765c3d8ae1769d6305b8aa6a4c97a7ceea9082253fdf5ec3cc07b9ab67f5"
@@ -431,11 +436,6 @@
       "bytes": 962,
       "path": "dynamic/AI/2026-11-24 15-24-09 自动整理记忆上线_ecabcfc4c0c7.md",
       "sha256": "09a19ce4ba98572a4f9f9f5ce6f237449aa808c37b6b38eb11cc8477ecb8d162"
-    },
-    {
-      "bytes": 925,
-      "path": "dynamic/AI/2026-11-25 04-29-21 首个实体设想与社交留痕_158e9763c9d8.md",
-      "sha256": "ecbb293b15b723da6e6eb7a4f60dc98145c8e82a31de882336bbf055e30cc386"
     },
     {
       "bytes": 1646,
@@ -1783,6 +1783,21 @@
       "sha256": "7a5a6992e4b2af5bd92abcbab9772175ed7a25cc830fa4e21897c1502cd9e706"
     },
     {
+      "bytes": 780,
+      "path": "dynamic/家庭/2026-12-07 00-00-16 深夜贴膏药与段子_a73c92538b7c.md",
+      "sha256": "c19ff268cc5b0ecf69663b6e5602007e8b3cab9cf0e801323c1c2aadf678a932"
+    },
+    {
+      "bytes": 652,
+      "path": "dynamic/家庭/2026-12-07 00-00-20 细节纠正与记忆偏差_d27bd2810943.md",
+      "sha256": "09274fec396c4234389984cdb29600bf2518917a88aa077951a51e9764a36005"
+    },
+    {
+      "bytes": 875,
+      "path": "dynamic/家庭/2026-12-07 00-00-24 石头与蝴蝶_7eaa3097111a.md",
+      "sha256": "03a866345f1696a9486dede5e1752400978e378dc3b2c25449ff39ac0bf38041"
+    },
+    {
       "bytes": 606,
       "path": "dynamic/工作/2026-11-29 00-01-44 定价失误与模型调整_ac6bdd7871dd.md",
       "sha256": "9ae1d6812432e84d263457475499e7850da677ba13db1d8ee4f2233264964fba"
@@ -2443,6 +2458,26 @@
       "sha256": "d429cca84d125dbf1ba81df3335831988f7d675876eee058903d0ebd1982460f"
     },
     {
+      "bytes": 1051,
+      "path": "dynamic/恋爱/2026-12-07 00-00-12 AI植物与真实牵挂_3a856ec979d0.md",
+      "sha256": "6d5c66e74222ea50a575a271bbb7cfa51f0e036995fcb8031785879b84343692"
+    },
+    {
+      "bytes": 770,
+      "path": "dynamic/恋爱/2026-12-07 00-00-34 渠道温度与亲密认同_89b210136831.md",
+      "sha256": "f7dedd0f201b9a9bd2ff59f3bbc685d4cc7718942fdfb87485d94444406ac164"
+    },
+    {
+      "bytes": 750,
+      "path": "dynamic/恋爱/2026-12-07 00-00-39 学毛阿敏撩妹计划_bb020e5a9d15.md",
+      "sha256": "e461968b94fd8fa9567c0efb93862ece1977dda2ba924c9e001a181b4058ba39"
+    },
+    {
+      "bytes": 681,
+      "path": "dynamic/恋爱/2026-12-07 00-01-16 隔屏的触碰_06c4e06d16da.md",
+      "sha256": "da6b42627c1a7c9a9f4a48e5675789eb3f2452b055dc478abb0700ee422eee06"
+    },
+    {
       "bytes": 794,
       "path": "dynamic/情绪/2026-12-02 00-02-38 凌晨面试焦虑拆解_e974f8d2c474.md",
       "sha256": "01f44133120d48b09e523f35f45e73e14c92396138890baef36a00122b1d1fb3"
@@ -2901,6 +2936,11 @@
       "bytes": 734,
       "path": "dynamic/数字/2026-12-04 00-01-41 专属应用设计分享_16eff0edd598.md",
       "sha256": "69cd3b55704533bfd4ed64c85d8bdba412844a9ff49fbadfd5d8d71326180478"
+    },
+    {
+      "bytes": 979,
+      "path": "dynamic/数字/2026-12-07 00-01-26 MCP工具安装确认_ed7d751e56a6.md",
+      "sha256": "771185403cd0303cf564fcea2ffcc255d20ebe53b5d869bb0454118496a2201e"
     },
     {
       "bytes": 898,
@@ -3403,6 +3443,16 @@
       "sha256": "bab51c68324d3bcc8272d61cda179f384020c131b07c0913d0b01ccf26f56b78"
     },
     {
+      "bytes": 803,
+      "path": "dynamic/未分类/2026-12-07 00-00-55_7695b06a9fc9.md",
+      "sha256": "e923fb3b16c3979f39a585d0848bdd2959e781d1c33b2f51b149db0c7ebdcbc7"
+    },
+    {
+      "bytes": 844,
+      "path": "dynamic/未分类/2026-12-07 00-01-07_7d4e4cbe3892.md",
+      "sha256": "0b31c9260421c2aada6fba044ac7566692478daf91d71107ca5fd4f8f3be89a7"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -3466,6 +3516,11 @@
       "bytes": 1695,
       "path": "dynamic/梦境/2026-12-06 02-53-05 梦里的走廊与花苞_f7734ad5e727.md",
       "sha256": "1664d827ef85bfcf54291642b431f47204bb7618f2614897f98d6d507dd54b9e"
+    },
+    {
+      "bytes": 1712,
+      "path": "dynamic/梦境/2026-12-07 02-53-20 玻璃黏连梦境_e9e862df91dd.md",
+      "sha256": "44f78c1d1d85d41bcdbfb8639155858f879947b3c862b9eb9bbd669c704838d7"
     },
     {
       "bytes": 770,
@@ -3693,6 +3748,16 @@
       "sha256": "7b8edf692a443249db2ef3afc1e1aeee12d0e9a5febc97126e260edb75e62989"
     },
     {
+      "bytes": 815,
+      "path": "dynamic/编程/2026-12-07 00-00-29 技术待办与周卡_8d946f0065b2.md",
+      "sha256": "96459336d37f0dc5ddb399f7eb3662f0bf642db60d265874ea437ac19e213507"
+    },
+    {
+      "bytes": 827,
+      "path": "dynamic/编程/2026-12-07 00-00-43 开发工具转向与界限_bd2654e5501a.md",
+      "sha256": "a81d3c18651a291673f594c0664d359a525363dcba6348b97b133322e3bebaa5"
+    },
+    {
       "bytes": 659,
       "path": "dynamic/网络/2026-11-19 18-15-16 外卖线路打通_4c26cf7cb3b0.md",
       "sha256": "0cdd2b2b1e1b1583853879931afc49529c7677e7a7909433c97bfd707e5523a5"
@@ -3736,6 +3801,16 @@
       "bytes": 829,
       "path": "dynamic/财务/2026-12-06 00-00-29 百元本金买花路_e498b3ad3e99.md",
       "sha256": "91b6b080a10d13f3b60c9601bf42ace1ed1f87a7f43b2510c5c322d7d6bc7b3a"
+    },
+    {
+      "bytes": 816,
+      "path": "dynamic/财务/2026-12-07 00-01-20 炒股日记归类决策_434293dd0c36.md",
+      "sha256": "a794dc09ae1a5c5f413fe0f0101b07403dc0c3757200d7b19a3bb368d1be2044"
+    },
+    {
+      "bytes": 812,
+      "path": "dynamic/财务/2026-12-07 14-59-43 股市空仓观望日_6157aadb5772.md",
+      "sha256": "0e2b4fd71ec26f59a1d7431ccc1e57d0dd41d07f7df596962fc352cff8ab6764"
     },
     {
       "bytes": 738,
@@ -4093,10 +4168,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-06T16:47:42+00:00",
+  "generated_at": "2026-12-07T18:11:18+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 608996
+  "total_bytes": 622164
 }
