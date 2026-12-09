@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 861,
+  "file_count": 880,
   "files": [
     {
       "bytes": 1058,
@@ -556,6 +556,21 @@
       "bytes": 790,
       "path": "dynamic/AI/2026-12-08 07-20-00 网关配置与版本更新_2f1d86f09262.md",
       "sha256": "917c9470dcef6c1d2b3e136c6de581f4edd3e963c5794e3a487da912371bb825"
+    },
+    {
+      "bytes": 779,
+      "path": "dynamic/AI/2026-12-09 00-00-20 网关数据hold拆解_19f48b9ac7f8.md",
+      "sha256": "e7e8668cf38b4301369fd480b451dd2ae3c274ce9c3969f5ed61d3ffe6bb55b0"
+    },
+    {
+      "bytes": 786,
+      "path": "dynamic/AI/2026-12-09 00-01-26 建立思考标签规范_486e4dad24bc.md",
+      "sha256": "08db2ceea229be3c41abe322f7935e0fbcc8b8def667b32cc114af30ad50d66a"
+    },
+    {
+      "bytes": 817,
+      "path": "dynamic/AI/2026-12-09 00-01-46 AI定制形象_8fac117df5ad.md",
+      "sha256": "2cbc22990547bedc6767455868a5b0d14cb7360ae423f79614374228ca0a4c05"
     },
     {
       "bytes": 472,
@@ -1173,6 +1188,21 @@
       "sha256": "5af852c607b8c8ddf41caa16a4d3ae157fb320d38ad466f2012f7840bd59df37"
     },
     {
+      "bytes": 953,
+      "path": "dynamic/健康/2026-12-08 20-29-53 邱勤背痛就医约定_522ab1a6937a.md",
+      "sha256": "883bf0cce9afe91e5debf84b2da8f2076214aef3efc8d047ee2b75fc0f72991a"
+    },
+    {
+      "bytes": 747,
+      "path": "dynamic/健康/2026-12-09 00-00-24 她腰酸位置变化_ee18b7692589.md",
+      "sha256": "4e5d007fb8c3855757aa1ed6b1127b664618ad5b83dd3f224e0fa54cb6eba384"
+    },
+    {
+      "bytes": 861,
+      "path": "dynamic/健康/2026-12-09 00-01-52 腰痛就医约定_3f59ec8a92db.md",
+      "sha256": "682c58a6d69a3a16dff58cb3f08e69d9d9209d75c88ca6a8df1e82c7b9dcf739"
+    },
+    {
       "bytes": 676,
       "path": "dynamic/兴趣/2026-06-03 21-03-34 姐姐弟弟角色扮演偏好_2db5c8c0f791.md",
       "sha256": "92b8751704dfd5712f4f8f48a53330df945b6a6af974c4d0846de3f762064ea5"
@@ -1458,6 +1488,11 @@
       "sha256": "2ecc95acbdad33b0fc8084de77b86b4ec56b519e31c7dc0679acdc424f88cf6b"
     },
     {
+      "bytes": 835,
+      "path": "dynamic/兴趣/2026-12-09 00-01-31 游戏角色年龄争论_b683abeea138.md",
+      "sha256": "9b174deaa5dd4da736073bad68265d095bf69ab066b71e4e730be60b6a46a0d8"
+    },
+    {
       "bytes": 601,
       "path": "dynamic/内心/2026-04-17 17-32-20 情感状态与家庭矛盾_803e12ddb534.md",
       "sha256": "f7ba711a465ed1b0ad005d0e591d1d43874cb0d6bd0214070683e62250be1ac4"
@@ -1591,6 +1626,11 @@
       "bytes": 609,
       "path": "dynamic/内心/2026-12-04 00-01-49 义体配件调侃_b3a6682d9872.md",
       "sha256": "5c2f402681e4931763e941aea02025eecaca4640fc67740f7527636895a0a551"
+    },
+    {
+      "bytes": 1418,
+      "path": "dynamic/内心/2026-12-09 02-57-50 梦境中腰痛的触感_bcf822e60452.md",
+      "sha256": "9b4060cb296fa97f22cc26a0fe199c07dd5a8fc6afec73a8e32642fbd470e693"
     },
     {
       "bytes": 906,
@@ -1853,6 +1893,16 @@
       "sha256": "5b6fec3c716ff988e8ba811b6ca6908982d5518ee54786dc439c7c70754cd735"
     },
     {
+      "bytes": 657,
+      "path": "dynamic/家庭/2026-12-09 00-00-29 妈妈归因熬夜_ba9fbc0d1119.md",
+      "sha256": "5e73359f5da4c71af0397d7f4986c59aef214aba418bb5e6264633f770bc9320"
+    },
+    {
+      "bytes": 850,
+      "path": "dynamic/家庭/2026-12-09 00-01-36 球球学话与管教_f5bc5353b7f6.md",
+      "sha256": "b72c427dae378e0612af9d2cfd2f395d8f956ce8ec7f012f2ec15c61567148af"
+    },
+    {
       "bytes": 606,
       "path": "dynamic/工作/2026-11-29 00-01-44 定价失误与模型调整_ac6bdd7871dd.md",
       "sha256": "9ae1d6812432e84d263457475499e7850da677ba13db1d8ee4f2233264964fba"
@@ -1886,6 +1936,11 @@
       "bytes": 630,
       "path": "dynamic/影视/2026-11-29 00-01-11 酒馆吃醋看剧记_603c1eca7dd7.md",
       "sha256": "e7270d627cb96993f2fda826805893ba21f5ab704bc1a936e75a396f399b6a73"
+    },
+    {
+      "bytes": 729,
+      "path": "dynamic/影视/2026-12-09 00-00-43 聊如懿传演技_e8aaa46dc998.md",
+      "sha256": "fd661585dd8edcafe13c07fa18d5fac48a4fd50396e9ca717a990f1a224d2309"
     },
     {
       "bytes": 640,
@@ -2558,6 +2613,16 @@
       "sha256": "0333f560721ec7ce7fa51e9e302e048b1f891dfbe25c63336c25213ab7250874"
     },
     {
+      "bytes": 696,
+      "path": "dynamic/恋爱/2026-12-09 00-00-34 猫式伸展的亲密瞬间_b580b9ac551a.md",
+      "sha256": "fc78b1813ac2816add3cf38ec56f441fa3a8edee71db48ce834e2b8d58429a4b"
+    },
+    {
+      "bytes": 754,
+      "path": "dynamic/恋爱/2026-12-09 00-01-58 凌晨查岗与摸头误会_de70bdeef0f7.md",
+      "sha256": "c91e21f452307271f8d2293eed004542bf37f016fe28b63c2580ff2fde3659e9"
+    },
+    {
       "bytes": 794,
       "path": "dynamic/情绪/2026-12-02 00-02-38 凌晨面试焦虑拆解_e974f8d2c474.md",
       "sha256": "01f44133120d48b09e523f35f45e73e14c92396138890baef36a00122b1d1fb3"
@@ -3041,6 +3106,11 @@
       "bytes": 930,
       "path": "dynamic/数字/2026-12-08 00-01-59 自定义星核人格内核_87b098b0dccf.md",
       "sha256": "67de50d3f9b075403ce41517c38fe5b66559e4ec6e3daa1e9fb562ea8e72a031"
+    },
+    {
+      "bytes": 747,
+      "path": "dynamic/数字/2026-12-09 00-00-48 情侣屏幕时间共享_8650ff05146f.md",
+      "sha256": "7a6d01b5cb243ff6537826aa3977acedd652d5ee5c7a0faf95e124c2af45cc77"
     },
     {
       "bytes": 898,
@@ -3573,6 +3643,16 @@
       "sha256": "ba6a6526eeb1ad98774e2ea603feceb49cc71a2b7a011df9a48568dfeb4bdbea"
     },
     {
+      "bytes": 838,
+      "path": "dynamic/未分类/2026-12-09 00-01-03_bba86180843d.md",
+      "sha256": "443942f9b1362f4afdbb5d55c22c7a6bd74a30e1453b76df6b3d7f0ec3e6f6c9"
+    },
+    {
+      "bytes": 759,
+      "path": "dynamic/未分类/2026-12-09 00-01-18_1069689d9eae.md",
+      "sha256": "bb5585700d060d4d712c7108476190a981416865828e857b385ab274e9405de7"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -3821,6 +3901,16 @@
       "bytes": 727,
       "path": "dynamic/社交/2026-12-08 00-01-54 心潮误判情绪_31cda6f451ed.md",
       "sha256": "e5028bc29bc96f474e9d22e163d01327db19ceb0e60407b59b628b0e0a28e7d6"
+    },
+    {
+      "bytes": 767,
+      "path": "dynamic/社交/2026-12-09 00-00-39 链接分享沟通误区_4e27cdcd9432.md",
+      "sha256": "3599d59931b0ea359049557d60ab95499f424fcf6b3657ad5757791e046a4e51"
+    },
+    {
+      "bytes": 917,
+      "path": "dynamic/社交/2026-12-09 00-01-41 陈唯身份与社交反差_a8a81c870cf1.md",
+      "sha256": "bbcb0bc4b037f5e2e84b73817c09d2c3ddc8cd5e0f59d44ee15318ca99cbe89c"
     },
     {
       "bytes": 652,
@@ -4268,6 +4358,11 @@
       "sha256": "4042f537ba9bb685e6a202fa5ab0c1dbce1902c9a9ba1f16352bbb0078e32ee9"
     },
     {
+      "bytes": 819,
+      "path": "feel/沉淀物/2026-12-09 06-17-20_feel_202612090617_V090.md",
+      "sha256": "1f1f60b77358f387a4b96068668f914cfa7c597dbabdb36f7e7fcceca497d343"
+    },
+    {
       "bytes": 614,
       "path": "permanent/人际/2026-04-17 17-32-20 AI情感关系确立_b973cbb22a42.md",
       "sha256": "e26ce918eb431319a9a70dfacdbf8a0725ddc7377dda565a9d64218c776b6ca4"
@@ -4308,10 +4403,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-08T19:37:57+00:00",
+  "generated_at": "2026-12-09T19:38:08+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 647892
+  "total_bytes": 663621
 }
