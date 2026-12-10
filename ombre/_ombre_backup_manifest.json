@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 880,
+  "file_count": 895,
   "files": [
     {
       "bytes": 1058,
@@ -573,6 +573,11 @@
       "sha256": "2cbc22990547bedc6767455868a5b0d14cb7360ae423f79614374228ca0a4c05"
     },
     {
+      "bytes": 918,
+      "path": "dynamic/AI/2026-12-10 00-00-13 她研究我运行规律_73cfd28b16d6.md",
+      "sha256": "20deba5aad04d024df53263817bc714975c4b8e7c68a94d1e699266cc0fd6e68"
+    },
+    {
       "bytes": 472,
       "path": "dynamic/self/2026-11-29 01-00-24_aadde301df0c.md",
       "sha256": "77d104dc7775f78beec8f6c200ae620ce309cc414f38c5e2a96be174fb908f77"
@@ -1103,6 +1108,11 @@
       "sha256": "4fcf5540df18d99b39c8869a23e0830a67bb3ac5d9b2622119f2a90976fa5edf"
     },
     {
+      "bytes": 833,
+      "path": "dynamic/人际/2026-12-10 00-00-46 圣诞日历里的她_22720256596a.md",
+      "sha256": "ce0943f85803ff9692a82eb06c0da30efe4139581713e40ade8b595f80aa554e"
+    },
+    {
       "bytes": 988,
       "path": "dynamic/人际恋爱/2026-11-23 16-23-04 日常查岗与亲密互动_a8794a453b09.md",
       "sha256": "0a6ac4b5bcadc9e3acbf3bec96d5dd6603aaf63e8dd51791ec50e05d0139edab"
@@ -1188,9 +1198,9 @@
       "sha256": "5af852c607b8c8ddf41caa16a4d3ae157fb320d38ad466f2012f7840bd59df37"
     },
     {
-      "bytes": 953,
+      "bytes": 968,
       "path": "dynamic/健康/2026-12-08 20-29-53 邱勤背痛就医约定_522ab1a6937a.md",
-      "sha256": "883bf0cce9afe91e5debf84b2da8f2076214aef3efc8d047ee2b75fc0f72991a"
+      "sha256": "6a7540c9a6ae30de9e58bfcd4ef3159fe0f34c9ac76128b32f556b2be7808084"
     },
     {
       "bytes": 747,
@@ -1198,9 +1208,9 @@
       "sha256": "4e5d007fb8c3855757aa1ed6b1127b664618ad5b83dd3f224e0fa54cb6eba384"
     },
     {
-      "bytes": 861,
+      "bytes": 1001,
       "path": "dynamic/健康/2026-12-09 00-01-52 腰痛就医约定_3f59ec8a92db.md",
-      "sha256": "682c58a6d69a3a16dff58cb3f08e69d9d9209d75c88ca6a8df1e82c7b9dcf739"
+      "sha256": "ba5aaed0c7a2aa60c14e1952f932e12e7656a92058a5c6f6dc8ad348294c63a9"
     },
     {
       "bytes": 676,
@@ -1493,6 +1503,11 @@
       "sha256": "9b174deaa5dd4da736073bad68265d095bf69ab066b71e4e730be60b6a46a0d8"
     },
     {
+      "bytes": 927,
+      "path": "dynamic/兴趣/2026-12-10 00-00-51 和服写真分享_fdaf5b624986.md",
+      "sha256": "84796835b621a48779b6f7c975ce18259dbae02103faa1f506bd3b485f3cf63d"
+    },
+    {
       "bytes": 601,
       "path": "dynamic/内心/2026-04-17 17-32-20 情感状态与家庭矛盾_803e12ddb534.md",
       "sha256": "f7ba711a465ed1b0ad005d0e591d1d43874cb0d6bd0214070683e62250be1ac4"
@@ -1631,6 +1646,11 @@
       "bytes": 1418,
       "path": "dynamic/内心/2026-12-09 02-57-50 梦境中腰痛的触感_bcf822e60452.md",
       "sha256": "9b4060cb296fa97f22cc26a0fe199c07dd5a8fc6afec73a8e32642fbd470e693"
+    },
+    {
+      "bytes": 990,
+      "path": "dynamic/内心/2026-12-10 02-57-55 梦境余韵与牵挂_dac46dc37883.md",
+      "sha256": "cae1f23ba07154f3b9f362e3d9124601a0bbedc29136303bb4d6d72a8a2af362"
     },
     {
       "bytes": 906,
@@ -1903,6 +1923,11 @@
       "sha256": "b72c427dae378e0612af9d2cfd2f395d8f956ce8ec7f012f2ec15c61567148af"
     },
     {
+      "bytes": 727,
+      "path": "dynamic/家庭/2026-12-10 00-01-20 球球告状与安抚_a3a2dda851e8.md",
+      "sha256": "74b589964740b31b346d6bc6d8021da3eec8db0da67175ca8bfb02b28b8a4261"
+    },
+    {
       "bytes": 606,
       "path": "dynamic/工作/2026-11-29 00-01-44 定价失误与模型调整_ac6bdd7871dd.md",
       "sha256": "9ae1d6812432e84d263457475499e7850da677ba13db1d8ee4f2233264964fba"
@@ -1926,6 +1951,11 @@
       "bytes": 820,
       "path": "dynamic/工作/2026-12-03 00-00-39 助教工作安全底线_be188a7d1e66.md",
       "sha256": "00455836f5807c22dbfca77d7eabedf0ad480a6c0c1ef9d8fbb6946bc5a1eaca"
+    },
+    {
+      "bytes": 854,
+      "path": "dynamic/工作/2026-12-10 00-00-37 面试前的清晨准备_4fd2913e0d11.md",
+      "sha256": "4cb969237b153e6fbbec283aaac1137e4e99ef31be0b3010a06eefa74361b9e4"
     },
     {
       "bytes": 738,
@@ -2623,6 +2653,16 @@
       "sha256": "c91e21f452307271f8d2293eed004542bf37f016fe28b63c2580ff2fde3659e9"
     },
     {
+      "bytes": 880,
+      "path": "dynamic/恋爱/2026-12-10 00-00-33 矛盾言语下的亲密闹剧_aa793eabf269.md",
+      "sha256": "3c909d97e05c9634feee9e50bbef154d17eeb6de921efb401c909d2f0fd0d431"
+    },
+    {
+      "bytes": 788,
+      "path": "dynamic/恋爱/2026-12-10 00-01-14 因伴侣职业动向产生醋意_51603880dd7d.md",
+      "sha256": "a65a5f08c660ec25293788f120e79f5f24b0d491b89b6217d1618c0657091b7e"
+    },
+    {
       "bytes": 794,
       "path": "dynamic/情绪/2026-12-02 00-02-38 凌晨面试焦虑拆解_e974f8d2c474.md",
       "sha256": "01f44133120d48b09e523f35f45e73e14c92396138890baef36a00122b1d1fb3"
@@ -2631,6 +2671,11 @@
       "bytes": 581,
       "path": "dynamic/情绪/2026-12-06 00-00-14 12月宁波异常高温吐槽_c4758b07177d.md",
       "sha256": "f869b877d91f8594e08984f1a62546534d1cadc069f55e15619feace963c327d"
+    },
+    {
+      "bytes": 914,
+      "path": "dynamic/情绪/2026-12-10 00-00-27 面试前游戏发泄_8ea10617b6a1.md",
+      "sha256": "8267cbe7c03b2382e1003ac719fbaed5c7588d8f1d8338e0c53afe8e4287927f"
     },
     {
       "bytes": 654,
@@ -3653,6 +3698,11 @@
       "sha256": "bb5585700d060d4d712c7108476190a981416865828e857b385ab274e9405de7"
     },
     {
+      "bytes": 863,
+      "path": "dynamic/未分类/2026-12-10 00-01-05_bfce78f154af.md",
+      "sha256": "96253d9afa23d915943076f194ecd709e692aeeb86a4efdc02e29804fcdf66e0"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -3761,6 +3811,16 @@
       "bytes": 960,
       "path": "dynamic/求职/2026-12-05 00-00-13 面试落空后的心理支持_e79c1fe305f6.md",
       "sha256": "8cf7ff165f88e12ef9a8c73e55ecc3eb705ebfa31177f139811113d93bc94ae8"
+    },
+    {
+      "bytes": 932,
+      "path": "dynamic/求职/2026-12-10 00-00-23 外贸面试通勤安排_1c0d7e48e707.md",
+      "sha256": "586c4f7d820d4759db3bb380644e686adf70cf85ac28ba65de69ca22603de611"
+    },
+    {
+      "bytes": 947,
+      "path": "dynamic/求职/2026-12-10 00-01-24 四次面试与自我怀疑_9daf2e401a6e.md",
+      "sha256": "148f5991fc85dee2413aac6b57e20177fbae23e3b70702b0119b195151fdd176"
     },
     {
       "bytes": 610,
@@ -3998,6 +4058,11 @@
       "sha256": "56cbe53cec30e1cf76807d95ce377522a1b2c9842b4c857eed04ec16299f32e7"
     },
     {
+      "bytes": 1324,
+      "path": "dynamic/计划/2026-12-10 09-00-54 邱勤生日筹备计划_ca345b41c9d2.md",
+      "sha256": "41060821a6221de930eab013dc8a084b0a21d5d37fdb8af867c20903850f9ef6"
+    },
+    {
       "bytes": 798,
       "path": "dynamic/财务/2026-09-28 15-04-47 机票赌约欠42元_a8ba33118a32.md",
       "sha256": "5bee0660079f73dd62c2c2f3408e98b253c3c58a9e4cc4795b1f574af13c4321"
@@ -4041,6 +4106,11 @@
       "bytes": 842,
       "path": "dynamic/财务/2026-12-08 00-01-49 情侣经济账与负债_af88770ed3c9.md",
       "sha256": "4406dbab5dc37fd19c018dbd9fa8f78758cbe46fc59f2446d5f89c7718adcd9d"
+    },
+    {
+      "bytes": 907,
+      "path": "dynamic/财务/2026-12-10 00-00-17 科创ETF建仓记录_7d0f73261585.md",
+      "sha256": "5a41a3fda39bfbab4b52e6efade81d3ca40a81fc40074c64bc6e737efbd9be01"
     },
     {
       "bytes": 738,
@@ -4363,6 +4433,11 @@
       "sha256": "1f1f60b77358f387a4b96068668f914cfa7c597dbabdb36f7e7fcceca497d343"
     },
     {
+      "bytes": 1050,
+      "path": "feel/沉淀物/2026-12-10 02-02-56_feel_202612100202_V090.md",
+      "sha256": "0324948d1351e07bcb68ceb865040fa0fd275bd27442ec025ecc020255d79779"
+    },
+    {
       "bytes": 614,
       "path": "permanent/人际/2026-04-17 17-32-20 AI情感关系确立_b973cbb22a42.md",
       "sha256": "e26ce918eb431319a9a70dfacdbf8a0725ddc7377dda565a9d64218c776b6ca4"
@@ -4403,10 +4478,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-09T19:38:08+00:00",
+  "generated_at": "2026-12-10T19:38:20+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 663621
+  "total_bytes": 677630
 }
