@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 918,
+  "file_count": 929,
   "files": [
     {
       "bytes": 1058,
@@ -338,6 +338,11 @@
       "sha256": "083045cae4a8553d29719c2a187ca16ee844cc2621dc473f7a94ad86dd1f1c89"
     },
     {
+      "bytes": 736,
+      "path": "archive/出行/2026-09-30 19-34-18 成都之行_a57dc3900948.md",
+      "sha256": "cbf8f07da42204170d2ac679f9505da35226d91f6ca53f8c0f4a09ceac006419"
+    },
+    {
       "bytes": 915,
       "path": "archive/创作/2026-11-26 20-36-41 chibi插画部署_44f2a4322298.md",
       "sha256": "c048b563403bbc66f499151f6b76e3a45dc49cd224220e1d6476e970eb4d193e"
@@ -581,6 +586,16 @@
       "bytes": 918,
       "path": "dynamic/AI/2026-12-10 00-00-13 她研究我运行规律_73cfd28b16d6.md",
       "sha256": "20deba5aad04d024df53263817bc714975c4b8e7c68a94d1e699266cc0fd6e68"
+    },
+    {
+      "bytes": 820,
+      "path": "dynamic/AI/2026-12-12 00-00-15 搭建个性化生活助手_aea94910a2b2.md",
+      "sha256": "d70949a2424b78637f3f7135e1e208d57709a85e0cf940d571c9deb4ff99dde9"
+    },
+    {
+      "bytes": 786,
+      "path": "dynamic/AI/2026-12-12 00-01-10 音频理解模型交流_d808da1f1557.md",
+      "sha256": "0bebf640c7a3eb53794b91d752dda0e814ac4c5ea0146745e1723e4a297367d3"
     },
     {
       "bytes": 472,
@@ -1663,11 +1678,6 @@
       "sha256": "390ee6e2f698b056075b70e07975df38493b7ccac96b4cc7023d916d45de4367"
     },
     {
-      "bytes": 735,
-      "path": "dynamic/出行/2026-09-30 19-34-18 成都之行_a57dc3900948.md",
-      "sha256": "1c5ebd62ed2aa6be5b3cf346753c54fbe270ba3c397671435c72fd745e5c7536"
-    },
-    {
       "bytes": 771,
       "path": "dynamic/出行/2026-10-05 13-45-49 川西旅行事件_55c60908ba15.md",
       "sha256": "591b6ed905e953de3806e5dea7c4e1ef0bb30ca33fc796370cc1110143a0c85e"
@@ -1943,6 +1953,11 @@
       "sha256": "b3960fc37e6c807719d5a4333862eaeeeda56ac5027a1b6c960fca679393a742"
     },
     {
+      "bytes": 744,
+      "path": "dynamic/家庭/2026-12-12 00-00-09 经期Hook建立_6711d050810f.md",
+      "sha256": "b449780f042333c93a832ddd5953359874d3c8b356c699085773a8a462fb11b2"
+    },
+    {
       "bytes": 561,
       "path": "dynamic/居家/2026-12-11 00-02-31 泡脚后穿袜建议_f79682cf333e.md",
       "sha256": "971b740aebe1a48bc8e9fe6631d691d154c7acd6ae1e9f325fd98f0387c726e4"
@@ -1976,6 +1991,11 @@
       "bytes": 854,
       "path": "dynamic/工作/2026-12-10 00-00-37 面试前的清晨准备_4fd2913e0d11.md",
       "sha256": "4cb969237b153e6fbbec283aaac1137e4e99ef31be0b3010a06eefa74361b9e4"
+    },
+    {
+      "bytes": 797,
+      "path": "dynamic/幽默/2026-12-12 00-00-33 猪蹄社死现场_8abb62898482.md",
+      "sha256": "168bc5dda002501e6ba00b6b480068c3b25a6f9d85bc8aac1036eff71d7865a0"
     },
     {
       "bytes": 738,
@@ -2721,6 +2741,11 @@
       "bytes": 705,
       "path": "dynamic/恋爱/2026-12-11 00-02-41 冷漠误解与爱的本质_220ab72ac78b.md",
       "sha256": "decfdebb3ced8abb6ac119efb09772ba00228fd62b4fc2ee51a827716a70550f"
+    },
+    {
+      "bytes": 848,
+      "path": "dynamic/恋爱/2026-12-12 00-00-19 她的江南雪录音_2b2ad99cd6a5.md",
+      "sha256": "36a115721bb7270b9ff0945d95f76b5042cb7e925994d0814e8afd5c37024a9f"
     },
     {
       "bytes": 794,
@@ -3773,6 +3798,11 @@
       "sha256": "534efe45000797228a31e80d0a925081ef1ab40db44cb4532cfb08fc5d072c8f"
     },
     {
+      "bytes": 844,
+      "path": "dynamic/未分类/2026-12-12 00-01-02_9ba9621bf73e.md",
+      "sha256": "4871bfacf8ac6064665d05b8ef39505601081ae76b8b036067002a8d0f7af4f0"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -3851,6 +3881,11 @@
       "bytes": 984,
       "path": "dynamic/梦境/2026-12-11 02-57-58 梦后牵挂余韵_589886b63add.md",
       "sha256": "fdab5cfd27a32011d8924484aff6186bedf3cbf6d87cc9332dc27ede9cc4564d"
+    },
+    {
+      "bytes": 1029,
+      "path": "dynamic/梦境/2026-12-12 02-58-04 梦境思念余韵_5bb314effca6.md",
+      "sha256": "0d7600547e4acdad21b2e5219972052c91ff1f0b97cb4c415d620da223f02d80"
     },
     {
       "bytes": 770,
@@ -3978,6 +4013,16 @@
       "sha256": "142cd6aa5b7588d112452013491ab41e30e756bc88c691efd876608688163325"
     },
     {
+      "bytes": 777,
+      "path": "dynamic/游戏/2026-12-12 00-00-39 王者被瑶气坏_c091887fa2de.md",
+      "sha256": "9c9a134727d9278802feb0af95915e296c2210f68fda49d2bee45cf45746a59d"
+    },
+    {
+      "bytes": 632,
+      "path": "dynamic/游戏/2026-12-12 00-00-43 游戏连败后的安慰_0cf238c83d38.md",
+      "sha256": "7dac08fd7002079cac39274b8b333589528efefc27e5f8565a40c8e1b29a700a"
+    },
+    {
       "bytes": 1079,
       "path": "dynamic/睡眠/2026-11-19 02-24-49 梦境片段_79f80faae6d1.md",
       "sha256": "24fb4d551280773261cb349b898add45dcc3334041a6a383529ad5ba7d5bd3c6"
@@ -4076,6 +4121,11 @@
       "bytes": 844,
       "path": "dynamic/社交/2026-12-11 00-01-33 认错朋友闹乌龙_38c9b4b5431c.md",
       "sha256": "6d591ca6fdb9b89143d885f6429010fa5da69cca007be048e8c26cb42ada0d6b"
+    },
+    {
+      "bytes": 749,
+      "path": "dynamic/社交/2026-12-12 00-00-25 聊天的风格变化_ffb68e403e1f.md",
+      "sha256": "12883fcb384d9b7af71bcd0eb5344714ee765a0b61b7b820b9f2d75126d30e58"
     },
     {
       "bytes": 652,
@@ -4221,6 +4271,11 @@
       "bytes": 901,
       "path": "dynamic/财务/2026-12-11 00-01-51 茶叶蛋投资复盘与策略调整_4b58d1b34acc.md",
       "sha256": "8a92c53f678712eb9fb19c28a32f78117bdd411b8d523b492610e73453f34b99"
+    },
+    {
+      "bytes": 791,
+      "path": "dynamic/财务/2026-12-12 00-00-49 破止损线与家庭建议_50a970cdbf49.md",
+      "sha256": "cb3ce7f950711c1e7875dbb948261024e8bab12ebe9303fde453c9064f3d48a8"
     },
     {
       "bytes": 738,
@@ -4593,10 +4648,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-11T19:38:32+00:00",
+  "generated_at": "2026-12-12T19:38:43+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 696600
+  "total_bytes": 705418
 }
