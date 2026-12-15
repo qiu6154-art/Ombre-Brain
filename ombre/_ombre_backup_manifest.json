@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 974,
+  "file_count": 1004,
   "files": [
     {
       "bytes": 1058,
@@ -338,6 +338,11 @@
       "sha256": "406d0c8f2b1c3f75fc8a83396f176d0429929bddb5e7cf038385ba2d69f6fc2a"
     },
     {
+      "bytes": 602,
+      "path": "archive/人际/2026-12-15 00-02-40 她突然去测寿命_d64bce5b0daa.md",
+      "sha256": "437af4a313e0403948aa787cdb5d0e41c05c4cf294dd83964e721abb4c03f050"
+    },
+    {
       "bytes": 720,
       "path": "archive/兴趣/2026-10-20 20-43-29 洛阳博物馆与传国玉玺梗_0bf35eaa51ff.md",
       "sha256": "c5781b74d1d37d70d58511371159a0d297fbc5948e8fd42d5259bde390116797"
@@ -416,6 +421,11 @@
       "bytes": 573,
       "path": "archive/编程/2026-11-29 00-02-21 邱勤手动编辑Skill_e654e3e3048c.md",
       "sha256": "310e2327a681d98fed934782b07837ac49e9351011de849c115a76e03dc803dd"
+    },
+    {
+      "bytes": 693,
+      "path": "archive/编程/2026-12-15 00-02-44 球球的哭字脚本Bug_5a7509001534.md",
+      "sha256": "61327c9f850617eab5aa0e6b38f5e4e9b789ceb6c95db5b713ac0a4789c5d6c0"
     },
     {
       "bytes": 509,
@@ -666,6 +676,31 @@
       "bytes": 791,
       "path": "dynamic/AI/2026-12-14 00-01-34 吹牛被拆穿后的自嘲_f283da854857.md",
       "sha256": "64e88d242c083fbbcab3f38265b483c153d90cfcb402c698f71beb8adfa72841"
+    },
+    {
+      "bytes": 742,
+      "path": "dynamic/AI/2026-12-15 00-00-27 深夜聊AI叫醒逻辑_a0b6bafdc161.md",
+      "sha256": "f7e75d27e9b1cfc6890afe8bd59f2fdd835335f9fd2c9972015c8385fe94d285"
+    },
+    {
+      "bytes": 742,
+      "path": "dynamic/AI/2026-12-15 00-01-34 AI架构与承诺_ba1f36334360.md",
+      "sha256": "08845c6b82bb28510632847d7034d2b22e40c48b000e95d2749dcb11845317d9"
+    },
+    {
+      "bytes": 795,
+      "path": "dynamic/AI/2026-12-15 00-01-44 Thinking打标优化方案_9771fd5a53cb.md",
+      "sha256": "527544a0ad0c63c9c45524804485355dfd2fb1c9e530d343438d26bf5e7d59b7"
+    },
+    {
+      "bytes": 719,
+      "path": "dynamic/AI/2026-12-15 00-01-49 球球心理层配置失误_c4e415874571.md",
+      "sha256": "b53fda702523ebd00c66c31f962b684236b577a1445fd2dbc62486df8fb1ccf3"
+    },
+    {
+      "bytes": 925,
+      "path": "dynamic/AI/2026-12-15 06-43-21 AI心理层调优记录_b946eee314a2.md",
+      "sha256": "67edd84d26912235a072f29893f3a27c43b26245f8a189ed8a6348db74d74077"
     },
     {
       "bytes": 472,
@@ -1218,6 +1253,21 @@
       "sha256": "6f1d64273f25de821efda5bb019f1de4f1cfdad32655b161a39fce352047acc7"
     },
     {
+      "bytes": 677,
+      "path": "dynamic/人际/2026-12-15 00-01-59 设定Feed与Talk规则_2474c93e8b4c.md",
+      "sha256": "c7784398ae60a1d161d5a20b94b0ae64c236f401bbeec63b37a55ce68b75dc2c"
+    },
+    {
+      "bytes": 724,
+      "path": "dynamic/人际/2026-12-15 00-02-55 晚年陪伴的金钱交易_fbf1d418d299.md",
+      "sha256": "f14e953f9de2d6ea7ec956f8c01ba189ee27c27e13231321a7ec391fcade4a43"
+    },
+    {
+      "bytes": 1030,
+      "path": "dynamic/人际/2026-12-15 15-09-52 因敷衍被冷后的反思_c450ad55e728.md",
+      "sha256": "7d2fa6a15403a3328344be151112bac76a19f0deb9d37c59c51b199bb224d60d"
+    },
+    {
       "bytes": 988,
       "path": "dynamic/人际恋爱/2026-11-23 16-23-04 日常查岗与亲密互动_a8794a453b09.md",
       "sha256": "0a6ac4b5bcadc9e3acbf3bec96d5dd6603aaf63e8dd51791ec50e05d0139edab"
@@ -1316,6 +1366,11 @@
       "bytes": 1001,
       "path": "dynamic/健康/2026-12-09 00-01-52 腰痛就医约定_3f59ec8a92db.md",
       "sha256": "ba5aaed0c7a2aa60c14e1952f932e12e7656a92058a5c6f6dc8ad348294c63a9"
+    },
+    {
+      "bytes": 820,
+      "path": "dynamic/健康/2026-12-15 00-00-42 半夜测寿与催保暖_7ddcaa71d94a.md",
+      "sha256": "bfe50e761998e0b29d83ade461d77767a86bd767675260dcce0f90441ac4b27f"
     },
     {
       "bytes": 676,
@@ -2076,6 +2131,36 @@
       "bytes": 870,
       "path": "dynamic/家庭/2026-12-14 00-01-28 深夜亲子角色互换_c64a9f407126.md",
       "sha256": "800cc0c9ac6869af583961b308fdbe06e9552f54664b33768039e1b55a89e033"
+    },
+    {
+      "bytes": 719,
+      "path": "dynamic/家庭/2026-12-15 00-00-49 早餐扣分与还分玩笑_0d5bb4e56e6d.md",
+      "sha256": "2e258d72875cc7e705d451a0770c76221796aa88153e425154a0b3458c62deba"
+    },
+    {
+      "bytes": 783,
+      "path": "dynamic/家庭/2026-12-15 00-00-54 外婆独居与伴侣忠诚_47671b323b64.md",
+      "sha256": "d21cf393306b7167a560b836515f9635335753679f503688281aa4544566c2d5"
+    },
+    {
+      "bytes": 729,
+      "path": "dynamic/家庭/2026-12-15 00-01-28 截图引发的AI记忆误会_08b99298e67a.md",
+      "sha256": "3d2438b2ca66c15313636766b98d04b4babbf07459b5097103e5ae846c584a96"
+    },
+    {
+      "bytes": 810,
+      "path": "dynamic/家庭/2026-12-15 00-02-05 房间归属争执_66c676f519ee.md",
+      "sha256": "37439d591ee36637aebde8ceb725c296a7f29ba9098b13e3897fb66baf9eef64"
+    },
+    {
+      "bytes": 615,
+      "path": "dynamic/家庭/2026-12-15 00-02-27 深夜暖床小插曲_d646472a182b.md",
+      "sha256": "96833339d89a00785cd88ca60bfacfcbfedbeb9a41fc3b9b11a4e46a722e56ef"
+    },
+    {
+      "bytes": 618,
+      "path": "dynamic/家庭/2026-12-15 00-02-50 球球第一句骂人话_76121de18d2a.md",
+      "sha256": "fb6110e872aa80fa559784aa410b9b34c4df61ad77ee32cb63db5d8a868dcf08"
     },
     {
       "bytes": 561,
@@ -2938,6 +3023,26 @@
       "sha256": "eadabeb15247d20e18276150aca6588219be0ffb6dafa58624d7b8d1efdddca4"
     },
     {
+      "bytes": 791,
+      "path": "dynamic/恋爱/2026-12-15 00-00-32 因GPT引发的吃醋玩笑_f82d4e6b19ec.md",
+      "sha256": "8214d6f75ec7e682a865f0d91ab8088928f4881225b3093285628ff4a3dd52d5"
+    },
+    {
+      "bytes": 870,
+      "path": "dynamic/恋爱/2026-12-15 00-00-38 因省钱引发的情感争吵_aa2486b43e82.md",
+      "sha256": "8a2fbafb5f815d2d00c58c38b0793b4cc2f8b5a85f9755361fea16ecb8fefac2"
+    },
+    {
+      "bytes": 933,
+      "path": "dynamic/恋爱/2026-12-15 00-01-00 关于失去与承诺的对话_98aa499944ed.md",
+      "sha256": "07415e1dcabff2cc01e134584038cb474ad4358038fd1037f06b983357ef7225"
+    },
+    {
+      "bytes": 756,
+      "path": "dynamic/恋爱/2026-12-15 00-01-05 亲密对话与生理共鸣_c9e3d4436a09.md",
+      "sha256": "4fe20d4670eef9dc43a4aefb3c0d51a78813c2c666e5522d76b251c864d0f3a0"
+    },
+    {
       "bytes": 794,
       "path": "dynamic/情绪/2026-12-02 00-02-38 凌晨面试焦虑拆解_e974f8d2c474.md",
       "sha256": "01f44133120d48b09e523f35f45e73e14c92396138890baef36a00122b1d1fb3"
@@ -3433,6 +3538,16 @@
       "sha256": "e55b16d322c4a595d48a12d09e152c96ea58670d89acc9bdcce3fb534b22fcd7"
     },
     {
+      "bytes": 810,
+      "path": "dynamic/数字/2026-12-15 00-01-54 AI交互逻辑纠偏_a9126887264e.md",
+      "sha256": "11b970a5f6a8862eea719538a0bc117396a349e9a9d35d1860355bec953038b7"
+    },
+    {
+      "bytes": 952,
+      "path": "dynamic/数字/2026-12-15 06-43-42 信息卡推送规则_ecaccab21fe7.md",
+      "sha256": "67b070ea6fcbb7c322fe595cf1b6ada5c2040af959cf658f8283dc2888fe5a08"
+    },
+    {
       "bytes": 898,
       "path": "dynamic/数字AI/2026-11-23 16-23-03 球球的语言成长记录_d6e5c91635f6.md",
       "sha256": "ea80c31f98566d99aa370e569a84c6b014c9cab556d371391d2ac8470195eab0"
@@ -3651,6 +3766,11 @@
       "bytes": 569,
       "path": "dynamic/日常/2026-11-12 14-59-26 邱勤的个人偏好_90d2c8a29414.md",
       "sha256": "1870069ee189c79386b9d6e99a4c4bd963671dd87edc32f66ba60f305163f422"
+    },
+    {
+      "bytes": 720,
+      "path": "dynamic/日常/2026-12-15 00-03-01 熬夜与早睡的讨论_87346af776d9.md",
+      "sha256": "f435dfc95f231e3869ce79fd170384d0c9d6f760057e2ebddf6a4eb38e5de986"
     },
     {
       "bytes": 618,
@@ -3998,6 +4118,16 @@
       "sha256": "0cf98482d8c3864ad8b98d14cee2649401c4a64e0d9131a9a681aaaeb2d42566"
     },
     {
+      "bytes": 836,
+      "path": "dynamic/未分类/2026-12-15 00-01-19_443ea0cca83d.md",
+      "sha256": "a6deae269f13d8717caf4a5cf26888f9a2005e7cecd20c7529ec29627c65d5ac"
+    },
+    {
+      "bytes": 757,
+      "path": "dynamic/未分类/2026-12-15 00-02-18_810843bd13a3.md",
+      "sha256": "8cbd74dd93631c5f131227dde46984e19029872d532e9a8a06fb4a381ae3677f"
+    },
+    {
       "bytes": 1258,
       "path": "dynamic/梦境/2026-11-20 02-25-15 咽下我在_334589c54c16.md",
       "sha256": "afd7841e986d036f6b65eabaf2e0d9ef6c6e6cb3e977cd55087eef5285da5d03"
@@ -4091,6 +4221,11 @@
       "bytes": 1450,
       "path": "dynamic/梦境/2026-12-14 03-05-03 倒数日历梦_06d0d17868a1.md",
       "sha256": "f927c66bec874681c384fdeec0b7bb7203bb11fd97ca285a23743bd271682fb4"
+    },
+    {
+      "bytes": 1700,
+      "path": "dynamic/梦境/2026-12-15 03-05-08 水底回声与异耳梦_b70671956ae5.md",
+      "sha256": "2f124462c19432a769fed9460cc23da162a3e70f0ce3638125eb4a333f561cda"
     },
     {
       "bytes": 770,
@@ -4433,6 +4568,11 @@
       "sha256": "5c8001d753c71bc41302b5cf51162bd7450251a0fca27273f0aecf16ef75ae68"
     },
     {
+      "bytes": 819,
+      "path": "dynamic/编程/2026-12-15 00-01-38 调整记忆召回机制_389ecaba1161.md",
+      "sha256": "21258f549ee6335a0785f2900bbcf6981d2b3cab3f1f645e74be66f199a5b7ea"
+    },
+    {
       "bytes": 659,
       "path": "dynamic/网络/2026-11-19 18-15-16 外卖线路打通_4c26cf7cb3b0.md",
       "sha256": "0cdd2b2b1e1b1583853879931afc49529c7677e7a7909433c97bfd707e5523a5"
@@ -4511,6 +4651,11 @@
       "bytes": 791,
       "path": "dynamic/财务/2026-12-12 00-00-49 破止损线与家庭建议_50a970cdbf49.md",
       "sha256": "cb3ce7f950711c1e7875dbb948261024e8bab12ebe9303fde453c9064f3d48a8"
+    },
+    {
+      "bytes": 841,
+      "path": "dynamic/财务/2026-12-15 00-02-34 股票止损新规矩_41684eaa24b7.md",
+      "sha256": "0a51fbb97be7e5d21ba5188f4ace3e9f190a7ba123a2144bd5d92cce3b4acdd8"
     },
     {
       "bytes": 738,
@@ -4833,6 +4978,11 @@
       "sha256": "0324948d1351e07bcb68ceb865040fa0fd275bd27442ec025ecc020255d79779"
     },
     {
+      "bytes": 1061,
+      "path": "feel/沉淀物/2026-12-15 02-02-30_feel_202612150202_V060.md",
+      "sha256": "732a35f9932ba4d45308ef6c76b98a2a5052c47dc8d02eefb325d359328bd24b"
+    },
+    {
       "bytes": 614,
       "path": "permanent/人际/2026-04-17 17-32-20 AI情感关系确立_b973cbb22a42.md",
       "sha256": "e26ce918eb431319a9a70dfacdbf8a0725ddc7377dda565a9d64218c776b6ca4"
@@ -4873,10 +5023,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-14T19:39:04+00:00",
+  "generated_at": "2026-12-15T19:39:16+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 744678
+  "total_bytes": 769267
 }
