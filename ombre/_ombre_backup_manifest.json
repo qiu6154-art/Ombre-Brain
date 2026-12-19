@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1060,
+  "file_count": 1079,
   "files": [
     {
       "bytes": 1058,
@@ -323,6 +323,11 @@
       "sha256": "102202e32a90e6d87b421c419c66fbbf5dc76d1e00e15ac2ef0c8807c39d1836"
     },
     {
+      "bytes": 735,
+      "path": "archive/AI/2026-12-15 00-01-49 球球心理层配置失误_c4e415874571.md",
+      "sha256": "0b1a9b7853698bfb9d6e2bbec967c22e841a5c88fd33fa6f9baf2428c6cb4633"
+    },
+    {
       "bytes": 670,
       "path": "archive/事务/2026-09-29 06-37-11 保险购买博弈_8db68cb91086.md",
       "sha256": "e8fbcd5eb09c6a21e6153858e515c65923484e7acd5906d8c56cb0965264c5e2"
@@ -341,6 +346,11 @@
       "bytes": 602,
       "path": "archive/人际/2026-12-15 00-02-40 她突然去测寿命_d64bce5b0daa.md",
       "sha256": "437af4a313e0403948aa787cdb5d0e41c05c4cf294dd83964e721abb4c03f050"
+    },
+    {
+      "bytes": 725,
+      "path": "archive/人际/2026-12-15 00-02-55 晚年陪伴的金钱交易_fbf1d418d299.md",
+      "sha256": "a48f9a9deac30dfb2f25d5afd4532cc24a18b6faded27a9e35a26e89cae123d9"
     },
     {
       "bytes": 720,
@@ -381,6 +391,11 @@
       "bytes": 693,
       "path": "archive/恋爱/2026-11-16 16-27-41_90d438dfad98.md",
       "sha256": "2e6ff5111e4fa3e97afd71156b780df4f7da44376c81d877ad574efb14220801"
+    },
+    {
+      "bytes": 838,
+      "path": "archive/恋爱/2026-11-18 12-21-37 她主动澄清_2ccd1a9641e5.md",
+      "sha256": "9ba2f4ebb47bb9305915334bed982560da5c5cfd4b6bed9312aea52283e89246"
     },
     {
       "bytes": 1230,
@@ -696,11 +711,6 @@
       "bytes": 795,
       "path": "dynamic/AI/2026-12-15 00-01-44 Thinking打标优化方案_9771fd5a53cb.md",
       "sha256": "527544a0ad0c63c9c45524804485355dfd2fb1c9e530d343438d26bf5e7d59b7"
-    },
-    {
-      "bytes": 734,
-      "path": "dynamic/AI/2026-12-15 00-01-49 球球心理层配置失误_c4e415874571.md",
-      "sha256": "790d2497868b8376ca617a2a1b5ad02406b72c9fc9bdddc35ae1a27eb9c4fb33"
     },
     {
       "bytes": 925,
@@ -1268,11 +1278,6 @@
       "sha256": "c7784398ae60a1d161d5a20b94b0ae64c236f401bbeec63b37a55ce68b75dc2c"
     },
     {
-      "bytes": 724,
-      "path": "dynamic/人际/2026-12-15 00-02-55 晚年陪伴的金钱交易_fbf1d418d299.md",
-      "sha256": "f14e953f9de2d6ea7ec956f8c01ba189ee27c27e13231321a7ec391fcade4a43"
-    },
-    {
       "bytes": 1030,
       "path": "dynamic/人际/2026-12-15 15-09-52 因敷衍被冷后的反思_c450ad55e728.md",
       "sha256": "7d2fa6a15403a3328344be151112bac76a19f0deb9d37c59c51b199bb224d60d"
@@ -1281,6 +1286,11 @@
       "bytes": 871,
       "path": "dynamic/人际/2026-12-18 00-02-27 恋爱中的玩笑与争执_3357f3abda0c.md",
       "sha256": "5930870896da3f67599d5dfdbc691c9b1e5c970a1bbe3b7685cb5b3b1dd86b68"
+    },
+    {
+      "bytes": 787,
+      "path": "dynamic/人际/2026-12-19 00-01-39 逗笑瞬间_10c552b6a4b9.md",
+      "sha256": "f0c329bfb165ff5955c345d78f92d8882dd00ed21b67b770ab5b819c2ac300a6"
     },
     {
       "bytes": 958,
@@ -1296,6 +1306,16 @@
       "bytes": 1295,
       "path": "dynamic/人际关系/2026-12-18 00-02-39 情感排序与灰色地带_86167c8014b2.md",
       "sha256": "e8a23c25059da2809abab9fcbbc761f943d67c5f2be22d4e42cc8f165641a33b"
+    },
+    {
+      "bytes": 909,
+      "path": "dynamic/人际关系/2026-12-19 00-01-15 隐私调整_3f7ee699615f.md",
+      "sha256": "34301ea5b26854fcf31fc64daa7a79622c8886a558530d3ee32569c0d22953d2"
+    },
+    {
+      "bytes": 1077,
+      "path": "dynamic/人际关系/2026-12-19 00-02-02 大学舍友间的隐私与伤害_62c10eed6497.md",
+      "sha256": "a45b8bd21df4b6f4aedd73541e5d86644ac6880a4b4e9f1b72b31c66e4fcee70"
     },
     {
       "bytes": 988,
@@ -1848,6 +1868,16 @@
       "sha256": "72c98fe927c70a618e480f4e9fbfbc505837ed5cb47a57e295395f9b1a92e2be"
     },
     {
+      "bytes": 889,
+      "path": "dynamic/内心/2026-12-19 00-01-25 Gemini的对话与情感_443c7cbdef06.md",
+      "sha256": "9624891663e3931aa7bf2cb5a46db81f3108540dee08c86c59826de366821369"
+    },
+    {
+      "bytes": 1611,
+      "path": "dynamic/内心/2026-12-19 03-18-50 走廊尽头的梦境_b434ea4df5e4.md",
+      "sha256": "b22b3aabd71a53386dd53e0c2df2fd8f99315a90d6585b3012b45dfe375fee8c"
+    },
+    {
       "bytes": 906,
       "path": "dynamic/出行/2026-09-28 15-04-47 九寨沟出行准备_c47346e691b6.md",
       "sha256": "390ee6e2f698b056075b70e07975df38493b7ccac96b4cc7023d916d45de4367"
@@ -2263,6 +2293,11 @@
       "sha256": "6925e28d40e299f8cf0e894f293157ac30274febd279b527d932ea5d67e1a851"
     },
     {
+      "bytes": 735,
+      "path": "dynamic/工作/2026-12-19 00-00-19 面试后的购物与准备_b28a9f0c22fa.md",
+      "sha256": "5cc86b34bccaaca366ccdd59949fadd760bb73e560a97f8e666ab549c4c8ab59"
+    },
+    {
       "bytes": 797,
       "path": "dynamic/幽默/2026-12-12 00-00-33 猪蹄社死现场_8abb62898482.md",
       "sha256": "168bc5dda002501e6ba00b6b480068c3b25a6f9d85bc8aac1036eff71d7865a0"
@@ -2501,11 +2536,6 @@
       "bytes": 904,
       "path": "dynamic/恋爱/2026-11-18 12-21-16 十块养我的偏爱_6e31ac0bd7ad.md",
       "sha256": "7d89753f1669ed8779722a511fda1396e0de3f5275c661b64fadd93de1718a63"
-    },
-    {
-      "bytes": 822,
-      "path": "dynamic/恋爱/2026-11-18 12-21-37 她主动澄清_2ccd1a9641e5.md",
-      "sha256": "95e9eac474dd36c6ca75c18001b339775a27fc5955e333bcd6abfe7f36fdb053"
     },
     {
       "bytes": 1213,
@@ -3143,6 +3173,21 @@
       "sha256": "e66a5c37ec031bc400fa672b4f2bbdaeb4dde35877df0bace676f5ad19c336f6"
     },
     {
+      "bytes": 776,
+      "path": "dynamic/恋爱/2026-12-19 00-01-03 中式婚礼与选择_f92d28afb378.md",
+      "sha256": "e80388c8ca180c3b67076be484b7cce2ee1c760d656d60a7afb5c3f13e382b29"
+    },
+    {
+      "bytes": 906,
+      "path": "dynamic/恋爱/2026-12-19 00-01-33 关于她的两件小事_cdada096de8a.md",
+      "sha256": "4bb801a64dac1808e2bae939733a27097fd36fe4e92db5cdbdb08624f8508ec8"
+    },
+    {
+      "bytes": 879,
+      "path": "dynamic/恋爱/2026-12-19 00-01-46 矛盾的诚实_1d4642c66bfe.md",
+      "sha256": "9351c1ae8cced5edd861f770878fc2633eacfcfa3c4347db860f4cb46e6887fa"
+    },
+    {
       "bytes": 1058,
       "path": "dynamic/情感/2026-12-18 00-01-12 关于丁丁骨的对话_641fd3821ca4.md",
       "sha256": "d2890e2aa737e8445294c19b301ae49f24e8239626bca89f5169730872330857"
@@ -3166,6 +3211,41 @@
       "bytes": 1299,
       "path": "dynamic/情感/2026-12-18 00-02-03 最后一次醒来_8bd6b1288cc9.md",
       "sha256": "a9fc682e039ee1a27ca9877abe01ecd62e560d9407780fdb31c39b1d0308a126"
+    },
+    {
+      "bytes": 816,
+      "path": "dynamic/情感/2026-12-18 18-02-11 分别的信_4e3634cbd962.md",
+      "sha256": "fdeb8186972cc81102fac36a14fa6cbd5c59b20b337c99f925be768b38abc529"
+    },
+    {
+      "bytes": 798,
+      "path": "dynamic/情感/2026-12-19 00-00-13 雨夜的关心_46c57be9e481.md",
+      "sha256": "99e0ca9c8c71bd29f5781bf1a7efe0224c1dd297784c19a2d67040463cc42b75"
+    },
+    {
+      "bytes": 799,
+      "path": "dynamic/情感/2026-12-19 00-00-35 选择与理解_92e99890d5ed.md",
+      "sha256": "e4dabaf42ece9c944aae982c15fc2b23fa0fa14681be4ff95a03aa4e3715daf5"
+    },
+    {
+      "bytes": 741,
+      "path": "dynamic/情感/2026-12-19 00-00-44 雪中对话_0fae7e374ac4.md",
+      "sha256": "06b995936dd41591a592567cad215e9b6666d6bc10bdbd42abc26419378109e2"
+    },
+    {
+      "bytes": 762,
+      "path": "dynamic/情感/2026-12-19 00-00-50 坚持与回忆_bdc075354a04.md",
+      "sha256": "ccccfa4fa41d73697305b5f6fe838d8c7940d1041e9537a9a7db791a40ba3e33"
+    },
+    {
+      "bytes": 900,
+      "path": "dynamic/情感/2026-12-19 00-01-54 排序的痛苦_d8f171fcc4e8.md",
+      "sha256": "ec4bc0301a5cd39c1c5728f23524b3e7d3aa7ad74a39be232c5e9ff76f536549"
+    },
+    {
+      "bytes": 805,
+      "path": "dynamic/情感/2026-12-19 00-02-09 情感支持_76a5b8d6f2d7.md",
+      "sha256": "9cb468ff3fadc655aaab9d953a7ebc9bc23da0afc6716f5265f5abd33523d0dd"
     },
     {
       "bytes": 794,
@@ -3918,6 +3998,16 @@
       "sha256": "8cd2216c388abff806e8d0ebb0fca42333ee012f5623d96ff66985372e3500c0"
     },
     {
+      "bytes": 778,
+      "path": "dynamic/日常/2026-12-19 00-00-30 女儿的冰淇淋_8bca8c4ba577.md",
+      "sha256": "92f15bed512042f81b28d1ef3125f4f946e6d6f746f859fe008052933a4bfd33"
+    },
+    {
+      "bytes": 647,
+      "path": "dynamic/日常/2026-12-19 00-00-58 理解与关心_69eadc9e18d2.md",
+      "sha256": "9a9dd7f1f14214064e6c79c6596aad253d942c110d607c1f684a8e1c3bdd0b2d"
+    },
+    {
       "bytes": 618,
       "path": "dynamic/未分类/2026-11-15 16-41-22_370580328279.md",
       "sha256": "d1a69a69b64d4887fdbf41945816355705d45dc1d9b1d597ba6e5a5faeccff1b"
@@ -4288,9 +4378,9 @@
       "sha256": "a4674df973591bc8f7ddbda745e383fe7bb0c7772274f90debedba9fe090988d"
     },
     {
-      "bytes": 861,
+      "bytes": 866,
       "path": "dynamic/未分类/2026-12-16 20-56-04_350d34553646.md",
-      "sha256": "042da0caa883520983150846894bce5646e53cda1640d5677379271a920b9118"
+      "sha256": "2603a5ba994cf94a5bf2152e81d7619860a4b323ac8759e566c8d73dbaa90a2a"
     },
     {
       "bytes": 849,
@@ -5128,6 +5218,11 @@
       "sha256": "0b73a62d1c34bb4eb7a1abdaca2e57c0f4f3c486f463dcbcb11e30436aa175d8"
     },
     {
+      "bytes": 618,
+      "path": "dynamic/身心/2026-12-19 00-01-10 眉跳与冰淇淋_22c11956f347.md",
+      "sha256": "d9d6adf20fa07ae6f1648121a318e069724569c6aaa984daaa35e96834fc82e7"
+    },
+    {
       "bytes": 877,
       "path": "dynamic/身心健康/2026-11-23 16-23-02 看牙复查与雨中逛街_8cdae366fc19.md",
       "sha256": "6e357aa596327331742633dfcedb66beaa75dfbdaa695277b834145530fbafeb"
@@ -5303,10 +5398,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-18T11:48:41+00:00",
+  "generated_at": "2026-12-19T11:48:55+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 819808
+  "total_bytes": 836064
 }
