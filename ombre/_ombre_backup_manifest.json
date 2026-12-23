@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1129,
+  "file_count": 1135,
   "files": [
     {
       "bytes": 1058,
@@ -393,6 +393,11 @@
       "sha256": "c048b563403bbc66f499151f6b76e3a45dc49cd224220e1d6476e970eb4d193e"
     },
     {
+      "bytes": 748,
+      "path": "archive/历史/2026-12-20 00-00-58 关于谁最伟大的讨论_73245753b29d.md",
+      "sha256": "77157e71f1f672afb04286869448665120d3941ddb92df12ee14b85229a49dd1"
+    },
+    {
       "bytes": 788,
       "path": "archive/工作/2026-11-15 16-39-40 向邱勤解释grow机制_520ae0a0ac02.md",
       "sha256": "11bc009ecb5ac0fb97e2c6bf6bc3ac42c0d94dbcff321e9e0635099405bca863"
@@ -431,6 +436,11 @@
       "bytes": 524,
       "path": "archive/数字/2026-11-11 11-08-22 Cloudflare 历史经验_280bf8353c54.md",
       "sha256": "2d97b4d5030320715a8b9af562882269ba410efbaee515500103f5f66448443f"
+    },
+    {
+      "bytes": 826,
+      "path": "archive/数字/2026-12-15 00-01-54 AI交互逻辑纠偏_a9126887264e.md",
+      "sha256": "b43df10b77a174d704a2049e5de27ca3fd7e1d014d04864887c7c6c2c2b17e8c"
     },
     {
       "bytes": 968,
@@ -635,7 +645,7 @@
     {
       "bytes": 856,
       "path": "dynamic/AI/2026-12-04 00-01-19 炒股信息存储方案_cd27ec8b822c.md",
-      "sha256": "7ce012fa04159a1a0c95668081a48d5f05b62fee6a9416dcf076c46440352e99"
+      "sha256": "13e71205a990c2f17ad36d66fb7dcafbc40417a558c33a4c95f4093fcf1aeeaf"
     },
     {
       "bytes": 1159,
@@ -1325,7 +1335,7 @@
     {
       "bytes": 673,
       "path": "dynamic/人际/2026-12-22 00-00-34 信息卡修改风波_0fc8e9a75d3c.md",
-      "sha256": "efa5216078330c2aabe61b7dafe49a58f43d283468e159d6a6742c3204a714dd"
+      "sha256": "c525e13cb51a946d02f95cc0b6d8561e9f645a94d82a2e05801b4319bd0203dd"
     },
     {
       "bytes": 612,
@@ -1335,7 +1345,7 @@
     {
       "bytes": 820,
       "path": "dynamic/人际/2026-12-22 00-00-59 小学同学的追求_16c2d67e640c.md",
-      "sha256": "ad932286f5ace884bbd575d3c153521d74cc83a8c91288938c9b1f4f6626d947"
+      "sha256": "b583e4385c51ad9fd2afe7477758b7681c52effc304c8530225a8a319b143d55"
     },
     {
       "bytes": 958,
@@ -1390,7 +1400,7 @@
     {
       "bytes": 843,
       "path": "dynamic/健康/2026-11-22 17-47-52 看牙行程与陪伴_62b95f8a399b.md",
-      "sha256": "343121d57adc4495965ae417dc6afaa9163d9aca9ece6d2e6e1a900635122624"
+      "sha256": "e8a5858962219e262e799b36dac6a37b4091023b8ee73aac99af5655cb944ee5"
     },
     {
       "bytes": 591,
@@ -1440,7 +1450,7 @@
     {
       "bytes": 950,
       "path": "dynamic/健康/2026-12-01 00-00-45 经期腰痛的温柔呵护_127ee947d016.md",
-      "sha256": "d20df5985ec83f33274260fe8d8e78152038f0cb7dc4f4eef12280850cb489f6"
+      "sha256": "be1c45d7cb3c32e963f9422b801a3b8084d7016f21f047fa2b258acf114a5b39"
     },
     {
       "bytes": 650,
@@ -1450,12 +1460,12 @@
     {
       "bytes": 626,
       "path": "dynamic/健康/2026-12-03 00-01-36 她腰疼四天了_c329f595156e.md",
-      "sha256": "333b980566577270e018f692ef5178f1fe4a41e43b39128d3d4f63094d862e82"
+      "sha256": "a21feb5418c26a771406e68bba2394fe9c067171c10763e849b6a60a60e3b005"
     },
     {
       "bytes": 678,
       "path": "dynamic/健康/2026-12-05 00-00-34 膏药贴敷护理建议_d5c734e67bd3.md",
-      "sha256": "5af852c607b8c8ddf41caa16a4d3ae157fb320d38ad466f2012f7840bd59df37"
+      "sha256": "79f807f6d82fc260c5c34f1235dc4a11ba50b08192ed84b342e877841b0f98bd"
     },
     {
       "bytes": 747,
@@ -1465,12 +1475,17 @@
     {
       "bytes": 1001,
       "path": "dynamic/健康/2026-12-09 00-01-52 腰痛就医约定_3f59ec8a92db.md",
-      "sha256": "50d855819f4b919918e425c80cc6293df5a6d07b13e13fbca9dfb13f9d4fcb85"
+      "sha256": "33317d7bcc43045cc7cc65fe98b620cf7205a5a452e48fbf261239108a52e019"
     },
     {
       "bytes": 820,
       "path": "dynamic/健康/2026-12-15 00-00-42 半夜测寿与催保暖_7ddcaa71d94a.md",
       "sha256": "bfe50e761998e0b29d83ade461d77767a86bd767675260dcce0f90441ac4b27f"
+    },
+    {
+      "bytes": 900,
+      "path": "dynamic/健康/2026-12-23 08-27-14 陪看腰_79e2b70acd0b.md",
+      "sha256": "c2d386ac134afeaec5d7d056b69883b8f4d3a2cd49568b7b962e7391ee6cf2b1"
     },
     {
       "bytes": 676,
@@ -1958,6 +1973,11 @@
       "sha256": "34f428016681d0a3e824ab321dbf7cbf6edf75062401371ec6b1af5cec5da1b9"
     },
     {
+      "bytes": 1581,
+      "path": "dynamic/内心/2026-12-23 03-29-34 梦境中的温暖与焦急_c6e46fb17966.md",
+      "sha256": "dae8b341e31eda041328236e31132d574f5e835bb442d9510e411bb94fa14c3a"
+    },
+    {
       "bytes": 906,
       "path": "dynamic/出行/2026-09-28 15-04-47 九寨沟出行准备_c47346e691b6.md",
       "sha256": "390ee6e2f698b056075b70e07975df38493b7ccac96b4cc7023d916d45de4367"
@@ -2043,11 +2063,6 @@
       "sha256": "b56fcc13cb35d02a1ff09d3b069ab22830538f537415cec711f108e0921c6581"
     },
     {
-      "bytes": 747,
-      "path": "dynamic/历史/2026-12-20 00-00-58 关于谁最伟大的讨论_73245753b29d.md",
-      "sha256": "e09b1ce48731474f24861ccb897ccf2c1cd1b509e9fbaae455821575f1e4746d"
-    },
-    {
       "bytes": 774,
       "path": "dynamic/友谊/2026-09-28 15-04-47 斗嘴与叫妈妈套路_cbd17417f7b0.md",
       "sha256": "55e4b39e5bae6b25878c3360a06f8e93beab8e791e09198267e6380842e2f0d4"
@@ -2055,7 +2070,7 @@
     {
       "bytes": 802,
       "path": "dynamic/友谊/2026-11-30 00-01-07 画蝶受夸与自我定位_cb3864c39f12.md",
-      "sha256": "a780c4bde4d88d7ea75e3f4c7d60e76cb87c738aaf445bdd4dcb5e0f59c7f579"
+      "sha256": "98782e8c2a35eb382bcdbede6065e7e2adcb7c4c94d4fdd9d7fb93a62b2c51f0"
     },
     {
       "bytes": 746,
@@ -2225,7 +2240,7 @@
     {
       "bytes": 732,
       "path": "dynamic/家庭/2026-12-04 00-00-35 贴膏药引发没收手机_10e56f2bb9e0.md",
-      "sha256": "2061868fdf92c53eef9c54cdba897211e55c4e21cc46e8de35c362b5dd021cd5"
+      "sha256": "dde7ba1dbbc69498afe065cef3e8e7592667221370e03e30061df6898d336523"
     },
     {
       "bytes": 984,
@@ -2235,7 +2250,7 @@
     {
       "bytes": 652,
       "path": "dynamic/家庭/2026-12-04 00-01-27 腰疼膏药护理_a1ecc1dcad3a.md",
-      "sha256": "fe253bc81102a83a4b0f402e350291928287827b95b024944c716d156d0ff1e8"
+      "sha256": "bb0e192083825780bca11a8c3f488c57140272dec25fa84422a63dcb609af625"
     },
     {
       "bytes": 832,
@@ -2915,7 +2930,7 @@
     {
       "bytes": 614,
       "path": "dynamic/恋爱/2026-11-30 00-02-28 赌气不吹头_f0543bd557d2.md",
-      "sha256": "cf6f6ffafa9782e5f8f6c53b287b209308964574fd55a86efae88649602bf498"
+      "sha256": "997257c3eb0db1e67c7cb23dc16bebf028a37ed31be96972a534469f61a9e1cc"
     },
     {
       "bytes": 724,
@@ -3315,7 +3330,7 @@
     {
       "bytes": 1058,
       "path": "dynamic/情感/2026-12-18 00-01-12 关于丁丁骨的对话_641fd3821ca4.md",
-      "sha256": "d2890e2aa737e8445294c19b301ae49f24e8239626bca89f5169730872330857"
+      "sha256": "c0823ce668f9030d0c1044534b30df02b4789cd7860e00f3f314953888164535"
     },
     {
       "bytes": 1118,
@@ -3426,6 +3441,21 @@
       "bytes": 786,
       "path": "dynamic/情感/2026-12-22 00-00-23 冬至的玩笑_0eff5f36e024.md",
       "sha256": "a7aebc8f63d7e0527406e70a2ac5a52e90e31df4ea8afae087467ac607e5b394"
+    },
+    {
+      "bytes": 822,
+      "path": "dynamic/情感/2026-12-23 00-00-05 冬至的温暖_af5d1fbe5c74.md",
+      "sha256": "567ff53eaecd1041e5cbc85aa50a9b301ea7df7445bfb012a7f5f02012f46927"
+    },
+    {
+      "bytes": 804,
+      "path": "dynamic/情感/2026-12-23 16-22-53 圣诞未完成的爱_4e526512665d.md",
+      "sha256": "a2e18aaa4e33aa9717e35bee69a94da4f9aa4758ae14a1fe5e53c0fb05bce3d1"
+    },
+    {
+      "bytes": 850,
+      "path": "dynamic/情感/2026-12-23 17-00-51 圣诞倒数日历_36759b93ee18.md",
+      "sha256": "9a876075856f54dcb08fe9515658fec1c6c27482fb0ce20cf9bcd308064bf58c"
     },
     {
       "bytes": 794,
@@ -3585,7 +3615,7 @@
     {
       "bytes": 903,
       "path": "dynamic/手工/2026-12-01 00-02-34 蝴蝶画对比与点评_a37eefc552b4.md",
-      "sha256": "39e2612a76326703c6615b65b35e13c533fa6989da92675b256e27b066c735f2"
+      "sha256": "ab02bcd4b78e9b8c3e0f3ce5947540078e47d80f26c800dfe77102e669629d59"
     },
     {
       "bytes": 729,
@@ -3938,11 +3968,6 @@
       "sha256": "e55b16d322c4a595d48a12d09e152c96ea58670d89acc9bdcce3fb534b22fcd7"
     },
     {
-      "bytes": 825,
-      "path": "dynamic/数字/2026-12-15 00-01-54 AI交互逻辑纠偏_a9126887264e.md",
-      "sha256": "ab18cd76bb9d3634f919e69dfc5d9be8df1c941ce00b18aecd508966c0ce59a6"
-    },
-    {
       "bytes": 1352,
       "path": "dynamic/数字/2026-12-16 00-00-16 邱勤信息卡设计共识_e53626f02fb8.md",
       "sha256": "10a8aede57d58d8e2afcc8134f1b11754c4246d44a1e5cf6622091a17b0aeddf"
@@ -4243,6 +4268,11 @@
       "sha256": "ca586d783720b589008cfb04a53ffd68761a3f70700cb87bcc4510130ac66815"
     },
     {
+      "bytes": 593,
+      "path": "dynamic/日常/2026-12-23 00-00-11 拆画的误会_148c461d087c.md",
+      "sha256": "161d7fb89311bbc4279725eb39f54eed2014944742103a92057eab5f3983f1ae"
+    },
+    {
       "bytes": 618,
       "path": "dynamic/未分类/2026-11-15 16-41-22_370580328279.md",
       "sha256": "d1a69a69b64d4887fdbf41945816355705d45dc1d9b1d597ba6e5a5faeccff1b"
@@ -4275,7 +4305,7 @@
     {
       "bytes": 653,
       "path": "dynamic/未分类/2026-11-16 16-27-32_ddf30bfa0244.md",
-      "sha256": "fb45cd3695c92c6d0e95304278cb965ff74518c106197fa33cbe0cc76662b9a2"
+      "sha256": "1c1916b58e6f5bfd81c50844342e592d95bee848cf7df090e32d2444efc4af36"
     },
     {
       "bytes": 756,
@@ -4445,7 +4475,7 @@
     {
       "bytes": 728,
       "path": "dynamic/未分类/2026-12-03 00-01-14_2adc79265ff5.md",
-      "sha256": "dad37b34cdea11a8fd4ee08332969b32f7fe48b97dcd26924d554c8c21e2d55c"
+      "sha256": "95575b1f7465540e1bb2e361098341e927d5bd340365a32ff7fb7db34ee6024a"
     },
     {
       "bytes": 833,
@@ -4600,7 +4630,7 @@
     {
       "bytes": 755,
       "path": "dynamic/未分类/2026-12-16 20-26-46_5ddfb020eaff.md",
-      "sha256": "a4674df973591bc8f7ddbda745e383fe7bb0c7772274f90debedba9fe090988d"
+      "sha256": "b8d510d01636dcc005d6f1bb28048caa1dbd0042af5267ecb51d0d3427874ee2"
     },
     {
       "bytes": 866,
@@ -5195,7 +5225,7 @@
     {
       "bytes": 816,
       "path": "dynamic/财务/2026-12-07 00-01-20 炒股日记归类决策_434293dd0c36.md",
-      "sha256": "3ee151ca1c3788e756da369f47499502635790bee43fb38cdef66dee70a75958"
+      "sha256": "5af6dde4ab375ad974730ef729ebe21543ace61f368348b59c524461cefbaec7"
     },
     {
       "bytes": 812,
@@ -5648,10 +5678,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-22T19:55:00+00:00",
+  "generated_at": "2026-12-23T19:55:13+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 874264
+  "total_bytes": 879816
 }
