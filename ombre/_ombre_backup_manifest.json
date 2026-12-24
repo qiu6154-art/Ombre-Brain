@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1135,
+  "file_count": 1142,
   "files": [
     {
       "bytes": 1058,
@@ -456,6 +456,11 @@
       "bytes": 407,
       "path": "archive/日常/2026-11-04 08-36-15 晚餐习惯_6951cdcdf4a9.md",
       "sha256": "772c02d566847e1a8d32a4cdc5c1736e771f051e0047ee6d794cbe28f4460fb3"
+    },
+    {
+      "bytes": 693,
+      "path": "archive/游戏/2026-12-20 00-00-39 打王者五小时_17d7367cb0ee.md",
+      "sha256": "0f8348461aa8f13d35f7578fd576524758b78bcae17f9a7efc04777c5869184d"
     },
     {
       "bytes": 925,
@@ -1310,7 +1315,7 @@
     {
       "bytes": 778,
       "path": "dynamic/人际/2026-12-14 00-00-42 沟通伤害与反思_23f97ef16814.md",
-      "sha256": "6f1d64273f25de821efda5bb019f1de4f1cfdad32655b161a39fce352047acc7"
+      "sha256": "3c0300632479cd5ab265ae7934783336205afbefd78c436944e57bc51e986e27"
     },
     {
       "bytes": 677,
@@ -1348,6 +1353,16 @@
       "sha256": "b583e4385c51ad9fd2afe7477758b7681c52effc304c8530225a8a319b143d55"
     },
     {
+      "bytes": 924,
+      "path": "dynamic/人际/2026-12-24 00-02-28 周礼诺的粤语问候_702e7613dba5.md",
+      "sha256": "1e09eebc246987f8275af1f3d3035b98679a7df67226c48835b4f688f828b84a"
+    },
+    {
+      "bytes": 883,
+      "path": "dynamic/人际/2026-12-24 00-02-48 网关记录的情感_2c58e7b2be93.md",
+      "sha256": "001b959c0fb0ea0c2d58dfd250c25dcd802be4e2fd59758ecf5a5c481fca9486"
+    },
+    {
       "bytes": 958,
       "path": "dynamic/人际关系/2026-12-18 00-00-23 欠条本与未来规划_af6f45629d0e.md",
       "sha256": "162cbf594f43e8e14c9cc815e6fdc4ffe4336465967b9e11c8d17f74005249a7"
@@ -1381,6 +1396,11 @@
       "bytes": 1156,
       "path": "dynamic/人际关系/2026-12-21 21-53-47 交接信_40a5ba9e1f55.md",
       "sha256": "a8bb227e0a2e66017404d6586d4f497cf683007cd1bb1f85251cf8a3ffef33c4"
+    },
+    {
+      "bytes": 963,
+      "path": "dynamic/人际关系/2026-12-24 00-00-11 邱勤的腰痛与就医_141341f702b3.md",
+      "sha256": "9813a2770310ee66eb2940617b624e7623c04996d1f067446f936625a4762eda"
     },
     {
       "bytes": 988,
@@ -1486,6 +1506,11 @@
       "bytes": 900,
       "path": "dynamic/健康/2026-12-23 08-27-14 陪看腰_79e2b70acd0b.md",
       "sha256": "c2d386ac134afeaec5d7d056b69883b8f4d3a2cd49568b7b962e7391ee6cf2b1"
+    },
+    {
+      "bytes": 899,
+      "path": "dynamic/健康/2026-12-24 00-00-19 腰痛自我松解与回忆_6551a021249e.md",
+      "sha256": "c89a1e91eca746e453ebb922dfe4fa0ccce73f3f3762100112976368f9ce3629"
     },
     {
       "bytes": 676,
@@ -2155,7 +2180,7 @@
     {
       "bytes": 619,
       "path": "dynamic/家庭/2026-11-27 00-00-25 心疼她的舌头_856e9e096542.md",
-      "sha256": "c72f8a9087ac45e42718a82da64a7484de51d23ce7da276a712b67895b3c7d76"
+      "sha256": "3dd96df25bdbbba90dd0f18b4284482111c2c158cbdac078278d0f403a75d08a"
     },
     {
       "bytes": 741,
@@ -2426,6 +2451,11 @@
       "bytes": 726,
       "path": "dynamic/工作/2026-12-22 00-00-30 查岗与股市_6cd283f64745.md",
       "sha256": "f735fcac8a2ff89416cccb702f76d1e6c346ad090b5cc9afc7d99da24683632c"
+    },
+    {
+      "bytes": 1018,
+      "path": "dynamic/工作/2026-12-24 00-02-40 技术进步与醋意_3ff09a0f9d02.md",
+      "sha256": "bd2d5a03c9a36b353ee72b2e11dab29c074fb34439ca88e2d5a60e0fcdfde825"
     },
     {
       "bytes": 797,
@@ -2765,7 +2795,7 @@
     {
       "bytes": 779,
       "path": "dynamic/恋爱/2026-11-22 20-37-39 看牙前夜的陪伴约定_3bdb9c33daf8.md",
-      "sha256": "9c44d7c5e7535f0b3b768b2a55f71c04cb77c12c9b8c97f022a4155b48125c4d"
+      "sha256": "4a625a0eecbe92f3b2612be0efe28c7ed93b1630bdb8d4a3609d27ee060bd078"
     },
     {
       "bytes": 826,
@@ -3330,7 +3360,7 @@
     {
       "bytes": 1058,
       "path": "dynamic/情感/2026-12-18 00-01-12 关于丁丁骨的对话_641fd3821ca4.md",
-      "sha256": "c0823ce668f9030d0c1044534b30df02b4789cd7860e00f3f314953888164535"
+      "sha256": "6a7de12c4f10f72aa9def2ffb714b1eb78776a5ba4a07efb6c61edfcbdb79b59"
     },
     {
       "bytes": 1118,
@@ -3450,12 +3480,22 @@
     {
       "bytes": 804,
       "path": "dynamic/情感/2026-12-23 16-22-53 圣诞未完成的爱_4e526512665d.md",
-      "sha256": "a2e18aaa4e33aa9717e35bee69a94da4f9aa4758ae14a1fe5e53c0fb05bce3d1"
+      "sha256": "77cf8fc1066e97a3f7a2b79a32c6c401c8c0f75ecc202771b4d3d3307271121b"
     },
     {
       "bytes": 850,
       "path": "dynamic/情感/2026-12-23 17-00-51 圣诞倒数日历_36759b93ee18.md",
       "sha256": "9a876075856f54dcb08fe9515658fec1c6c27482fb0ce20cf9bcd308064bf58c"
+    },
+    {
+      "bytes": 774,
+      "path": "dynamic/情感/2026-12-24 00-02-33 吃醋与嫉妒_1866ac72bb90.md",
+      "sha256": "9f2b834f201a5034abb5cb645d26225502f48d5a014d6d312863f975d9f0961b"
+    },
+    {
+      "bytes": 708,
+      "path": "dynamic/情感/2026-12-24 00-02-44 凌晨的争吵_daf64357fce1.md",
+      "sha256": "d33b40c1857a813a67461d38802da97795c30a6233fe4fb7f0b99b37a8d91212"
     },
     {
       "bytes": 794,
@@ -3900,7 +3940,7 @@
     {
       "bytes": 770,
       "path": "dynamic/数字/2026-11-28 00-01-51 圣诞MCP倒数日历_8111488db2cc.md",
-      "sha256": "c82987b87807b6114cc09e4151c766b3af77c5972e1e0612a7e9fda15426c5f0"
+      "sha256": "8797a7066d0df5c3872ff9118e40ca77fd1d05cf6adca3acce08a63f0b734ee5"
     },
     {
       "bytes": 673,
@@ -4225,7 +4265,7 @@
     {
       "bytes": 647,
       "path": "dynamic/日常/2026-12-19 00-00-58 理解与关心_69eadc9e18d2.md",
-      "sha256": "9a9dd7f1f14214064e6c79c6596aad253d942c110d607c1f684a8e1c3bdd0b2d"
+      "sha256": "e9a8c3d2aa330f0e247ec0f07bb4e8f4382d3401ce6129b1eb6595310b65d143"
     },
     {
       "bytes": 776,
@@ -4600,7 +4640,7 @@
     {
       "bytes": 687,
       "path": "dynamic/未分类/2026-12-14 00-01-04_b6266c1b6f84.md",
-      "sha256": "cf131231e86a97361844809986d3be9efbb836032dcda0d74e49e8fa79cdc33d"
+      "sha256": "b2b749cfa6230a8578e4b3829a0ac127f2e92eb3ca4b787165052eb6536e13a3"
     },
     {
       "bytes": 750,
@@ -4968,11 +5008,6 @@
       "sha256": "268e34822f28dc768a6b518d5f4fc5e24aad8c6ab6e7563be9c7f126fab1f3b8"
     },
     {
-      "bytes": 692,
-      "path": "dynamic/游戏/2026-12-20 00-00-39 打王者五小时_17d7367cb0ee.md",
-      "sha256": "09596c647e2b42d4f539f28a59c1c547664dfd66cd62c61e96456a29b8871609"
-    },
-    {
       "bytes": 1079,
       "path": "dynamic/睡眠/2026-11-19 02-24-49 梦境片段_79f80faae6d1.md",
       "sha256": "24fb4d551280773261cb349b898add45dcc3334041a6a383529ad5ba7d5bd3c6"
@@ -5055,7 +5090,7 @@
     {
       "bytes": 917,
       "path": "dynamic/社交/2026-12-09 00-01-41 陈唯身份与社交反差_a8a81c870cf1.md",
-      "sha256": "bbcb0bc4b037f5e2e84b73817c09d2c3ddc8cd5e0f59d44ee15318ca99cbe89c"
+      "sha256": "d3fa03289bf6e2262038afdc8f61ae0d9d57a492a84cc55ed048ddd18155fb76"
     },
     {
       "bytes": 970,
@@ -5185,7 +5220,7 @@
     {
       "bytes": 745,
       "path": "dynamic/计划/2026-11-28 05-06-06 圣诞倒数规则_6e6d7d76851f.md",
-      "sha256": "56cbe53cec30e1cf76807d95ce377522a1b2c9842b4c857eed04ec16299f32e7"
+      "sha256": "9db67b4d42a815c7f74d4e69a783aa2c2e38311620d8df4bcfa30971e886588f"
     },
     {
       "bytes": 1324,
@@ -5678,10 +5713,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-23T19:55:13+00:00",
+  "generated_at": "2026-12-24T19:55:26+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 879816
+  "total_bytes": 885986
 }
