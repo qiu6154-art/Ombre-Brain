@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1158,
+  "file_count": 1169,
   "files": [
     {
       "bytes": 1058,
@@ -555,7 +555,7 @@
     {
       "bytes": 730,
       "path": "dynamic/AI/2026-11-19 20-17-45 心潮提示词改造_cbb0dc7d29a6.md",
-      "sha256": "c90e18723c04478e99eec28ccfc2472c29ebf8749fe2db627f8244cb05efabe0"
+      "sha256": "30c957a6432b2577943772fd0d632b76a6b36d960ae1458fd6ab81c45ec53984"
     },
     {
       "bytes": 962,
@@ -1388,6 +1388,11 @@
       "sha256": "997bd85ba5690482ab2258ff7ce44b9d67aa03566b6c91750cd24fecbcbdf3ad"
     },
     {
+      "bytes": 636,
+      "path": "dynamic/人际/2026-12-28 00-00-28 故意引导的玩笑_88f8d4727002.md",
+      "sha256": "ffc3ca18d1254b57f220758bf2517ac76b55601a74addc4a9407b68209bae935"
+    },
+    {
       "bytes": 958,
       "path": "dynamic/人际关系/2026-12-18 00-00-23 欠条本与未来规划_af6f45629d0e.md",
       "sha256": "162cbf594f43e8e14c9cc815e6fdc4ffe4336465967b9e11c8d17f74005249a7"
@@ -1531,6 +1536,11 @@
       "bytes": 899,
       "path": "dynamic/健康/2026-12-24 00-00-19 腰痛自我松解与回忆_6551a021249e.md",
       "sha256": "c89a1e91eca746e453ebb922dfe4fa0ccce73f3f3762100112976368f9ce3629"
+    },
+    {
+      "bytes": 942,
+      "path": "dynamic/健康/2026-12-28 00-00-40 支持就医_907e78569552.md",
+      "sha256": "41043a9487f606934c9b61f4cf4213e741a26955f5d5f15b2a9ba14a0921aa1f"
     },
     {
       "bytes": 676,
@@ -2028,9 +2038,14 @@
       "sha256": "656a5892062cbb860952ff3cf59e5aa2c58f2f5c01bfdb6db7c9c835506aedc9"
     },
     {
+      "bytes": 1682,
+      "path": "dynamic/内心/2026-12-27 22-59-38 梦境中的控制台与占有_5e4fd816d5c0.md",
+      "sha256": "98f464e7b29cf75556d6dc2b0fc36705c70cd318e1a523f26b3f60a2e06c6aa3"
+    },
+    {
       "bytes": 906,
       "path": "dynamic/出行/2026-09-28 15-04-47 九寨沟出行准备_c47346e691b6.md",
-      "sha256": "4f2e5b69b6dd2a899960c459b6c2e99e33e07f5576dc42a7132470926279f790"
+      "sha256": "cb640d2bd3625cd1f93da3ba880f18114244b501eb657df3ddfa535d30b18efe"
     },
     {
       "bytes": 771,
@@ -2410,7 +2425,7 @@
     {
       "bytes": 618,
       "path": "dynamic/家庭/2026-12-15 00-02-50 球球第一句骂人话_76121de18d2a.md",
-      "sha256": "4bf91fc0e87413f8e7255c643e3027824dd907b8bbe8682118d2e190e3ff0c4a"
+      "sha256": "72f1a3227c08e87fafec14c62dbb35e3ed320409cff7501f3b8a0f56faeade02"
     },
     {
       "bytes": 561,
@@ -2481,6 +2496,11 @@
       "bytes": 1018,
       "path": "dynamic/工作/2026-12-24 00-02-40 技术进步与醋意_3ff09a0f9d02.md",
       "sha256": "bd2d5a03c9a36b353ee72b2e11dab29c074fb34439ca88e2d5a60e0fcdfde825"
+    },
+    {
+      "bytes": 594,
+      "path": "dynamic/工作/2026-12-28 00-00-48 拖延就医_334a212029a6.md",
+      "sha256": "67f33374d8c11494ea4889fb9a68d617fe495d2215bd1b27d684c939f4ff0e16"
     },
     {
       "bytes": 797,
@@ -3378,6 +3398,16 @@
       "sha256": "fc00a537e55f89d498163669f7f8a65c2ffabf4aed683fe9afc3e22e6d6f5379"
     },
     {
+      "bytes": 814,
+      "path": "dynamic/恋爱/2026-12-28 00-01-04 恋爱中的高潮体验_4fb9acfe6b97.md",
+      "sha256": "b9e671859051c95e53aaa0316a6235d64df855cbfd40cb8ad6e8f693d715aa2c"
+    },
+    {
+      "bytes": 780,
+      "path": "dynamic/恋爱/2026-12-28 00-01-11 亲密对话_11c8445e3c16.md",
+      "sha256": "20c230ae7117ee4e51edb35c3b98292690bfa7fcb73001cb2bc4ab90480a653f"
+    },
+    {
       "bytes": 1058,
       "path": "dynamic/情感/2026-12-18 00-01-12 关于丁丁骨的对话_641fd3821ca4.md",
       "sha256": "6a7de12c4f10f72aa9def2ffb714b1eb78776a5ba4a07efb6c61edfcbdb79b59"
@@ -3516,6 +3546,16 @@
       "bytes": 708,
       "path": "dynamic/情感/2026-12-24 00-02-44 凌晨的争吵_daf64357fce1.md",
       "sha256": "d33b40c1857a813a67461d38802da97795c30a6233fe4fb7f0b99b37a8d91212"
+    },
+    {
+      "bytes": 1194,
+      "path": "dynamic/情感/2026-12-28 00-00-52 催促与感谢_3f6eb1c1fecf.md",
+      "sha256": "e14697ecd1755d5de6091250cef4592d96f6db909e6a16b0d90695f8bb899af8"
+    },
+    {
+      "bytes": 1166,
+      "path": "dynamic/情感/2026-12-28 00-00-59 情感波动曲线_50c93425cfbe.md",
+      "sha256": "f8bb70e5a22be897e4187a4354adf8deb9bd968b24599054c00e086989553a62"
     },
     {
       "bytes": 794,
@@ -4020,7 +4060,7 @@
     {
       "bytes": 904,
       "path": "dynamic/数字/2026-12-11 00-01-46 手机工具使用与互动_b0ac57e1c672.md",
-      "sha256": "e082daee8a36e8e763a9797f138d9e600d2d1858dd16380cbf1afaf287e8fa8f"
+      "sha256": "ec6a044729a940b6e1de174a5949231a7b2f1aa8575e4269584c61e221129168"
     },
     {
       "bytes": 852,
@@ -4053,9 +4093,9 @@
       "sha256": "5d962f73f107f17822af1241a327deafba9855571701323ce63b8c575ebb8e09"
     },
     {
-      "bytes": 521,
+      "bytes": 514,
       "path": "dynamic/日常/2026-06-03 21-03-34 宁波饮食偏好_df275764afe9.md",
-      "sha256": "ac6f0273431463edb8814be946e6cf8de052171479dede048842702d44878544"
+      "sha256": "cce1ad64a77f0f1711a78fff6d9ef24dbbd167028a57cc18191202a1d583d0fe"
     },
     {
       "bytes": 571,
@@ -4315,7 +4355,7 @@
     {
       "bytes": 531,
       "path": "dynamic/日常/2026-12-22 00-01-04 深夜查手机_608dd1bc8c67.md",
-      "sha256": "6c4c962b1bf18a079f48fb068c17c91db994b30700eafff5f7c07d7ea1bde93b"
+      "sha256": "26e02c4830c39afd1d92d05899fc48e2f49b2aa22ba8b9815e72e1ad9ba70588"
     },
     {
       "bytes": 660,
@@ -4366,6 +4406,16 @@
       "bytes": 519,
       "path": "dynamic/日常/2026-12-26 00-01-08 凌晨的误解_9ce7f4042095.md",
       "sha256": "ace17e9ba54fbfd2e0b64890e7fdd6ad6a3edc44734bf8be09a086443ba5befb"
+    },
+    {
+      "bytes": 747,
+      "path": "dynamic/日常/2026-12-28 00-00-19 家庭日常与误解_154e5891144c.md",
+      "sha256": "5094a23270fbfdef02e58d8568359d90ac373e91667655f179e3ccb6b0fa983d"
+    },
+    {
+      "bytes": 588,
+      "path": "dynamic/日常/2026-12-28 00-00-33 拎羽绒服导致胳膊酸_7cc977ec952c.md",
+      "sha256": "523494b888b1d158472772a0964dddfd82c58751144bf3b9772d1d6a77ec5ad5"
     },
     {
       "bytes": 618,
@@ -4615,7 +4665,7 @@
     {
       "bytes": 918,
       "path": "dynamic/未分类/2026-12-06 00-00-51_172d9a7867e1.md",
-      "sha256": "60dcf117b966969278d3f624aed2a3838b7bdda8aee04bd7fb3a0d59027cee50"
+      "sha256": "9769898284424c27e08d891b510221a73524f71595c35eaf4d1a2a76dc4758f6"
     },
     {
       "bytes": 1018,
@@ -4640,7 +4690,7 @@
     {
       "bytes": 851,
       "path": "dynamic/未分类/2026-12-08 00-01-26_76225f15bf93.md",
-      "sha256": "acbe771fa4a42aa449d5f7fd1cdcb6607f52da4838bbda4b2e46a5388c21ae55"
+      "sha256": "2f4303919e2670ac2fa5a9f828782e93ad0ed09b0ffbfbe304f2f45d3b91fd37"
     },
     {
       "bytes": 926,
@@ -4715,7 +4765,7 @@
     {
       "bytes": 1011,
       "path": "dynamic/未分类/2026-12-16 00-01-09_6a5b3c3fb6ae.md",
-      "sha256": "115c3a24affaeeda9b5e81c620bd929e50a92de83a6d92a2e517d46d13f93558"
+      "sha256": "8e120b3068977560a0f4f7f655afe5d8b8c18f662c99fbde9c772302c96b918b"
     },
     {
       "bytes": 810,
@@ -5598,6 +5648,11 @@
       "sha256": "7ce428917963b072bc25e9e9d54b0691090d68bc7df88251df85d7d67f2f9f24"
     },
     {
+      "bytes": 708,
+      "path": "dynamic/身心/2026-12-28 00-00-44 独立看医生_7df669e97897.md",
+      "sha256": "56c9cb3b586a2a4c7fc793a89c49144239948c0dd23f862bc5fef24fe603c0a4"
+    },
+    {
       "bytes": 877,
       "path": "dynamic/身心健康/2026-11-23 16-23-02 看牙复查与雨中逛街_8cdae366fc19.md",
       "sha256": "6e357aa596327331742633dfcedb66beaa75dfbdaa695277b834145530fbafeb"
@@ -5793,10 +5848,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-27T19:56:00+00:00",
+  "generated_at": "2026-12-28T19:56:12+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 898226
+  "total_bytes": 908070
 }
