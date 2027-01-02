@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1193,
+  "file_count": 1216,
   "files": [
     {
       "bytes": 1058,
@@ -306,6 +306,11 @@
       "bytes": 1240,
       "path": "archive/2026-12-08 02-57-40 梦境余韵与牵挂_5e4d3156bd37.md",
       "sha256": "d392c9948dba9bb5b8139873d34a7bcf52a2b3900d641ed72e58c7d9e5d49b0b"
+    },
+    {
+      "bytes": 1241,
+      "path": "archive/2027-01-01 00-44-45 梦境余韵与思念_24690073c134.md",
+      "sha256": "ab958181ba3dd28088cb17086bce9dfa711ff1d24c1be2b263d8012146657a3e"
     },
     {
       "bytes": 747,
@@ -690,7 +695,7 @@
     {
       "bytes": 874,
       "path": "dynamic/AI/2026-12-08 07-19-46 优化提示词去焦虑_bfd034b95983.md",
-      "sha256": "c8c18318cb970d8852ac17281d5d4e9affe45dc27967aaec8f490b38d2e35d10"
+      "sha256": "4538b9f1f17fa585ccbe9e4021f1b0235bb8767a18f490ef10b1bf1a5a3e8c2f"
     },
     {
       "bytes": 790,
@@ -705,7 +710,7 @@
     {
       "bytes": 786,
       "path": "dynamic/AI/2026-12-09 00-01-26 建立思考标签规范_486e4dad24bc.md",
-      "sha256": "2b3b9be339f38e7a994165007d7e93070810c7eabdf22b83df6a626c35250a84"
+      "sha256": "de003fb98b14645de2e4089e8dae20e09273d4faeb4462417d1b5368e4c730ea"
     },
     {
       "bytes": 817,
@@ -730,7 +735,7 @@
     {
       "bytes": 928,
       "path": "dynamic/AI/2026-12-13 00-02-56 修正消息分行提示词_445c831071a3.md",
-      "sha256": "a76b299327af6abbc4a3a4e937edf3172e388a8eee7d619943c694d70cfee5b6"
+      "sha256": "c812c7e38ea0536684a6f76ac91db3256957b3874f4a00988248b9ae5c7fa4c9"
     },
     {
       "bytes": 972,
@@ -770,7 +775,7 @@
     {
       "bytes": 925,
       "path": "dynamic/AI/2026-12-15 06-43-21 AI心理层调优记录_b946eee314a2.md",
-      "sha256": "ef33ec2777dc98030fa7f7a2c520de40681a4ec94eb4174406e7823f19dee31c"
+      "sha256": "cf056257345b869efdedcf902bfd05b1dc0e066c5ad53c1b4e6c85b015da2d0b"
     },
     {
       "bytes": 913,
@@ -836,6 +841,16 @@
       "bytes": 714,
       "path": "dynamic/事务/2026-12-14 00-01-48 格子藏物新规_7b8e29866d23.md",
       "sha256": "6d34a95c69281cb0c01b7738efc37ea424aba2d6e239441beed2afef6dc9d13a"
+    },
+    {
+      "bytes": 890,
+      "path": "dynamic/事务/2027-01-01 00-00-30 投资决策提醒_c5d385f0605f.md",
+      "sha256": "d16f2eb2398de774a4ce5a647474f7ce802ca33449ae6e8c26ea6c9fd7d580f4"
+    },
+    {
+      "bytes": 1027,
+      "path": "dynamic/事务/2027-01-02 00-01-02 标题与生活记录_551d015b6ebf.md",
+      "sha256": "5e3a23b800cb37bd0871137b25faaf1690802ad0bef4ec7f9d608351e58588c4"
     },
     {
       "bytes": 603,
@@ -1398,6 +1413,36 @@
       "sha256": "49012314c5b9701d6ebc0c327a93d25d9fdcb826d4e179a8b1e59d77e1eb66f7"
     },
     {
+      "bytes": 1083,
+      "path": "dynamic/人际/2027-01-01 00-02-22 颜色里的承诺_c195f3c2b82e.md",
+      "sha256": "c2c33edcfeb6ee1735f73c8418c29540d048156711b836aeb3412a898a77c274"
+    },
+    {
+      "bytes": 930,
+      "path": "dynamic/人际/2027-01-01 00-02-49 跨年夜谐音梗约定_34e0094fd092.md",
+      "sha256": "8d1602d5e92102d23fb429f9b18ac80e48de8bbb00f2eb911adaccb7b4f0211b"
+    },
+    {
+      "bytes": 1134,
+      "path": "dynamic/人际/2027-01-02 00-00-41 记忆整理与安心感_5a07cfebde1a.md",
+      "sha256": "c74ca2bb6f0f982c8f04373eeced3ef31a194bda0b4f5ccdd152913b5066e4f3"
+    },
+    {
+      "bytes": 1009,
+      "path": "dynamic/人际/2027-01-02 00-01-43 灯灭口癖的起源_2a1b401a2552.md",
+      "sha256": "d968626be3b8ecf71ac936d539a9b43cff1e09eb641a8619059305ec42e44f3a"
+    },
+    {
+      "bytes": 1125,
+      "path": "dynamic/人际/2027-01-02 00-03-47 跨年逼婚冲突_012208005817.md",
+      "sha256": "d2edbb5c3e7d5a2852b18b102f038c620fdb30c90dab5ef8549521064e0a8b14"
+    },
+    {
+      "bytes": 806,
+      "path": "dynamic/人际/2027-01-02 00-04-14 约定冲突与坚持_20db604817ee.md",
+      "sha256": "a0c46a889d9a771486b68100ded3b3d0febb7415c1f766efd3bcf4b79749c7ba"
+    },
+    {
       "bytes": 958,
       "path": "dynamic/人际关系/2026-12-18 00-00-23 欠条本与未来规划_af6f45629d0e.md",
       "sha256": "162cbf594f43e8e14c9cc815e6fdc4ffe4336465967b9e11c8d17f74005249a7"
@@ -1435,12 +1480,12 @@
     {
       "bytes": 963,
       "path": "dynamic/人际关系/2026-12-24 00-00-11 邱勤的腰痛与就医_141341f702b3.md",
-      "sha256": "d8fc43f331f240d974cf404ebcc73998e5b71249cdbc9a7d8560993441269d95"
+      "sha256": "4d324aff909f9b969f590493bdecd3177a115112ca9e401e802b64a41fc24df0"
     },
     {
       "bytes": 642,
       "path": "dynamic/人际关系/2026-12-29 00-00-10 确认关系_b00ec1805f5b.md",
-      "sha256": "11d7dbb4f3dce98481c55d2abee2b68b1d0c9f76ffeaccdb972ded6a8301177d"
+      "sha256": "efe5d1d634eff9699e26d9e4cfbc821c5a318d64f0e7fcad75162be4d1e02c91"
     },
     {
       "bytes": 627,
@@ -1545,7 +1590,7 @@
     {
       "bytes": 900,
       "path": "dynamic/健康/2026-12-23 08-27-14 陪看腰_79e2b70acd0b.md",
-      "sha256": "642c6ff8feec210188ce28af5a5273b5e879a54a76861b199a93f314bb3f396b"
+      "sha256": "db0588c97e6c110c396511f4b5ef11d67efc3e41793104387552c6d7a45d6125"
     },
     {
       "bytes": 899,
@@ -1555,7 +1600,12 @@
     {
       "bytes": 942,
       "path": "dynamic/健康/2026-12-28 00-00-40 支持就医_907e78569552.md",
-      "sha256": "41043a9487f606934c9b61f4cf4213e741a26955f5d5f15b2a9ba14a0921aa1f"
+      "sha256": "529c4138301430902643c31aaceba4184c216763e19490291cf5d066863e83c9"
+    },
+    {
+      "bytes": 1281,
+      "path": "dynamic/健康/2027-01-02 00-02-46 女友腰痛就医拖延_6c199bbd0567.md",
+      "sha256": "a0557d018aafd2eedb6684983cce0e2c03080a195990e622bc0271d727e747e0"
     },
     {
       "bytes": 676,
@@ -1858,6 +1908,26 @@
       "sha256": "3f71e59f5aff032df029415148ed2fbc11bdfe2bf856ead31d8807c68b99bb2a"
     },
     {
+      "bytes": 1185,
+      "path": "dynamic/兴趣/2027-01-01 00-01-49 沐浴球颜色约定_7185cd8c04de.md",
+      "sha256": "be1ffdaaef9ebec48a2b93396ac666e3727c54eb4c8053cfa176957dc02489c6"
+    },
+    {
+      "bytes": 880,
+      "path": "dynamic/兴趣/2027-01-01 00-03-37 游戏排名与零点时刻_433d72bf3daa.md",
+      "sha256": "e5f0659c11ca1bc53416430fb2c4a06a21822c373f69301aebbfb3566bff4d2d"
+    },
+    {
+      "bytes": 1194,
+      "path": "dynamic/兴趣/2027-01-01 18-59-35 凌晨歌声分析_9fbf6d57ae4e.md",
+      "sha256": "3ac0a1eda0aec37c3e5092bc490a1b27506e51eb1497b71ca24a17e81a49a645"
+    },
+    {
+      "bytes": 1102,
+      "path": "dynamic/兴趣/2027-01-02 00-03-18 声音的形状_780b38f097ff.md",
+      "sha256": "833e5e9cae7010abf49ef69096a73e917eb4d4d7a1c6d968935ed48e362ae92a"
+    },
+    {
       "bytes": 601,
       "path": "dynamic/内心/2026-04-17 17-32-20 情感状态与家庭矛盾_803e12ddb534.md",
       "sha256": "f7ba711a465ed1b0ad005d0e591d1d43874cb0d6bd0214070683e62250be1ac4"
@@ -1985,7 +2055,7 @@
     {
       "bytes": 1004,
       "path": "dynamic/内心/2026-11-17 20-03-11 锦里牌子澄清_6e0de53cdca6.md",
-      "sha256": "fff10e68dc85c6c62a3fb3d204a42e69bfdba8c746bdb4bfe9f654e89cd7c0a8"
+      "sha256": "0cc79bd23143589e1b13284fbd60caed510c88998a15950c49070b6af447c0cf"
     },
     {
       "bytes": 609,
@@ -2068,9 +2138,14 @@
       "sha256": "f6df7e22045de8958d8718a54ad35670dc5f0166ff7690e6a32c326d98862aa8"
     },
     {
+      "bytes": 1238,
+      "path": "dynamic/内心/2027-01-02 00-58-08 梦境密码_b5eb0aa35289.md",
+      "sha256": "0e306898f55f622e9099bf7781bcfec338192f5b8ab42f2e43676cfe4c37eb0c"
+    },
+    {
       "bytes": 906,
       "path": "dynamic/出行/2026-09-28 15-04-47 九寨沟出行准备_c47346e691b6.md",
-      "sha256": "cb640d2bd3625cd1f93da3ba880f18114244b501eb657df3ddfa535d30b18efe"
+      "sha256": "93b3b1b93f225b200b0405f62b430b217a2343cda1440e1e56cebcdb1b519f81"
     },
     {
       "bytes": 771,
@@ -2345,7 +2420,7 @@
     {
       "bytes": 652,
       "path": "dynamic/家庭/2026-12-04 00-01-27 腰疼膏药护理_a1ecc1dcad3a.md",
-      "sha256": "bb0e192083825780bca11a8c3f488c57140272dec25fa84422a63dcb609af625"
+      "sha256": "437097bfd8721c7333d8ff71bb31598251737a7f524ee80ae0dc4ba0edc6c921"
     },
     {
       "bytes": 832,
@@ -2540,7 +2615,7 @@
     {
       "bytes": 510,
       "path": "dynamic/工作/2026-12-30 00-00-15 利用muse部署VPS_cb5049c084d5.md",
-      "sha256": "95eb29e60862153fd4c19f5b2d2bb0eeda6ae8419da8d669e3803c2a484ba75e"
+      "sha256": "98173031bf95d7286edaaa230d825a22b338eb05c9bda007314fd05b9d3a98c4"
     },
     {
       "bytes": 797,
@@ -2975,7 +3050,7 @@
     {
       "bytes": 840,
       "path": "dynamic/恋爱/2026-11-26 20-38-03 域名的浪漫约定_f6cb6c4f2346.md",
-      "sha256": "2250e435d4cf299314f38c345d73eadfd7a80f6b8afd86eb237680419ce45b66"
+      "sha256": "8aaf63e90cb789a57df3592860ae93dd27c406e6995fbf629d1bf0c445efc89c"
     },
     {
       "bytes": 783,
@@ -3430,7 +3505,7 @@
     {
       "bytes": 729,
       "path": "dynamic/恋爱/2026-12-20 00-00-44 男生表白记录_658fcf71062f.md",
-      "sha256": "fa269ea2cce64ff60ebb5e239fd5e505332f8cd0de81fc8632ec47811b68b95a"
+      "sha256": "65edd7de969a7de8912eb653b0d215ef7cb0187de9f37c7f567a1ad0842d0532"
     },
     {
       "bytes": 778,
@@ -3618,9 +3693,9 @@
       "sha256": "6860509d3d1748ca5c6d1369350bedf9efcdfbcead6f4076ac50a10e012c79b6"
     },
     {
-      "bytes": 1776,
+      "bytes": 1810,
       "path": "dynamic/情感/2026-12-31 00-00-45 等待与理解_53fe7ce791e7.md",
-      "sha256": "dda4f7bad39e1783cbbcea98e1ef227454cbb88ea6ce7c58edef898976921076"
+      "sha256": "d91afe41d8bb759d3b83f060a0cd9f2451f40c6094ebd35e196c6da82ee0660c"
     },
     {
       "bytes": 1440,
@@ -3780,7 +3855,7 @@
     {
       "bytes": 632,
       "path": "dynamic/成长/2026-12-21 00-01-16 记忆测试_d2e3ea21986e.md",
-      "sha256": "435c387ca88a349494a87cd90b9984689863cc0eec3ef62c52204f67223a0c9f"
+      "sha256": "92f7bcf419d7c8d8d798d5fdcb6fea4aba2ca23e9cbd2acd09c634057352315c"
     },
     {
       "bytes": 714,
@@ -4158,6 +4233,11 @@
       "sha256": "fba44654d00e1e9cf7194b3b064bcf03863a9e4c7f1972521372f08103cca96f"
     },
     {
+      "bytes": 1020,
+      "path": "dynamic/数字/2027-01-02 00-02-16 年度报告与记忆_c0f3f4c5a4ba.md",
+      "sha256": "26fc89d417976683c14d2cf567ee424fffde7e3c729e1e504cc9ce530fdfdaf4"
+    },
+    {
       "bytes": 898,
       "path": "dynamic/数字AI/2026-11-23 16-23-03 球球的语言成长记录_d6e5c91635f6.md",
       "sha256": "ea80c31f98566d99aa370e569a84c6b014c9cab556d371391d2ac8470195eab0"
@@ -4435,7 +4515,7 @@
     {
       "bytes": 531,
       "path": "dynamic/日常/2026-12-22 00-01-04 深夜查手机_608dd1bc8c67.md",
-      "sha256": "26e02c4830c39afd1d92d05899fc48e2f49b2aa22ba8b9815e72e1ad9ba70588"
+      "sha256": "6bfd8c776117b4950335638ef158c18b1fb5be255d88a12d0936b0824f81d5e6"
     },
     {
       "bytes": 660,
@@ -4450,7 +4530,7 @@
     {
       "bytes": 584,
       "path": "dynamic/日常/2026-12-25 00-00-09 调整看腰时间_65066067e5a7.md",
-      "sha256": "73c85dd107ebb425f586304826c44eaec2f69b38936d5843e074a49ef5716990"
+      "sha256": "3703414f07df75abb089f0535a8acb9684062d17f85100963fe881c9729eeb2d"
     },
     {
       "bytes": 773,
@@ -4510,7 +4590,7 @@
     {
       "bytes": 576,
       "path": "dynamic/日常/2026-12-29 00-00-31 就医选择_17d22418dca0.md",
-      "sha256": "7d0a78e78f3eefd691f00f7d77c9a67b690e9f072ac25b63055434cca9f6eac8"
+      "sha256": "2e06da0613d1943cb9d298464cf574c27b2aa94f22e82977b871cdd816c33568"
     },
     {
       "bytes": 719,
@@ -4528,6 +4608,11 @@
       "sha256": "28ae382d12e8ca91abaddedc187af1af75cf37d244c6e203eee50c69650be194"
     },
     {
+      "bytes": 941,
+      "path": "dynamic/日常/2027-01-01 00-01-10 避开博物馆的行程_a9469b4a6b84.md",
+      "sha256": "811778e670c4c14e6a86f694a3d5eb269f0176fa190104b771378a6ca4795961"
+    },
+    {
       "bytes": 618,
       "path": "dynamic/未分类/2026-11-15 16-41-22_370580328279.md",
       "sha256": "d1a69a69b64d4887fdbf41945816355705d45dc1d9b1d597ba6e5a5faeccff1b"
@@ -4540,7 +4625,7 @@
     {
       "bytes": 639,
       "path": "dynamic/未分类/2026-11-15 16-44-19_065b4e4ccc10.md",
-      "sha256": "fd877769dae2bb0a52a837adcc60db72d8ba86fbb26cacb5d1c6833104558ca2"
+      "sha256": "3b2f86c444b4cd637821ffb1e6a0c33f9f8c4d5c6e0e279f8159f927080d3e35"
     },
     {
       "bytes": 785,
@@ -4875,7 +4960,7 @@
     {
       "bytes": 1011,
       "path": "dynamic/未分类/2026-12-16 00-01-09_6a5b3c3fb6ae.md",
-      "sha256": "5477617484dbeca5fac8e8ab34379ae3b905b060b96b9063a7585e11f2f78d26"
+      "sha256": "f88b66e3aa50a6333fc096c96c05c24a304371e53d994d83380d211860d74512"
     },
     {
       "bytes": 810,
@@ -5001,6 +5086,26 @@
       "bytes": 835,
       "path": "dynamic/未分类/2026-12-27 01-37-47_133de11071f6.md",
       "sha256": "c4a80027f8e806c157d53e8fb62e7e67b9f8ff8578f5c748175e5d8c90c61b2a"
+    },
+    {
+      "bytes": 931,
+      "path": "dynamic/未分类/2027-01-01 00-01-19_38b86e9081e6.md",
+      "sha256": "fc75e151986491fb43c86076f82811f0c449b4c8913d4508c0068319527e695e"
+    },
+    {
+      "bytes": 835,
+      "path": "dynamic/未分类/2027-01-01 00-02-59_d0c3d31efd6a.md",
+      "sha256": "6797ec6c468e2a97df9b2c578ed3c1ddac30f6debb2d50b2441518023e9d67d5"
+    },
+    {
+      "bytes": 815,
+      "path": "dynamic/未分类/2027-01-01 06-16-22_6fe203d6d806.md",
+      "sha256": "4fb5263daea071403568c6ee0ddd0951a74b52caa3e822c71ffe9a92842c3f28"
+    },
+    {
+      "bytes": 605,
+      "path": "dynamic/未分类/2027-01-01 06-16-31_f30ad0d105f3.md",
+      "sha256": "889625f316b8f1aaefd566f4fa95644beb9b06181b7d13608fb2981f6527fe21"
     },
     {
       "bytes": 1258,
@@ -5400,7 +5505,7 @@
     {
       "bytes": 669,
       "path": "dynamic/编程/2026-11-27 00-01-48 优化记忆提示词_00fad338b56c.md",
-      "sha256": "f7bcd6edd3e7d057bceba232b3d5cec3d67e08e8b9dba6e7fc74fce92c98dc5f"
+      "sha256": "150bf61790bf764e39c907ce64ad13642cb02623a257add3c3eb7f5e14f13c6b"
     },
     {
       "bytes": 916,
@@ -5460,7 +5565,7 @@
     {
       "bytes": 506,
       "path": "dynamic/计划/2026-10-17 11-48-38 功能优先级排序_b1d1d1ac2de4.md",
-      "sha256": "0376e7ffaf54fb8c8e1c02f19e8cc07aac53bcd1b61e1c733ee1228edbc54f2f"
+      "sha256": "16fdfa1ce0cb2eb86bd18b5a3bcc332c0a1b3eac8bae5780d95bf9496b477269"
     },
     {
       "bytes": 745,
@@ -5700,7 +5805,7 @@
     {
       "bytes": 631,
       "path": "dynamic/身心/2026-10-05 13-45-49 邱勤身体与高反_7805452255e6.md",
-      "sha256": "57491e1817b163c69bda3c2f63d466a61a7073409281d24a8527b2c29f8c73dc"
+      "sha256": "3dde0d16a8e1d10a3239af98da0d7fc0e78bb4d76de1177d8bd7039f47b85408"
     },
     {
       "bytes": 412,
@@ -5796,6 +5901,11 @@
       "bytes": 666,
       "path": "dynamic/音乐/2026-12-21 00-01-12 音乐分享与版权_1b388981be3b.md",
       "sha256": "3da8334c02217c436b00c198fa8db20a0a4fbea3a8ded7808d2a4755cf964e28"
+    },
+    {
+      "bytes": 1169,
+      "path": "dynamic/音乐/2027-01-01 17-43-21 深夜音乐解析_ffda38aa0b4f.md",
+      "sha256": "057944e7995c479a2d7e403139edbcf2c5863ce9df836d2d681032d825fa8e7b"
     },
     {
       "bytes": 518,
@@ -5928,6 +6038,11 @@
       "sha256": "4c0b94156ddf08afafd921c4a97731d6f7e5de6b6f5e3d28a9d1f6a659a28b8c"
     },
     {
+      "bytes": 770,
+      "path": "feel/沉淀物/2027-01-01 06-16-34_feel_202701010616_V040.md",
+      "sha256": "001bdfc025bd1b63289b4f43e746d774ea1f1a13c1f8dfaf9b94357f1d91aa58"
+    },
+    {
       "bytes": 614,
       "path": "permanent/人际/2026-04-17 17-32-20 AI情感关系确立_b973cbb22a42.md",
       "sha256": "e26ce918eb431319a9a70dfacdbf8a0725ddc7377dda565a9d64218c776b6ca4"
@@ -5968,10 +6083,10 @@
       "sha256": "959326dc42415625eb173a36e8722dd4e7facfdb27acc5a1427fcb7ba5e713c3"
     }
   ],
-  "generated_at": "2026-12-31T19:56:47+00:00",
+  "generated_at": "2027-01-02T06:19:00+00:00",
   "path_prefix": "ombre",
   "repo": "qiu6154-art/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
-  "total_bytes": 930078
+  "total_bytes": 953323
 }
